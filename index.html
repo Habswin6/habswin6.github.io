@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn Today</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/* Layout: a morning tray for Bernie's friends. Three cards, one small lesson each, a day counter, and a shelf of earlier days. */
+:root {
+  --paper: #f4f6f9;
+  --card: #ffffff;
+  --ink: #17253d;
+  --soft: #4d5c73;
+  --rule: #d4dbe5;
+  --csu: #c2463a;
+  --art: #b0782a;
+  --music: #3f6aa8;
+  --movie: #5b4a8f;
+  --rock: #b23a6b;
+  --garden: #3f7d3a;
+  --travel: #1f7a85;
+  --gca: #8a3f6e;
+  --arch: #8a5a2b;
+  --head: "Fraunces", Georgia, serif;
+  --body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 20px; line-height: 1.6; }
+.wrap { max-width: 900px; margin: 0 auto; padding: 28px 20px 60px; }
+header { display: grid; gap: 4px; margin-bottom: 18px; }
+.date { font-size: 16px; letter-spacing: .08em; text-transform: uppercase; color: var(--soft); font-weight: 700; }
+h1 { font-family: var(--head); font-weight: 800; font-size: 46px; line-height: 1.05; margin: 0; }
+.lead { margin: 4px 0 0; color: var(--soft); }
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 6px; }
+.tabs button { font: inherit; font-size: 17px; font-weight: 700; cursor: pointer; border: 2px solid var(--rule); background: var(--card); color: var(--ink); border-radius: 999px; padding: 6px 16px; }
+.tabs button[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: #fff; }
+.card { background: var(--card); border: 1px solid var(--rule); border-top: 6px solid var(--c); border-radius: 10px; padding: 22px 24px; margin-top: 18px; }
+.card .kind { font-size: 15px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: var(--c); }
+.card h2 { font-family: var(--head); font-weight: 700; font-size: 30px; line-height: 1.15; margin: 4px 0 10px; }
+.card p { margin: 0 0 12px; max-width: 64ch; }
+.step { font-size: 15px; color: var(--soft); margin-left: 8px; font-weight: 400; text-transform: none; letter-spacing: 0; }
+figure { margin: 6px 0 14px; }
+figure img { max-width: 100%; max-height: 520px; border-radius: 4px; display: block; background: var(--paper); }
+figcaption { font-size: 16px; color: var(--soft); margin-top: 6px; }
+.note { border-left: 5px solid var(--c); background: var(--paper); padding: 10px 14px; border-radius: 6px; margin: 12px 0; }
+.note b { display: block; font-size: 15px; letter-spacing: .05em; text-transform: uppercase; color: var(--c); }
+.words { font-size: 17px; margin: 10px 0 0; }
+.words dt { font-weight: 700; display: inline; }
+.words dd { display: inline; margin: 0 0 0 4px; }
+.words div { margin-bottom: 4px; }
+.src { font-size: 14px; color: var(--soft); margin-top: 10px; }
+.btn { font: inherit; font-size: 17px; font-weight: 700; cursor: pointer; border: 2px solid var(--ink); background: var(--card); color: var(--ink); border-radius: 6px; padding: 8px 16px; margin: 6px 8px 0 0; }
+.btn.go { background: var(--c); border-color: var(--c); color: #fff; }
+a.btn { text-decoration: none; display: inline-block; }
+.clues { margin: 6px 0 10px; padding-left: 26px; }
+.clues li { margin-bottom: 6px; }
+.answer h3 { font-family: var(--head); font-size: 28px; margin: 10px 0 2px; }
+.guess { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0 4px; }
+.guess input { font: inherit; font-size: 19px; padding: 7px 12px; border: 2px solid var(--rule); border-radius: 6px; min-width: 0; flex: 1 1 260px; }
+.guess input:focus { outline: 3px solid var(--c); outline-offset: 1px; border-color: var(--c); }
+.guess .btn { margin: 0; }
+.verdict { font-weight: 700; margin: 8px 0 4px; min-height: 1.6em; }
+.verdict.right { color: #2f7a46; }
+.verdict.wrong { color: var(--csu); }
+.score { font-size: 17px; color: var(--soft); margin: 10px 0 0; }
+.meta { color: var(--soft); margin: 0 0 10px; }
+.later { color: var(--soft); font-style: italic; }
+.bar { margin: 6px 0 0; }
+.bar .btn { margin-top: 4px; }
+.shelf { background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 16px 22px; margin-top: 14px; }
+.shelf h2 { font-family: var(--head); font-size: 26px; margin: 0 0 6px; }
+.shelf h3 { margin: 12px 0 4px; }
+.shelf ul { list-style: none; padding: 0; margin: 0; }
+.shelf li { margin-bottom: 8px; }
+.shelf li button { font: inherit; background: none; border: none; color: var(--ink); text-decoration: underline; cursor: pointer; padding: 0; text-align: left; }
+.shelf .when { color: var(--soft); font-size: 16px; margin-right: 6px; }
+.foot { font-size: 15px; color: var(--soft); margin-top: 30px; }
+button:focus-visible, a:focus-visible { outline: 3px solid var(--art); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="date" id="date"></div>
+    <h1>Good morning</h1>
+    <p class="lead">Here's today's little bit of learning. Pick the subjects you enjoy with the buttons below. A few minutes each, and every day builds on the one before. Come back tomorrow for the next one.</p>
+  </header>
+  <div class="tabs" id="tabs" role="toolbar" aria-label="Show"></div>
+  <div class="bar"><button class="btn" id="earlier" type="button" aria-expanded="false" hidden>Earlier days</button><button class="btn" id="back" type="button" hidden>Back to today</button></div>
+  <section class="shelf" id="shelf" hidden></section>
+  <div id="today"></div>
+  <p class="foot">Shared by Bernie. The lessons were written from reliable sources, named under each one. Tap "Earlier days" at the top to go back to any day you missed. Your movie score is kept on this phone or computer only.</p>
+</div>
+
+<script src="art.js"></script>
+<script src="music.js"></script>
+<script src="movies.js"></script>
+<script src="rockroll.js"></script>
+<script src="gardening.js"></script>
+<script src="travel.js"></script>
+<script src="ms.js"></script>
+<script src="gca.js"></script>
+<script src="architecture.js"></script>
+<script>
+// A subject shows only once its lessons file is on the site, so a new one can be added by uploading its file.
+// A link can also pick subjects for one person: ?only=rock or ?only=garden,travel (keys below).
+const ONLY = (new URLSearchParams(location.search).get("only") || "").toLowerCase().split(",").map(k => k.trim()).filter(Boolean);
+const SUBJECTS = [
+  {key: "art",    short: "Art",           kind: "Your art today",          color: "var(--art)",    list: () => window.LESSONS_ART},
+  {key: "music",  short: "Music",         kind: "Your classical music",    color: "var(--music)",  list: () => window.LESSONS_MUSIC},
+  {key: "movie",  short: "Movie",         kind: "Name that movie",         color: "var(--movie)",  list: () => window.MOVIES},
+  {key: "rock",   short: "Rock and roll", kind: "Your rock and roll",      color: "var(--rock)",   list: () => window.LESSONS_ROCK},
+  {key: "garden", short: "Gardening",     kind: "Your garden today",       color: "var(--garden)", list: () => window.LESSONS_GARDEN},
+  {key: "travel", short: "Travel",        kind: "Today's trip",            color: "var(--travel)", list: () => window.LESSONS_TRAVEL},
+  // Private subjects never show on the plain link or under "All": only a link that names them (?only=ms) shows them (Bernie, 27 Oct 2026: MS is for Brian Turner only).
+  {key: "ms",     short: "MS",            kind: "Your MS lesson",          color: "var(--music)",  list: () => window.LESSONS_MS, private: true},
+  // GCA is for Marcia only (Bernie, 29 Oct 2026): her link is ?only=art,gca.
+  {key: "gca",    short: "GCA",           kind: "Your GCA lesson",         color: "var(--gca)",    list: () => window.LESSONS_GCA, private: true, start: new Date(2026, 9, 30)},
+  // Architecture is for Marcia only (Bernie, 7 Nov 2026): her link is ?only=art,gca,arch. Day 1 is 7 November.
+  {key: "arch",   short: "Architecture",  kind: "Your architecture lesson", color: "var(--arch)", list: () => window.LESSONS_ARCH, private: true, start: new Date(2026, 10, 7)}
+].filter(s => (s.list() || []).length && (s.private ? ONLY.includes(s.key) : (!ONLY.length || ONLY.includes(s.key))));
+const START = new Date(2026, 9, 27);   // first lesson day, 27 October 2026
+const today = new Date(); today.setHours(0, 0, 0, 0);
+const todayKey = today.toISOString().slice(0, 10);
+document.getElementById("date").textContent = today.toLocaleDateString("en-CA", {weekday: "long", year: "numeric", month: "long", day: "numeric"});
+
+// Which step each subject is on, counted by the calendar from its first day (Bernie, 1 Nov 2026: Marcia wants to
+// go back to earlier days on any phone). Until then the step lived in each phone's browser, so a different phone
+// or app started over at day 1 with no earlier days. A missed day now moves on, and waits under "Earlier days".
+// A link can start someone later: ?from=2026-11-05.
+const FROM = new URLSearchParams(location.search).get("from");
+function stepFor(s) {
+  const list = s.list() || [];
+  if (!list.length) return -1;
+  let first = s.start || START;
+  if (FROM && /^\d{4}-\d{2}-\d{2}$/.test(FROM)) { const [y, m, d] = FROM.split("-").map(Number); first = new Date(Math.max(first, new Date(y, m - 1, d))); }
+  const d = Math.max(0, Math.round((today - first) / 86400000));
+  return d % list.length;
+}
+const steps = {};
+SUBJECTS.forEach(s => steps[s.key] = stepFor(s));
+
+const esc = t => String(t == null ? "" : t).replace(/[&<>]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;"}[c]));
+const paras = arr => (arr || []).map(p => `<p>${esc(p)}</p>`).join("");
+const words = arr => arr && arr.length ? `<dl class="words">${arr.map(w => `<div><dt>${esc(w.term)}:</dt><dd>${esc(w.meaning)}</dd></div>`).join("")}</dl>` : "";
+
+// Name That Movie score: one result per movie, kept in this browser like the day counter.
+// Right = guessed before pressing "Show me the movie". Spelling is forgiving: "casa blanca", "the godfather" and small typos count.
+const SCORE_KEY = "learn-today-movie-score";
+function scoreBook() { try { return JSON.parse(localStorage.getItem(SCORE_KEY) || "{}"); } catch (e) { return {}; } }
+function keepScore(i, r) { try { const b = scoreBook(); b[i] = Object.assign({day: todayKey}, r); localStorage.setItem(SCORE_KEY, JSON.stringify(b)); } catch (e) {} }
+function scoreLine() {
+  const all = Object.values(scoreBook());
+  if (!all.length) return "Your score starts with today's movie.";
+  const right = all.filter(r => r.right).length;
+  return `Your score so far: ${right} right out of ${all.length} (${Math.round(100 * right / all.length)}%).`;
+}
+function plain(t) {
+  return String(t).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/&/g, " and ")
+    .replace(/[^a-z0-9 ]/g, " ").replace(/\b(the|a|an)\b/g, " ").replace(/\s+/g, "");
+}
+function typos(a, b) {   // how many letters differ (edit distance)
+  const d = Array.from({length: a.length + 1}, (_, x) => [x]);
+  for (let y = 1; y <= b.length; y++) d[0][y] = y;
+  for (let x = 1; x <= a.length; x++) for (let y = 1; y <= b.length; y++)
+    d[x][y] = Math.min(d[x-1][y] + 1, d[x][y-1] + 1, d[x-1][y-1] + (a[x-1] === b[y-1] ? 0 : 1));
+  return d[a.length][b.length];
+}
+function sameTitle(guess, title) {
+  const g = plain(guess);
+  if (!g) return false;
+  // the full title, and the part before a colon or bracket ("Star Wars" for "Star Wars: Episode IV")
+  return [title, String(title).split(/[:(]/)[0]].map(plain).filter(Boolean)
+    .some(t => g === t || typos(g, t) <= Math.max(1, Math.floor(t.length / 6)));
+}
+
+function render(s, i) {
+  const list = s.list() || [];
+  const card = document.createElement("article");
+  card.className = "card"; card.style.setProperty("--c", s.color);
+  if (i < 0 || !list[i]) {
+    card.innerHTML = `<div class="kind">${s.kind}</div><p class="later">Emma is still preparing these. They'll be here soon.</p>`;
+    return card;
+  }
+  const L = list[i];
+  const stepTxt = `<span class="step">day ${i + 1} of ${list.length}</span>`;
+  const kind = i === steps[s.key] ? s.kind : `${s.short}, an earlier day`;
+  if (s.key === "art") {
+    const P = L.painting || {};
+    card.innerHTML = `<div class="kind">${kind}${stepTxt}</div><h2>${esc(L.title)}</h2>
+      ${P.image ? `<figure><img src="${esc(P.image)}" alt="${esc(P.title)} by ${esc(P.artist)}" loading="lazy"><figcaption><b>${esc(P.title)}</b>, ${esc(P.artist)}, ${esc(P.year)}. ${esc(P.where)}. ${esc(P.credit)}</figcaption></figure>`
+                 : `<p class="meta"><b>${esc(P.title)}</b>, ${esc(P.artist)}, ${esc(P.year)}. ${esc(P.where)}</p>
+                    <p><i>For copyright reasons, we can't include a picture of this painting here.</i></p>
+                    ${P.link ? `<p><a class="btn go" href="${esc(P.link)}" target="_blank" rel="noopener">${esc(P.link_text || "See the painting")}</a></p>` : ""}`}
+      ${paras(L.text)}
+      ${L.look_for ? `<div class="note"><b>Look for this</b>${esc(L.look_for)}</div>` : ""}
+      ${words(L.words)}<div class="src">${esc(L.sources)}</div>`;
+  } else if (s.key === "garden" || s.key === "travel" || s.key === "ms" || s.key === "gca" || s.key === "arch") {
+    const W = L.watch || {};
+    card.innerHTML = `<div class="kind">${kind}${stepTxt}</div><h2>${esc(L.title)}</h2>${paras(L.text)}
+      ${L.note ? `<div class="note"><b>${esc(L.note_title || "Try this")}</b>${esc(L.note)}</div>` : ""}
+      ${W.search ? `<a class="btn go" href="https://www.youtube.com/results?search_query=${encodeURIComponent(W.search)}" target="_blank" rel="noopener">Find a video on YouTube</a>` : ""}
+      ${words(L.words)}<div class="src">${esc(L.sources)}</div>`;
+  } else if (s.key === "music" || s.key === "rock") {
+    const M = L.listen || {};
+    const q = encodeURIComponent(M.search || `${M.composer} ${M.piece}`);
+    card.innerHTML = `<div class="kind">${kind}${stepTxt}</div><h2>${esc(L.title)}</h2>${paras(L.text)}
+      <div class="note"><b>Today's listening</b>${esc(M.piece)}, by ${esc(M.composer)}${M.year ? ` (${esc(M.year)})` : ""}.<br>${esc(L.listen_for)}</div>
+      <a class="btn go" href="https://www.youtube.com/results?search_query=${q}" target="_blank" rel="noopener">Find it on YouTube</a>
+      ${words(L.words)}<div class="src">${esc(L.sources)}</div>`;
+  } else {
+    let shown = 1;
+    card.innerHTML = `<div class="kind">${kind}${stepTxt}</div><h2>Can you guess today's movie?</h2>
+      <ol class="clues" id="clues"></ol>
+      <form class="guess" id="guessForm" autocomplete="off">
+        <input id="guess" type="text" placeholder="Type your guess here" aria-label="Your guess">
+        <button class="btn go" type="submit">Check my guess</button>
+      </form>
+      <p class="verdict" id="verdict" aria-live="polite"></p>
+      <button class="btn" id="more" type="button">Next clue</button>
+      <button class="btn" id="tell" type="button">Show me the movie</button>
+      <p class="score" id="score"></p>
+      <div class="answer" id="ans" hidden>
+        <h3>${esc(L.title)} (${esc(L.year)})</h3>
+        <p class="meta">Directed by ${esc(L.director)}. Starring ${esc(L.stars)}.</p>
+        <p>${esc(L.story)}</p>
+        <div class="note"><b>Why it's worth watching</b>${esc(L.why)}</div>
+        <div class="note"><b>Did you know?</b>${esc(L.fact)}</div>
+        <a class="btn" href="https://www.justwatch.com/ca/search?q=${encodeURIComponent(L.title)}" target="_blank" rel="noopener">Where can I watch it in Canada?</a>
+        <div class="src">${esc(L.sources)}</div>
+      </div>`;
+    const ol = card.querySelector("#clues"), more = card.querySelector("#more"), tell = card.querySelector("#tell");
+    const form = card.querySelector("#guessForm"), box = card.querySelector("#guess"), verdict = card.querySelector("#verdict");
+    const done = scoreBook()[i];   // already settled on an earlier visit
+    const draw = () => { ol.innerHTML = L.clues.slice(0, shown).map(c => `<li>${esc(c)}</li>`).join(""); more.hidden = shown >= L.clues.length; };
+    const reveal = () => { shown = L.clues.length; draw(); card.querySelector("#ans").hidden = false; tell.hidden = true; more.hidden = true; form.hidden = true; };
+    const showScore = () => { card.querySelector("#score").textContent = scoreLine(); };
+    more.onclick = () => { shown++; draw(); };
+    tell.onclick = () => { if (!scoreBook()[i]) keepScore(i, {right: false, clues: shown}); reveal(); showScore(); };
+    form.onsubmit = e => {
+      e.preventDefault();
+      const g = box.value.trim();
+      if (!g) { box.focus(); return; }
+      if (sameTitle(g, L.title)) {
+        if (!scoreBook()[i]) keepScore(i, {right: true, clues: shown, guess: g});
+        verdict.className = "verdict right";
+        verdict.textContent = `Yes! It's ${L.title}. You got it on clue ${shown} of ${L.clues.length}.`;
+        reveal();
+      } else {
+        verdict.className = "verdict wrong";
+        verdict.textContent = shown < L.clues.length ? `Not quite. Try again, or take another clue.` : `Not quite. Try again, or press "Show me the movie".`;
+        box.select();
+      }
+      showScore();
+    };
+    draw();
+    if (done) {
+      verdict.className = "verdict " + (done.right ? "right" : "wrong");
+      verdict.textContent = done.right ? `You got this one on clue ${done.clues}.` : `This one got away.`;
+      reveal();
+    }
+    showScore();
+  }
+  return card;
+}
+
+const todayBox = document.getElementById("today");
+const tabs = document.getElementById("tabs");
+let filter = "all";
+const earlierBtn = document.getElementById("earlier"), backBtn = document.getElementById("back"), shelf = document.getElementById("shelf");
+function drawToday() {
+  todayBox.replaceChildren(...SUBJECTS.filter(s => filter === "all" || filter === s.key).map(s => render(s, steps[s.key])));
+  tabs.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.k === filter ? "true" : "false"));
+  backBtn.hidden = true;
+  drawShelf();
+}
+if (SUBJECTS.length < 2) tabs.hidden = true;   // one subject needs no buttons
+[["all", "All"], ...SUBJECTS.map(s => [s.key, s.short])].forEach(([k, t]) => {
+  const b = document.createElement("button"); b.type = "button"; b.dataset.k = k; b.textContent = t;
+  b.onclick = () => { filter = k; drawToday(); }; tabs.appendChild(b);
+});
+
+// The shelf: every earlier day, newest first, opened by the "Earlier days" button at the top (Bernie, 1 Nov 2026:
+// Marcia wanted to go back to yesterday's painting, and the list used to sit at the very bottom).
+function drawShelf() {
+  const ago = n => n === 1 ? "Yesterday" : `${n} days ago`;
+  const parts = SUBJECTS.filter(s => (filter === "all" || filter === s.key) && steps[s.key] > 0).map(s => {
+    const list = s.list();
+    const items = list.slice(0, steps[s.key]).map((L, n) => ({L, n})).reverse().map(({L, n}) =>
+      `<li><span class="when">${ago(steps[s.key] - n)}:</span><button type="button" data-s="${s.key}" data-i="${n}">${esc(L.title)}${s.key === "movie" ? ` (${esc(L.year)})` : ""}</button></li>`).join("");
+    return `${SUBJECTS.length > 1 ? `<h3>${esc(s.short)}</h3>` : ""}<ul>${items}</ul>`;
+  });
+  earlierBtn.hidden = !parts.length;
+  shelf.innerHTML = parts.length ? `<h2>Earlier days</h2>${parts.join("")}` : "";
+  shelf.querySelectorAll("button[data-s]").forEach(b => b.onclick = () => {
+    const s = SUBJECTS.find(x => x.key === b.dataset.s);
+    todayBox.replaceChildren(render(s, +b.dataset.i));
+    shelf.hidden = true; earlierBtn.setAttribute("aria-expanded", "false");
+    backBtn.hidden = false;
+    window.scrollTo({top: 0, behavior: "smooth"});
+  });
+}
+earlierBtn.onclick = () => {
+  shelf.hidden = !shelf.hidden;
+  earlierBtn.setAttribute("aria-expanded", shelf.hidden ? "false" : "true");
+};
+backBtn.onclick = () => { shelf.hidden = true; earlierBtn.setAttribute("aria-expanded", "false"); drawToday(); };
+drawToday();
+</script>
+</body>
+</html>
