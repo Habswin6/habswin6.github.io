@@ -835,5 +835,575 @@ window.LESSONS_TRAVEL = [
       {"term": "Zaijian", "meaning": "Said 'dzai-jyen': goodbye, in Mandarin Chinese."}
     ],
     "sources": "UNESCO World Heritage Centre; Planetware"
+  },
+  {
+    "day": 45,
+    "title": "Stockholm: Nobel night and candlelight",
+    "text": [
+      "Good news for armchair travellers: the series carries on, with more stops in Europe and Asia. We set out again from Stockholm, and the date is no accident. Every year on 10 December, the anniversary of Alfred Nobel's death, the Nobel Prizes are handed out in Stockholm's Concert Hall, followed by a grand banquet in the Blue Hall of the City Hall. The first were given in 1901. Only the Peace Prize is awarded elsewhere, in Oslo.",
+      "The inner city is built on 14 islands, with water almost everywhere you look. Its oldest part, Gamla Stan, dates from the 1200s: cobbled lanes, tall old merchants' houses around a small square called Stortorget, and the Royal Palace, built in the 1700s after the old castle burned down. One alley, Mårten Trotzigs Gränd, is less than a metre wide at its narrowest.",
+      "The sight nobody forgets is the Vasa. This great warship set sail on her first voyage on 10 August 1628, went about 1,300 metres, tipped over in a gust of wind and sank, because too much weight sat too high in the hull. She lay on the bottom for 333 years until she was raised in 1961, and now stands almost whole in her own museum. Nearby is Skansen, an open-air museum opened in 1891, where about 150 old houses from all over Sweden were brought and rebuilt.",
+      "May to September has the most comfortable weather. December is dark, with only about six hours of daylight, but the Swedes answer with candles in every window. Practical tip: most of the metro stations are decorated with art, so a transit ticket is also a warm, dry gallery tour. The cobbles of Gamla Stan are uneven and can be icy in winter, so wear boots with a good grip."
+    ],
+    "note_title": "Don't miss",
+    "note": "On 13 December, Saint Lucy's Day, look for a Lucia procession: a girl in white with a red sash and a crown of candles, followed by singers. Sweden wakes to saffron buns and coffee that morning.",
+    "watch": {"label": "Stockholm's old town and the Vasa Museum", "search": "Stockholm Gamla Stan walking tour 4K Vasa Museum"},
+    "words": [
+      {"term": "Fika", "meaning": "The Swedish coffee break, with a bun or pastry and good company. It is close to a national institution."},
+      {"term": "Lussekatt", "meaning": "An S-shaped saffron bun with raisins, baked for Saint Lucy's Day."},
+      {"term": "Gamla Stan", "meaning": "Swedish for 'the old town', the medieval heart of Stockholm."}
+    ],
+    "sources": "Wikipedia (Nobel Prize, Vasa, Gamla stan, Skansen, Saint Lucy's Day); Wikivoyage"
+  },
+  {
+    "day": 46,
+    "title": "Samarkand: blue domes on the Silk Road",
+    "text": [
+      "Remember the camel caravans that set out from Xi'an? Many of them came through Samarkand, in what is now Uzbekistan. People have lived here since about 700 BC. Alexander the Great took the city in 329 BC, when the Greeks called it Marakanda, and for centuries silk, spices, stories and religions all passed through its markets.",
+      "Its golden age began in 1370, when the conqueror Timur, known in the West as Tamerlane, made it his capital and set out to build the finest city in the world. He lies under the ribbed blue dome of the Gur-e-Amir, beneath a block of dark green jade. His grandson Ulugh Beg was a gentler ruler and a keen astronomer, who built an observatory here in the 1420s with a giant instrument for measuring the stars.",
+      "The heart of the city is the Registan, which means 'place of sand'. Three great religious schools, covered in blue, turquoise and gold tiles, face each other across an open square. The oldest was finished in 1420 and the other two in the 1600s. On one of them are tigers with the sun rising on their backs, a surprise on a religious building of this kind, where living creatures are rarely shown. UNESCO listed the city in 2001 under the fitting name 'Crossroads of Cultures'.",
+      "April, May, September and October are the best months; July and August can pass 40°C, and winters are cold. Practical tip: the fast train from the capital, Tashkent, takes a little over two hours and is the easiest way to come. The main sights sit close together, so walk them in the cool of the morning, and take a taxi booked by your hotel to the observatory. Canada's advice for Uzbekistan is normal precautions, except for a narrow strip along the Afghan border, far from here."
+    ],
+    "note_title": "Don't miss",
+    "note": "Go back to the Registan after dark, when the tiled fronts are lit and the square cools down. By day, find the Siab Bazaar, beside the huge Bibi-Khanym Mosque, and buy a round loaf of bread while it is still warm.",
+    "watch": {"label": "The Registan and the blue domes of Samarkand", "search": "Samarkand Registan Gur-e-Amir Shah-i-Zinda 4K walking tour"},
+    "words": [
+      {"term": "Madrasa", "meaning": "A Muslim school or college, often built around a courtyard with small rooms for the students."},
+      {"term": "Non", "meaning": "Uzbek bread: a round, glossy loaf stamped with a pattern in the middle. Samarkand's is the most famous."},
+      {"term": "Rahmat", "meaning": "Thank you, in Uzbek."}
+    ],
+    "sources": "UNESCO World Heritage Centre; Wikipedia (Samarkand, Registan, Gur-e-Amir, Afrosiyob train); Wikivoyage; Government of Canada (travel.gc.ca)"
+  },
+  {
+    "day": 47,
+    "title": "Bruges, Ypres and Flanders fields",
+    "text": [
+      "In the Middle Ages, Bruges was one of the great trading towns of northern Europe, where merchants came for Flemish cloth. Then the channel that led to the sea slowly filled with sand, the big ships stopped coming, and the town fell asleep. That is why its canals, brick gables and crooked lanes are still here. UNESCO listed the old centre in 2000.",
+      "Above the market square stands the belfry, with a carillon of 47 bells. In the Church of Our Lady is a small marble Madonna and Child by Michelangelo, believed to be the only one of his sculptures to leave Italy while he was alive. The Beguinage, a ring of quiet white houses around a lawn, was founded in the 1200s for religious women who were not nuns.",
+      "South-west of here is Ypres, flattened in the First World War and rebuilt stone by stone. A short way outside it, at Essex Farm, a Canadian doctor named John McCrae wrote 'In Flanders Fields' in May 1915, after the funeral of a friend. The Menin Gate carries the names of more than 54,000 soldiers with no known grave, nearly 7,000 of them Canadian. Every evening at eight, buglers sound the Last Post beneath it, as they have since 1928, apart from the years of the German occupation. Across the border in France, the twin white pillars of the Canadian memorial at Vimy Ridge bear 11,285 more names.",
+      "Spring and early autumn are the pleasant times; summer is very busy, and winter is damp and chilly but quiet. Practical tip: Bruges is about an hour from Brussels by train, and trains to Ypres are slow, so join a small-group tour for the battlefields. The belfry has 366 steps, so you may prefer to hear the bells from a café table."
+    ],
+    "note_title": "Don't miss",
+    "note": "Stand under the Menin Gate for the Last Post at eight in the evening. It lasts only a few minutes, and people of every nation fall silent together. Arrive early for a good place.",
+    "watch": {"label": "The canals of Bruges and the Last Post at Ypres", "search": "Bruges canal walk 4K Menin Gate Last Post ceremony Ypres"},
+    "words": [
+      {"term": "Belfry", "meaning": "A bell tower. In Flanders it was a town's proud sign of its freedom and wealth."},
+      {"term": "Carillon", "meaning": "A set of tuned bells in a tower, played like an instrument."},
+      {"term": "Beguine", "meaning": "A woman who lived a religious life in a community without taking a nun's vows."}
+    ],
+    "sources": "Veterans Affairs Canada; Wikipedia (Bruges, Menin Gate, Site John McCrae); Wikivoyage"
+  },
+  {
+    "day": 48,
+    "title": "Jaipur: the pink city of Rajasthan",
+    "text": [
+      "Jaipur is the third corner of India's Golden Triangle, with Delhi and Agra. Its founder, Maharaja Jai Singh II, ruled from a crowded hill fort at Amber. On 18 November 1727 he began a new capital on the plain below, named after himself and laid out in wide, straight streets, which was most unusual for India at the time.",
+      "It turned pink in 1876, when the whole town was painted to welcome the Prince of Wales, the future King Edward VII. The colour stuck. The best-known pink building is the Hawa Mahal, or Palace of Winds, built in 1799: five storeys of honeycomb stone with 953 little windows, so the ladies of the court could watch the street without being seen. From behind it is surprisingly thin.",
+      "Jai Singh loved the stars as much as Ulugh Beg of Samarkand did. Beside his palace he built the Jantar Mantar, an open-air observatory of 19 giant stone instruments, finished in 1734. They look like modern sculpture, but they work. The great sundial is 27 metres tall. UNESCO listed the observatory in 2010. About 11 km away, the Amber Fort has a hall of mirrors where a single candle flame was made to sparkle like a sky full of stars.",
+      "December to February is mild, dry and lovely. Summer is fierce, and the rains come in July and August. Practical tip: go up to the Amber Fort by jeep rather than on an elephant; animal welfare groups have raised serious concerns about the rides. Jaipur is famous for cut gems and jewellery, and also for gem scams, so never agree to carry or ship stones for anyone. Check Canada's travel advice for India, which warns against a strip of Rajasthan along the Pakistan border, a long way from Jaipur."
+    ],
+    "note_title": "Don't miss",
+    "note": "See the Hawa Mahal early in the morning, when the low sun warms the pink stone. Then go inside: the top two floors are reached by ramps instead of stairs.",
+    "watch": {"label": "The Hawa Mahal, Jantar Mantar and Amber Fort", "search": "Jaipur Hawa Mahal Amber Fort Jantar Mantar 4K tour"},
+    "words": [
+      {"term": "Maharaja", "meaning": "'Great king': the title of many of India's princes."},
+      {"term": "Jharokha", "meaning": "A small, carved overhanging window, common in the palaces of Rajasthan."},
+      {"term": "Block printing", "meaning": "Stamping patterns on cotton by hand with carved wooden blocks, one of Jaipur's old crafts."}
+    ],
+    "sources": "UNESCO World Heritage Centre; Wikipedia (Jaipur, Hawa Mahal, Jantar Mantar, Amber Fort); Government of Canada (travel.gc.ca)"
+  },
+  {
+    "day": 49,
+    "title": "Kraków: the old capital of Poland",
+    "text": [
+      "Kraków was the home of Poland's kings until 1596, when the court moved to Warsaw. Much of Poland was left in ruins by the Second World War, but Kraków came through with its old buildings almost undamaged, and in 1978 its historic centre was among the very first places on UNESCO's World Heritage List.",
+      "Everything leads to the Main Square, laid out in 1257 and one of the largest medieval squares in Europe. In the middle is the Cloth Hall, where traders still keep their stalls. Every hour, a trumpeter plays a short tune from the tower of St. Mary's Church and breaks off before the end. The story goes that a watchman was struck by an arrow while warning of a Mongol attack in 1241. It seems to be a fairly modern legend, but everyone stops to listen.",
+      "South of the square, Wawel Hill holds the royal castle and cathedral. Beyond it is Kazimierz, the old Jewish quarter, with its synagogues and cafés. Before the war Kraków had a large Jewish community, and almost all of it was destroyed. Oskar Schindler's factory, where he sheltered many workers, was here, and the memorial at Auschwitz-Birkenau is about 65 km away. It is a hard visit, and an important one.",
+      "Late spring and early autumn are the gentlest seasons. Winters are cold and often snowy, with a Christmas market on the square. Practical tip: the Wieliczka Salt Mine, 17 km away, has whole chapels carved from salt, but the usual tour has about 800 steps, 380 of them right at the start. A lift brings you back up. If stairs are a worry, ask the mine ahead about its route for visitors with limited mobility."
+    ],
+    "note_title": "Don't miss",
+    "note": "In December, look for the szopki, glittering Christmas cribs shaped like Kraków's churches and covered in coloured foil. Their makers bring them to the Main Square on the first Thursday of the month, and the best go on show in the city museum.",
+    "watch": {"label": "Kraków's Main Square, Wawel and the Christmas cribs", "search": "Krakow Main Square Christmas walk 4K Wawel szopka krakowska"},
+    "words": [
+      {"term": "Hejnał", "meaning": "Said 'HAY-now': the trumpet call played every hour from St. Mary's tower."},
+      {"term": "Szopka", "meaning": "Said 'SHOP-ka': a Kraków nativity scene built like a fairy-tale palace. The craft joined UNESCO's living heritage list in 2018."},
+      {"term": "Obwarzanek", "meaning": "A chewy ring of bread, somewhere between a bagel and a pretzel, sold from street carts."}
+    ],
+    "sources": "Wieliczka Salt Mine; Wikipedia (Kraków, Main Square, Kraków szopka); Wikivoyage"
+  },
+  {
+    "day": 50,
+    "title": "Borobudur and Yogyakarta: the heart of Java",
+    "text": [
+      "On a green plain in central Java, with volcanoes on the horizon, stands the largest Buddhist monument in the world. Borobudur was built around the years 780 to 830, with no roof and no rooms inside. It is a mountain of carved stone to be walked around and upward, like a prayer. Its walls carry more than 2,600 carved panels, and it once held 504 statues of the Buddha.",
+      "At the top, 72 small bell-shaped stupas, each with a seated Buddha inside, circle one large one. In later centuries it was abandoned and lost under ash and jungle. In 1814 Stamford Raffles, the founder of Singapore whom we met on our fourth day, heard of it and sent an engineer to clear it. A great restoration followed in the 1970s and 1980s, and UNESCO listed it in 1991.",
+      "The place to stay is Yogyakarta, about 40 km away, a city of students, artists and batik makers. It is still led by a sultan, whose family has lived in the same palace since 1756. On the other side of the city is Prambanan, a group of tall, pointed Hindu temples from the 800s. The highest is 47 metres. Two faiths built these two wonders within about a hundred years and a short drive of each other.",
+      "June to September is the driest time; January is the wettest. Practical tip: only a limited number of people may climb Borobudur each day, with a guide and in special soft sandals that protect the stone, so book well ahead. The steps are steep and the sun is strong, so go early. Nearby Mount Merapi is an active volcano, so follow local warnings, and check Canada's travel advice for Indonesia before you book."
+    ],
+    "note_title": "Don't miss",
+    "note": "See the Ramayana ballet at Prambanan, an old story of a stolen princess told in dance and music, with the floodlit temples as the backdrop. It has been performed there since the 1960s.",
+    "watch": {"label": "Sunrise at Borobudur and the temples of Prambanan", "search": "Borobudur sunrise 4K Prambanan temple Yogyakarta"},
+    "words": [
+      {"term": "Stupa", "meaning": "A dome or bell-shaped Buddhist monument, often holding a relic or a statue."},
+      {"term": "Batik", "meaning": "Cloth patterned by drawing in hot wax before dyeing, a Javanese art."},
+      {"term": "Kraton", "meaning": "A Javanese royal palace."}
+    ],
+    "sources": "Wikipedia (Borobudur, Prambanan, Yogyakarta); VOI (Indonesia); Government of Canada (travel.gc.ca)"
+  },
+  {
+    "day": 51,
+    "title": "Syracuse: the Greek corner of Sicily",
+    "text": [
+      "Greeks from Corinth founded Syracuse, on the southeast coast of Sicily, in about 733 BC, and it grew into one of the great cities of the Greek world. Its most famous son was Archimedes, the mathematician. When the Romans besieged the city, his clever machines helped to hold them off, but they broke in at last in 212 BC and a soldier killed him.",
+      "The old town sits on Ortygia, a small island joined to the mainland by bridges. Its cathedral is a history lesson in one building. It began as a Greek temple to Athena, and when Christians turned it into a church in the 600s they simply filled in the gaps between the columns. You can still see the great worn Doric pillars in the walls. The front is Baroque, built after the terrible earthquake of 1693, which also gave us the golden Baroque town of Noto, a short trip away.",
+      "Syracuse is also the home of Saint Lucy, whose candles we saw in Stockholm. On 13 December her silver statue is carried through the streets. Canadians have a tie to the island too. They landed in Sicily on 10 July 1943, and 490 of them rest in the Canadian War Cemetery at Agira, in the hills inland.",
+      "Spring and autumn are best; July and August are very hot, and winters are mild and quiet. Practical tip: Ortygia is small, easy to walk and closed to most cars in the evenings. Buses from Catania airport take a little over an hour. In the archaeological park on the mainland, wear a hat and good shoes, and ask first whether the Greek theatre is open, as work there can limit visits."
+    ],
+    "note_title": "Don't miss",
+    "note": "In the archaeological park, step into the Ear of Dionysius, a tall cave in an old quarry with a remarkable echo. Legend says a tyrant listened there to the whispers of his prisoners. Try humming a tune.",
+    "watch": {"label": "The island of Ortygia and the Greek theatre", "search": "Syracuse Sicily Ortygia walking tour 4K Greek theatre Ear of Dionysius"},
+    "words": [
+      {"term": "Duomo", "meaning": "The cathedral. In Syracuse it is a Greek temple and a church in one."},
+      {"term": "Cuccìa", "meaning": "Boiled wheat with ricotta and honey, eaten on Saint Lucy's Day in memory of grain ships said to have ended a famine."},
+      {"term": "Papyrus", "meaning": "The reed from which the ancient Egyptians made paper. It grows wild near Syracuse."}
+    ],
+    "sources": "Veterans Affairs Canada; Wikipedia (Syracuse, Cathedral of Syracuse, Val di Noto, Saint Lucy's Day); Wikivoyage"
+  },
+  {
+    "day": 52,
+    "title": "Gyeongju: Korea's museum without walls",
+    "text": [
+      "For close to a thousand years, until AD 935, Gyeongju was the capital of the kingdom of Silla, which came to rule most of the Korean peninsula. Today it is a quiet city of about 245,000 people where history lies around in the open. Koreans call it the museum without walls.",
+      "The first thing you notice is the grassy hills in the middle of town, smooth and round as loaves of bread. They are royal tombs. You can go inside one, the Tomb of the Heavenly Horse, and see copies of what was buried there, including a golden crown. Nearby stands Cheomseongdae, a bottle-shaped stone tower about nine metres high, built under Queen Seondeok in the 600s. It is thought to be the oldest surviving observatory in Asia.",
+      "In the hills to the southeast is Bulguksa, the great temple of Silla, completed in 774. Its wooden halls were burned in the Japanese invasions of the 1590s and rebuilt since, but its two stone pagodas are original, and one of them is on the 10 won coin. Above it is the Seokguram Grotto, where a granite Buddha 3.5 metres tall sits looking out toward the sea. The temple and the grotto were among the first places in Korea to be listed by UNESCO, in 1995.",
+      "Late autumn is best, with clear skies and red leaves, and cherry trees bloom around Bomun Lake in spring. Summer is hot and rainy. Practical tip: the fast train from Seoul takes a little over two hours, but the station is outside town, so add a short bus or taxi ride. The tomb park is made for strolling, and a local bus runs from Bulguksa up to the grotto, which saves a stiff climb."
+    ],
+    "note_title": "Don't miss",
+    "note": "Go to Wolji Pond after dark. A Silla king had it dug in 674 as a palace garden, and at night the lit pavilions are mirrored in the still water.",
+    "watch": {"label": "Gyeongju's royal tombs, Bulguksa and Wolji Pond at night", "search": "Gyeongju Bulguksa Daereungwon tombs Wolji Pond night 4K"},
+    "words": [
+      {"term": "Silla", "meaning": "The ancient Korean kingdom, 57 BC to AD 935, that had its capital at Gyeongju."},
+      {"term": "Tumulus", "meaning": "A mound of earth raised over a grave. Gyeongju has hundreds."},
+      {"term": "Hwangnam bread", "meaning": "Gyeongju's own little pastry filled with sweet red bean, first baked in 1939."}
+    ],
+    "sources": "Wikipedia (Gyeongju, Bulguksa, Seokguram, Cheomseongdae); Wikivoyage; Gyeongju City"
+  },
+  {
+    "day": 53,
+    "title": "Tallinn: a medieval town on the Baltic",
+    "text": [
+      "Tallinn, the capital of Estonia, looks like the picture on a tin of Christmas biscuits: red roofs, round stone towers and church spires above the Baltic Sea. For most of its life it was called Reval. In 1285 it joined the Hanseatic League, the club of trading towns that ruled the northern seas, as its northernmost member, and grew rich on the trade.",
+      "The walls once had 66 towers, and many still stand. On the Town Hall Square is a Gothic town hall from around 1400, and across from it a pharmacy that was already on its third owner in 1422. It is one of the oldest in Europe still in business, and long ago it sold marzipan and spiced wine along with the pills. Above the lower town is Toompea, a limestone hill with the castle, the parliament and fine views. UNESCO listed the old town in 1997.",
+      "Estonians are a nation of singers. Their great song festival began in 1869, and choirs of 30,000 voices now gather for it about every five years. In 1988 huge crowds came together in Tallinn to sing forbidden national songs. A year later, some two million people in Estonia, Latvia and Lithuania joined hands in a chain from Tallinn to Vilnius. In August 1991 Estonia was free again. People call it the Singing Revolution.",
+      "Summer is the warmest and easiest season; winters are cold and dark but pretty in the snow. This winter's Christmas market on the Town Hall Square runs until 6 January. Practical tip: take a taxi up to Toompea and walk down, as the lanes are steep and cobbled. Ferries from Helsinki take about two hours or a little more, so the two capitals make an easy pair."
+    ],
+    "note_title": "Don't miss",
+    "note": "Find one of the viewing platforms on Toompea hill near sunset, for the view over red roofs, towers and the harbour. Then warm up with something hot on the square below.",
+    "watch": {"label": "Tallinn's old town in the snow", "search": "Tallinn old town winter walk 4K Christmas market"},
+    "words": [
+      {"term": "Hanseatic League", "meaning": "A medieval alliance of trading towns around the Baltic and North Seas."},
+      {"term": "Laulupidu", "meaning": "Estonia's song festival, on UNESCO's list of the world's living heritage."},
+      {"term": "Aitäh", "meaning": "Thank you, in Estonian."}
+    ],
+    "sources": "Visit Tallinn; Wikipedia (Tallinn, Raeapteek, Estonian Song Festival, Singing Revolution); Wikivoyage"
+  },
+  {
+    "day": 54,
+    "title": "Chiang Mai: temples of the north",
+    "text": [
+      "About 700 km north of Bangkok, among forested hills, Chiang Mai is cooler, smaller and slower than the capital. King Mangrai founded it in 1296 as the seat of his kingdom, Lanna. The name simply means 'new city', which is a little funny for a town more than 700 years old.",
+      "The old city is a neat square, about 1.6 km on each side, still surrounded by a moat and pieces of its red brick wall. Inside, there seems to be a temple around every corner; the central district has 117 of them. At Wat Chedi Luang, a huge brick tower has stood broken since an earthquake in 1545, and is all the more impressive for it.",
+      "The best-loved temple is up on the mountain. Wat Phra That Doi Suthep is said to date from 1383. The legend tells of a white elephant, set free with a holy relic on its back, which climbed the mountain, trumpeted three times and lay down to die. The king built the temple on that spot. Its golden spire shines above the city, more than 1,000 metres up.",
+      "November to January is the time to go, dry and pleasant, with cool nights. From about February to April, farmers burn their fields and the smoke can be thick, so anyone with weak lungs should stay away then. Practical tip: at Doi Suthep, skip the 309 steps and take the little cable tram. In town, wave down a red songthaew and tell the driver where you are going. Canada advises against all travel near the Cambodian border and in the far south, but Chiang Mai is a long way from both."
+    ],
+    "note_title": "Don't miss",
+    "note": "On a Sunday evening, stroll the Walking Street market from Tha Phae Gate into the old city. The road is closed to traffic for about a kilometre and filled with crafts, music and snacks. Go near the start, before the crowds.",
+    "watch": {"label": "Chiang Mai's old city and the temple on the mountain", "search": "Chiang Mai old city Doi Suthep 4K walking tour Sunday market"},
+    "words": [
+      {"term": "Songthaew", "meaning": "A pickup truck with two benches in the back, used as a shared taxi. The name means 'two rows'."},
+      {"term": "Khao soi", "meaning": "Chiang Mai's favourite dish: egg noodles in a coconut curry, topped with crisp fried noodles."},
+      {"term": "Chedi", "meaning": "The Thai word for a stupa, the bell-shaped tower of a Buddhist temple."}
+    ],
+    "sources": "Wikipedia (Chiang Mai, Wat Phra That Doi Suthep, Khao soi); Wikivoyage; Government of Canada (travel.gc.ca)"
+  },
+  {
+    "day": 55,
+    "title": "Finnish Lapland: Santa's home town",
+    "text": [
+      "With Christmas this close, we had better check on Santa. In Finland everyone knows where to find him: just outside Rovaniemi, the capital of Finnish Lapland, at a village built right on the Arctic Circle. A white line on the ground marks the Circle, so you can stand with one foot in the Arctic.",
+      "Rovaniemi has a sadder story behind the sparkle. In 1944, as the German army retreated, it burned about nine tenths of the town. The great Finnish architect Alvar Aalto drew the plan for the new one, and he hid a joke in it: from the air, the main roads make the shape of a reindeer's head and antlers. Eleanor Roosevelt came to visit after the war, and the cabin built for her on the Arctic Circle still stands in what is now Santa Claus Village.",
+      "Santa has a real post office there, where elves sort the letters children send from all over the world. In late December the sun barely lifts above the horizon, and the snow turns pink and blue for a few hours in the middle of the day. Then the long night begins, which is good news if you want to see the northern lights. On clear winter nights they often appear. By the river, the Arktikum museum tells the story of the North and of the Sámi, its Indigenous people.",
+      "December is magical but busy; February and March bring more light and still plenty of snow. January days average about minus 8°C and the nights about minus 15°C. Practical tip: night trains with sleeping cabins run straight from Helsinki, taking 9 to 12 hours, and save you an airport. Dress in layers, bring ice grips for your boots, and choose a reindeer sleigh over a snowmobile for a smoother ride."
+    ],
+    "note_title": "Don't miss",
+    "note": "Mail a card to the grandchildren from Santa's own post office on the Arctic Circle. It is an official branch of the Finnish mail, so the card really does travel from Santa's village to their door.",
+    "watch": {"label": "Santa Claus Village and winter in Rovaniemi", "search": "Rovaniemi Santa Claus Village Lapland winter 4K northern lights"},
+    "words": [
+      {"term": "Joulupukki", "meaning": "The Finnish name for Santa Claus. It means 'Yule goat', after an older figure in a goat costume."},
+      {"term": "Arctic Circle", "meaning": "The line around the top of the world north of which the sun does not set on at least one summer day each year."},
+      {"term": "Sauna", "meaning": "The Finnish hot steam bath, and one of the few Finnish words used the world over."}
+    ],
+    "sources": "Wikipedia (Rovaniemi, Santa Claus Village, Joulupukki); Wikivoyage"
+  },
+  {
+    "day": 56,
+    "title": "Macao: a little Portugal in China",
+    "text": [
+      "Across the water from Hong Kong lies Macao, where street signs are in Chinese and Portuguese and the squares are paved in black and white waves, just as in Lisbon. Portuguese traders ran it for more than 400 years, until it was returned to China at midnight on 20 December 1999. The name comes from A-Ma, a goddess who looks after sailors. Her temple, built in 1488, was here before the Portuguese were.",
+      "The landmark is a church that is only a front wall. The Jesuits built St. Paul's in the early 1600s, with help from Japanese Christians who had fled persecution at home. During a typhoon in 1835 it caught fire and burned, leaving the great stone face alone at the top of 68 steps. Look closely and you will find Chinese lions beside the saints. UNESCO listed the historic centre in 2005.",
+      "There is another Macao too, of giant casinos and bright lights, which takes in far more from gambling than Las Vegas does. You can enjoy it for free just by walking through the lobbies. For peace and quiet, head south to Coloane, a village of pastel houses and small chapels, with beaches nearby.",
+      "October to December is the best time, mild and dry; summer is hot, wet and open to typhoons. Practical tip: ferries from Hong Kong take about an hour, and buses cross the long sea bridge in about 40 minutes. It makes a fine day trip, but stay the night if you can, when the day visitors leave the old squares. The old town has steep lanes and steps, so take a taxi up and walk down."
+    ],
+    "note_title": "Don't miss",
+    "note": "Eat a warm egg tart at Lord Stow's Bakery in Coloane village. Andrew Stow, an English pharmacist, opened it in 1989, and his version of the Portuguese custard tart became a craze across Asia.",
+    "watch": {"label": "Senado Square, the Ruins of St. Paul's and Coloane", "search": "Macau old town walking tour 4K Senado Square Ruins of St Paul's Coloane"},
+    "words": [
+      {"term": "Calçada", "meaning": "Portuguese paving of small black and white stones set in patterns."},
+      {"term": "Macanese", "meaning": "The community of mixed Portuguese and Asian families in Macao, and their cooking, which blends both worlds."},
+      {"term": "Largo", "meaning": "Portuguese for a small public square. You will see it on the street signs."}
+    ],
+    "sources": "Wikipedia (Macau, Historic Centre of Macau, Ruins of Saint Paul's); Macao Magazine; South China Morning Post; Wikivoyage"
+  },
+  {
+    "day": 57,
+    "title": "Newgrange: Ireland's winter sunrise",
+    "text": [
+      "This is the darkest week of the year, and the right time to visit a place built for it. About 40 km north of Dublin, on a rise above the River Boyne, stands Newgrange, a great round mound of earth and stone about 85 metres wide. Farming people built it around 3100 BC. That makes it some 500 years older than the Great Pyramid of Giza.",
+      "Inside, a narrow passage about 19 metres long leads to a small stone room with a high, stepped roof. Above the entrance is an opening, like a little window. For a few mornings around the winter solstice, the rising sun shines through it, creeps along the passage and lights the floor of the room for about 17 minutes. Then the dark returns. The archaeologist Michael O'Kelly saw it on 21 December 1967, the first person in modern times known to have done so.",
+      "Nobody knows exactly what the builders believed, but it is hard not to feel it: the year has turned and the light is coming back. Around the base are huge stones carved with spirals and diamonds. Newgrange and its neighbours, Knowth and Dowth, have been a UNESCO World Heritage Site since 1993, under the Irish name Brú na Bóinne.",
+      "Late spring to early autumn brings long days and green fields, though tours fill up weeks ahead in summer. Practical tip: you can only visit from the official visitor centre, with a guide and a shuttle bus, so book in advance. The passage is cramped, dim and uneven. If that does not appeal, take the outside tour and see the copy of the passage and chamber in the visitor centre, which is wheelchair accessible."
+    ],
+    "note_title": "Don't miss",
+    "note": "Enter the lottery. Each year tens of thousands of people apply to stand inside at sunrise around the solstice, and only 60 names are drawn, each with a guest. The odds are long and the weather is Irish, but somebody has to win.",
+    "watch": {"label": "The winter solstice sunrise inside Newgrange", "search": "Newgrange winter solstice sunrise chamber light Ireland"},
+    "words": [
+      {"term": "Solstice", "meaning": "The shortest or longest day of the year. In our half of the world the winter one falls around 21 December."},
+      {"term": "Passage tomb", "meaning": "A burial mound with a stone passage leading to a room at its heart."},
+      {"term": "Sláinte", "meaning": "Said 'SLAWN-cha': 'health', the Irish way to say cheers."}
+    ],
+    "sources": "Heritage Ireland; Newgrange.com; Wikipedia (Newgrange); Wikivoyage"
+  },
+  {
+    "day": 58,
+    "title": "Manila: the longest Christmas in the world",
+    "text": [
+      "Nobody does Christmas like the Philippines. The carols start in September, the first of what Filipinos call the 'ber months', and the season can run well into January. Homes and streets are hung with parols, star-shaped lanterns that stand for the Star of Bethlehem. From 16 to 24 December, churches fill before dawn for nine early Masses called Simbang Gabi, and stalls outside sell hot rice cakes with butter and coconut.",
+      "The capital, Manila, is vast and noisy, but its heart is a small walled city called Intramuros, founded by the Spanish in 1571. In early 1945, the battle to free Manila from the Japanese flattened nearly all of it, and more than 100,000 civilians died. One church was left standing: San Agustin, completed in 1607 and the oldest stone church in the country. It had already come through a long list of earthquakes. UNESCO listed it in 1993 with three other Baroque churches.",
+      "At the tip of the walled city is Fort Santiago, now a park. José Rizal, the doctor and writer who became the national hero, was held here before the Spanish executed him in 1896. Bronze footprints in the ground trace his last walk. Many Canadians will feel at home in Manila quickly, since so many of our neighbours, nurses and caregivers have family here.",
+      "December to February is the cooler, drier season. April and May are very hot, and typhoons are most likely in the second half of the year. Practical tip: allow plenty of time for the traffic, and see Intramuros in the early morning. Canada advises a high degree of caution in the Philippines and warns against travel to much of Mindanao, in the far south, so read the advice before you book."
+    ],
+    "note_title": "Don't miss",
+    "note": "Take a kalesa, a small horse-drawn carriage, around the walls of Intramuros. Agree on the route and the price before you climb in, then sit back and let the city slow down.",
+    "watch": {"label": "Giant Christmas lanterns and old Intramuros", "search": "Giant Lantern Festival San Fernando Pampanga Intramuros Manila Christmas 4K"},
+    "words": [
+      {"term": "Parol", "meaning": "The star-shaped Christmas lantern of the Philippines, once made of bamboo and paper."},
+      {"term": "Noche Buena", "meaning": "The big family feast on Christmas Eve, after midnight Mass."},
+      {"term": "Maligayang Pasko", "meaning": "Merry Christmas, in Filipino."}
+    ],
+    "sources": "Wikipedia (Christmas in the Philippines, Intramuros, San Agustin Church, Fort Santiago); Wikivoyage; Government of Canada (travel.gc.ca)"
+  },
+  {
+    "day": 59,
+    "title": "Salzburg and the night of 'Silent Night'",
+    "text": [
+      "On Christmas Eve 1818, in the village church of Oberndorf, a little north of Salzburg, two men sang a new song with a guitar. Joseph Mohr, the young priest, had written the words two years before. Franz Xaver Gruber, a village schoolteacher who was also the church organist, had just made the tune. It was 'Stille Nacht', our 'Silent Night', and it has since been translated into about 300 languages.",
+      "You may have heard that the church organ had broken down that very day. That part is probably just a good story. The old church was ruined by repeated floods, and a small eight-sided chapel, finished in 1937, now stands on the spot. Visitors come every Christmas to hear the carol where it began.",
+      "Salzburg itself was built on salt, which is what its name means. Prince-archbishops ruled it for centuries and filled it with domes, fountains and squares. Their fortress, Hohensalzburg, begun in 1077, still sits on the cliff above. Mozart was born here on 27 January 1756, on the third floor of a house on Getreidegasse that has been a museum since 1880. UNESCO listed the old town in 1996. And yes, 'The Sound of Music' was filmed here too, with Maria and the children singing 'Do-Re-Mi' around the fountain in the Mirabell Gardens.",
+      "May, June and September are lovely. In July and August the music festival fills every bed, and from late November the Christmas market glows below the fortress. Practical tip: a funicular, first opened in 1892, takes you up to the fortress in moments. The old town is compact and best seen on foot. For Oberndorf, take the local train from Salzburg's main station; the chapel is a short walk at the other end."
+    ],
+    "note_title": "Don't miss",
+    "note": "Tonight, if you can, sing one verse of 'Silent Night' softly, with only a guitar or no music at all. That is how it was first heard, 208 years ago this evening.",
+    "watch": {"label": "The Silent Night Chapel and Salzburg at Christmas", "search": "Silent Night Chapel Oberndorf Stille Nacht Salzburg Christmas 4K"},
+    "words": [
+      {"term": "Stille Nacht", "meaning": "'Silent Night', in the German of its first singers."},
+      {"term": "Mozartkugel", "meaning": "A round chocolate with marzipan inside, invented by the Salzburg confectioner Paul Fürst."},
+      {"term": "Frohe Weihnachten", "meaning": "Merry Christmas, in German."}
+    ],
+    "sources": "Wikipedia (Silent Night, Franz Xaver Gruber, Salzburg, Mozart's birthplace, Mirabell Palace); Austria.info; Wikivoyage"
+  },
+  {
+    "day": 60,
+    "title": "Myra: the first home of Saint Nicholas",
+    "text": [
+      "Merry Christmas. Today we go looking for the man behind the red suit, and the trail leads not to the North Pole but to a warm, sunny corner of Asia. In the 300s, the town of Myra, on the Mediterranean coast of what is now Türkiye, had a bishop named Nicholas. Very little is known about him for certain. The best-loved story tells of a poor man with three daughters and no money for their weddings. One night after another, Nicholas secretly threw a bag of gold through the window.",
+      "He is said to have died on 6 December 343, and that is still his feast day. The Dutch called him Sinterklaas, and from that came our Santa Claus. The town today is called Demre. Its Church of Saint Nicholas was built in AD 520 over an older one, and for centuries it lay half buried in river mud. Inside are faded wall paintings of his life and a broken stone tomb, thought to have been his. In 1087 his bones were carried off to Bari, in Italy, where they remain.",
+      "Just outside town are the ruins of Myra itself: a fine Roman theatre, and beside it a cliff carved with tombs that look like little houses and temples stacked one above another. They were made by the Lycians, who lived on this coast long before the Romans. The Bible says Saint Paul changed ships here on his way to Rome.",
+      "Spring and autumn are the best seasons; summer is very hot, with a risk of wildfires along the coast. Practical tip: Demre is on the coast road between Antalya and Fethiye, so hire a driver for the day and enjoy the sea views. The church floor is uneven, so go slowly. Check Canada's travel advice for Türkiye; the areas it warns against are along the Syrian and Iraqi borders and in the far southeast, a long way from here."
+    ],
+    "note_title": "Don't miss",
+    "note": "Take a boat along Kekova Island, near Demre, where the walls and stairways of a town broken by an earthquake in the 100s run down into clear water. Swimming over the ruins is not allowed, so it is a trip for sitting and looking.",
+    "watch": {"label": "The Church of Saint Nicholas and the rock tombs of Myra", "search": "Demre St Nicholas Church Myra rock tombs Kekova 4K Turkey"},
+    "words": [
+      {"term": "Sinterklaas", "meaning": "The Dutch Saint Nicholas, who gave us the name Santa Claus."},
+      {"term": "Lycia", "meaning": "The ancient name for this mountainous stretch of the Turkish coast."},
+      {"term": "Relic", "meaning": "Something left by a saint, often a bone, kept and honoured by believers."}
+    ],
+    "sources": "Wikipedia (Saint Nicholas, St. Nicholas Church in Demre, Myra, Kekova); Wikivoyage; Government of Canada (travel.gc.ca)"
+  },
+  {
+    "day": 61,
+    "title": "Ortona: a Canadian Christmas in Italy",
+    "text": [
+      "Ortona is a small seaside town on Italy's Adriatic coast, in the region of Abruzzo. It has a castle above the harbour and a cathedral that has kept the relics of Saint Thomas, the doubting apostle, since 1258. Few Canadians would know its name, except for what happened there over Christmas in 1943.",
+      "In that December, Canadian soldiers fought their way across the Moro River and into the town, against some of Germany's best paratroopers. The streets were blocked and mined, so the men of the Loyal Edmonton Regiment and Vancouver's own Seaforth Highlanders of Canada blew holes through the walls and moved from house to house without stepping outside. It took eight days. The Germans pulled out on 28 December. More than 500 Canadians died in that month's fighting, and well over a thousand townspeople were killed as well.",
+      "On Christmas Day, a few blocks from the front, the Seaforths set tables in a battered church, Santa Maria di Costantinopoli, with tablecloths and china found in the ruins. The companies came out of the line in turns for roast pork, applesauce and mashed potatoes, while someone played 'Silent Night' on the organ. Then they went back. For some it was their last meal. The regiment, still based at its armoury on Burrard Street in Vancouver, holds an Ortona dinner in their memory every year.",
+      "Late spring and early autumn are best; summer is beach season and busy. Practical tip: the Moro River Canadian War Cemetery is about 5 km south of town, on high ground near the sea, so take a taxi or a car. Of its 1,615 graves, 1,375 are Canadian. In town, a small museum tells the story of the battle."
+    ],
+    "note_title": "Don't miss",
+    "note": "South of Ortona, have lunch on a trabocco, an old wooden fishing platform standing on stilts over the sea. Several are now little restaurants, and a mostly flat walking and cycling path on the old railway line passes by.",
+    "watch": {"label": "Christmas in Ortona, 1943, and the town today", "search": "Ortona Christmas dinner 1943 Seaforth Highlanders of Canada Moro River cemetery"},
+    "words": [
+      {"term": "Mouse-holing", "meaning": "Moving through a row of houses by breaking holes in the walls between them, to stay out of the street."},
+      {"term": "Trabocco", "meaning": "A spidery wooden fishing platform with a large net, found along this part of the Adriatic."},
+      {"term": "Buon Natale", "meaning": "Merry Christmas, in Italian."}
+    ],
+    "sources": "Veterans Affairs Canada; Wikipedia (Battle of Ortona, Ortona, Trabucco, Seaforth Highlanders of Canada)"
+  },
+  {
+    "day": 62,
+    "title": "Bhutan: the land of the thunder dragon",
+    "text": [
+      "High in the Himalayas, between India and China, is a kingdom of fewer than a million people that its own citizens call Druk Yul, the Land of the Thunder Dragon. Bhutan kept to itself for a very long time. Television and the internet were only allowed in 1999. It became a parliamentary democracy in 2008, with a king people are very fond of, and it is famous for saying that happiness should count for as much as money.",
+      "About seven tenths of the country is forest. In the valleys stand the dzongs, huge white fortresses with red and gold woodwork, which are still used as monasteries and government offices. The loveliest may be at Punakha, built in 1637 and 1638 where two rivers meet. The king was married there in 2011.",
+      "The picture everyone knows is Paro Taktsang, the Tiger's Nest, a cluster of temples clinging to a cliff about 900 metres above the valley floor. A holy man is said to have flown there on the back of a tigress. The monastery dates from 1692. It burned in 1998 and was carefully rebuilt.",
+      "October and November have the clearest skies, and spring brings the flowers. Winter is cold but bright, and milder down in Punakha. Practical tip: you arrange a trip to Bhutan through a licensed tour company, and visitors pay a daily government fee on top of the other costs, so ask for the full price in writing. The Tiger's Nest is over 3,100 metres up and the walk takes most people the better part of a day. There is a cafeteria about halfway with a splendid view, and that is a perfectly good place to stop. Talk to your doctor first about the altitude."
+    ],
+    "note_title": "Don't miss",
+    "note": "In winter, visit the Phobjikha Valley, where rare black-necked cranes come from late October to mid February. Bhutanese people consider them sacred, and you can watch quietly from a distance.",
+    "watch": {"label": "The Tiger's Nest and the dzong at Punakha", "search": "Bhutan Tiger's Nest Paro Taktsang Punakha Dzong 4K"},
+    "words": [
+      {"term": "Dzong", "meaning": "A Bhutanese fortress that serves as both monastery and local government."},
+      {"term": "Ema datshi", "meaning": "The national dish: hot chillies cooked with cheese. The chillies are the vegetable, not the spice."},
+      {"term": "Tshechu", "meaning": "A religious festival with masked dances, held in the courtyard of a dzong."}
+    ],
+    "sources": "Wikipedia (Bhutan, Paro Taktsang, Punakha Dzong, Phobjikha Valley); Government of Canada (travel.gc.ca); Audley Travel; Wikivoyage"
+  },
+  {
+    "day": 63,
+    "title": "Ljubljana and Lake Bled",
+    "text": [
+      "Slovenia is a small green country tucked between Italy, Austria, Hungary and Croatia, independent since 1991. Its capital, Ljubljana, has about 300,000 people, a castle on a hill and a river lined with café tables. Say it 'lyoo-BLYAH-na'.",
+      "The look of the city is largely the work of one man, the architect Jože Plečnik. In the 1930s he took a plain old bridge and gave it a footbridge on either side, so that it opens like a fan toward the main square. His work in Ljubljana was listed by UNESCO in 2021. A little downstream is the Dragon Bridge, finished in 1901 and guarded by four green dragons, the symbol of the town.",
+      "An hour or so to the northwest is Lake Bled, and it really does look like the postcards: a clear lake with mountains behind, a castle on a cliff, and a small island with a church. The emperor gave land here to a bishop in 1004, and the castle goes back about that far. You reach the island in a pletna, a broad wooden boat with an awning, rowed by a man standing at the back. In 1740 the right to carry pilgrims was given to 22 local families, and the job has been closely guarded ever since.",
+      "May, June and September are best. Summer weekends are crowded, and winter is peaceful, with lights in the capital and sometimes ice on the lake. Practical tip: from the boat landing, 99 stone steps climb to the island church, so take your time or stay by the water. The path around the lake is about 6 km and mostly flat. A funicular goes up to Ljubljana's castle, and for Bled's, take a taxi or a horse-drawn carriage."
+    ],
+    "note_title": "Don't miss",
+    "note": "Sit down by the lake with a slice of Bled cream cake, a tall square of custard and cream between crisp pastry. The Park Hotel has made it since 1953 and has sold millions of them.",
+    "watch": {"label": "Lake Bled, its island church and the streets of Ljubljana", "search": "Lake Bled Slovenia 4K island church pletna boat Ljubljana walk"},
+    "words": [
+      {"term": "Pletna", "meaning": "The flat-bottomed wooden boat that carries visitors to Bled's island."},
+      {"term": "Kremšnita", "meaning": "Said 'KREM-shnee-ta': the famous cream cake of Bled."},
+      {"term": "Hvala", "meaning": "Thank you, in Slovenian."}
+    ],
+    "sources": "Wikipedia (Ljubljana, Lake Bled, Kremna rezina); Wikivoyage; Rome2Rio"
+  },
+  {
+    "day": 64,
+    "title": "Saigon and the Mekong Delta",
+    "text": [
+      "We have been to Hanoi and Hoi An; now to the hot, hurrying south of Vietnam. Saigon was the capital of the French colony of Cochinchina and later of South Vietnam. In 1976, after the war, it was renamed Ho Chi Minh City, though plenty of people still say Saigon. It is the country's biggest city, and in the morning rush it seems every person in it owns a motorbike.",
+      "The French left some handsome buildings. The Central Post Office, finished in 1891, has a ceiling like a grand railway station and two huge painted maps from 1892. People will tell you Gustave Eiffel designed it, but he did not. Next door is the red-brick cathedral, built with bricks shipped from Toulouse; it has been under repair, so expect some scaffolding. A short walk away is the Independence Palace. On 30 April 1975 a tank rolled through its front gate, and the long war was over. The rooms are kept much as they were.",
+      "Southwest of the city, the Mekong, more than 4,300 km from its source on the Tibetan Plateau, spreads out into the sea. The Vietnamese call it the River of Nine Dragons. The delta grows about half the country's rice, along with coconuts, mangoes and dragon fruit, and life is lived on the water. At Cai Rang, near the city of Can Tho, traders still sell from their boats at dawn, with a pineapple or a pumpkin tied to a tall pole to show what is on board. Roads and bridges have taken much of the business away, so the market is smaller than it was.",
+      "December to April is the dry season and the best time. From May to November, expect a downpour most afternoons. Practical tip: Can Tho is a drive of three hours or more from the city, so stay overnight rather than rushing there and back. Boats to the market leave around half past five in the morning, which is also the coolest and loveliest hour of the day."
+    ],
+    "note_title": "Don't miss",
+    "note": "Have breakfast on the water at Cai Rang. Small boats sell hot noodle soup and coffee, handed across to you while the sun comes up. By eight o'clock it is mostly over.",
+    "watch": {"label": "The Cai Rang floating market and old Saigon", "search": "Cai Rang floating market Can Tho Mekong Delta 4K Saigon post office"},
+    "words": [
+      {"term": "Delta", "meaning": "The flat, fan-shaped land a river builds where it splits up and meets the sea."},
+      {"term": "Cuu Long", "meaning": "'Nine dragons': the Vietnamese name for the Mekong where it divides near the sea."},
+      {"term": "Ca phe sua da", "meaning": "Strong Vietnamese coffee with condensed milk, poured over ice."}
+    ],
+    "sources": "Wikipedia (Ho Chi Minh City, Saigon Central Post Office, Independence Palace, Mekong, Mekong Delta); Wikivoyage; Local Vietnam"
+  },
+  {
+    "day": 65,
+    "title": "Madeira: flowers and fireworks",
+    "text": [
+      "Madeira is a green volcanic island far out in the Atlantic, about 1,000 km from Lisbon and closer to Africa than to Europe, but it has been Portuguese since sailors claimed it in 1419. It rises steeply from the sea to peaks of more than 1,800 metres, and the weather is so mild that people have come here for their health since long before there were airplanes.",
+      "The capital, Funchal, climbs the slopes around a wide bay like seats around a stage. On New Year's Eve that is exactly what it becomes. At midnight, fireworks go up from all around the bay, while cruise ships gather offshore to watch. The show at the end of 2006 was named the largest in the world by Guinness World Records.",
+      "A cable car floats up from the waterfront to the village of Monte, with its gardens and cool air. In the church there lies Charles, the last emperor of Austria, whose family we met in Vienna. He was sent here in exile and died in 1922, aged only 34. The old way back down is by basket sledge: a wicker sofa on wooden runners, steered by two men in white with straw hats, for about 2 km on ordinary streets. The island's ancient laurel forest, a survivor from millions of years ago, was listed by UNESCO in 1999.",
+      "Any month will do; spring is full of flowers, and winter is mild with some rain. Practical tip: Funchal is steep, so choose a hotel near the waterfront and use taxis for the hills. Footpaths follow the levadas, the island's old water channels. Some are level and easy, but others run beside sheer drops, so ask for a gentle one."
+    ],
+    "note_title": "Don't miss",
+    "note": "Take afternoon tea on the terrace at Reid's Palace, the old cliff-top hotel where Winston Churchill once stayed, or try a small glass of Madeira wine in town.",
+    "watch": {"label": "New Year's Eve fireworks over Funchal bay", "search": "Madeira Funchal New Year's Eve fireworks 4K Monte toboggan"},
+    "words": [
+      {"term": "Levada", "meaning": "A narrow stone channel that carries mountain water to the farms. Madeira has more than 2,000 km of them."},
+      {"term": "Carreiro", "meaning": "One of the men in straw hats who steer the basket sledges of Monte."},
+      {"term": "Feliz Ano Novo", "meaning": "Happy New Year, in Portuguese."}
+    ],
+    "sources": "UNESCO World Heritage Centre; Visit Madeira; Wikipedia (Madeira, Charles I of Austria); Wikivoyage"
+  },
+  {
+    "day": 66,
+    "title": "Nara: 108 bells for the old year",
+    "text": [
+      "On New Year's Eve, temple bells ring out across Japan, slowly, 108 times. Buddhists say we carry 108 troublesome desires, such as greed and envy, and each stroke sends one of them away, so that the new year starts clean. One of the grandest places to hear it is Nara, which was Japan's capital from 710 to 784, before the court moved on and Kyoto was built.",
+      "The great temple here is Todai-ji. Its bronze Buddha, about 15 metres tall, was dedicated in 752, at a ceremony said to have drawn 10,000 monks. The hall around it burned and was rebuilt, and today's version, from 1709, is about 30 percent smaller than the one before it. Even so, it was the largest wooden building in the world until 1998. One of its pillars has a hole said to be the size of the Buddha's nostril. Children wriggle through it for luck, and grown-ups get stuck.",
+      "More than 1,200 deer wander the park and the streets around it. Legend says a god came to Nara riding a white deer, so they have been treated as his messengers ever since. Some have learned to bow for a cracker. A forest path lined with mossy stone lanterns leads to the Kasuga shrine, which has about 3,000 of them in stone and bronze. The monuments of ancient Nara were listed by UNESCO in 1998.",
+      "Spring and autumn are the prettiest seasons; winter is chilly but calm. Practical tip: Nara is only 35 to 45 minutes from Kyoto by train. Choose the Kintetsu line if you can, as its station is closer to the park. The usual circuit of the sights is about 6 km, so use the city bus for part of it. And keep maps and paper bags out of reach, because the deer will eat those too."
+    ],
+    "note_title": "Don't miss",
+    "note": "At midnight on New Year's Eve the great bell of Todai-ji is rung 108 times. Visitors take part in groups of six to eight, so about 800 people get a turn at the rope, and bonfires burn nearby to keep everyone warm.",
+    "watch": {"label": "Todai-ji, the deer park and the New Year's Eve bell", "search": "Nara Todai-ji New Year's Eve bell joya no kane deer park 4K"},
+    "words": [
+      {"term": "Joya no kane", "meaning": "The ringing of the temple bell 108 times on New Year's Eve."},
+      {"term": "Hatsumode", "meaning": "The first visit of the new year to a shrine or temple, to pray for a good year."},
+      {"term": "Shika senbei", "meaning": "The plain crackers sold in the park for feeding the deer. They are not for people."}
+    ],
+    "sources": "Todai-ji Temple; Nara City Tourism Association; Nippon.com; Wikipedia (Todai-ji, Nara); Wikivoyage"
+  },
+  {
+    "day": 67,
+    "title": "Edinburgh: a happy Hogmanay",
+    "text": [
+      "Happy New Year! There is only one place to wake up this morning, with or without a sore head. The Scots call New Year's Eve Hogmanay, and for a long time it mattered more than Christmas. The stern Church of Scotland frowned on Christmas for nearly 400 years, and it only became a public holiday there in 1958. So the fun was saved for the turn of the year, and 2 January is a holiday too, to recover.",
+      "At midnight everyone joins hands and sings 'Auld Lang Syne', written down by Robert Burns in 1788 from an older song. We owe a little of its fame to a Canadian. Guy Lombardo, born in London, Ontario, played it with his Royal Canadians on New Year's Eve broadcasts for decades. Then comes first-footing: the first person over your doorstep after midnight brings luck, especially a tall, dark-haired man with shortbread, coal or whisky in his hands.",
+      "Edinburgh's castle sits on the plug of an old volcano. From it the Royal Mile runs down the ridge to the Palace of Holyroodhouse, past dark, narrow lanes. Across the valley is the elegant New Town, new in the 1760s. UNESCO listed the two together in 1995. Nova Scotia has a place here as well. In the 1620s, gentlemen taking the title of Baronet of Nova Scotia were handed a lump of earth beside the castle to stand for the soil of the colony, which saved them the voyage.",
+      "May to September is the most comfortable time; August is packed with festivals, and winter days are short and windy. Practical tip: the city is all ups and downs, so take a bus or taxi to the castle and walk down the Royal Mile. Trams run from the airport into the centre."
+    ],
+    "note_title": "Don't miss",
+    "note": "Be near the castle at one o'clock. A gun has been fired there since 1861 so that ships on the Firth of Forth could set their clocks. It still goes off every day except Sundays, Good Friday and Christmas Day, and visitors always jump.",
+    "watch": {"label": "Edinburgh's Hogmanay and the Royal Mile", "search": "Edinburgh Hogmanay fireworks castle Royal Mile walking tour 4K"},
+    "words": [
+      {"term": "Hogmanay", "meaning": "The Scottish name for New Year's Eve and its celebrations."},
+      {"term": "Auld lang syne", "meaning": "Scots for 'old long since', or times long past."},
+      {"term": "Black bun", "meaning": "A very dark, rich fruit cake in pastry, a traditional first-footing gift."}
+    ],
+    "sources": "Edinburgh Castle; Wikipedia (Hogmanay, Auld Lang Syne, Guy Lombardo, Edinburgh); Wikivoyage"
+  },
+  {
+    "day": 68,
+    "title": "Harbin: a city made of ice",
+    "text": [
+      "If you think our winters are cold, meet Harbin, in China's far northeast. The average temperature in January, day and night together, is about minus 17°C. Other cities might complain. Harbin builds castles. Every winter, workers saw thick blocks of ice out of the frozen Songhua River and stack them into palaces, towers and slides, with coloured lights glowing inside.",
+      "It began in 1963 with a garden party of ice lanterns, and became a yearly festival in 1985. The biggest site, the Ice and Snow World, is rebuilt from nothing each year and now covers more than a square kilometre. It usually opens in the second half of December, the official festival starts in early January, and it all lasts until the weather warms and the palaces melt back into the river.",
+      "The city itself is a surprise. It was a small place until 1898, when the Russians came to build a railway across Manchuria. After the Russian Revolution many more arrived as refugees, and by the early 1920s there were about 120,000 of them. They left behind the green-domed Cathedral of Saint Sophia, completed in 1932 and now a museum, and Central Street, a pedestrian avenue of cobblestones 1.4 km long, lined with European buildings.",
+      "January is the time for ice; summer is pleasantly warm. Practical tip: fast trains from Beijing take about four and a half to five and a half hours. Bring more layers than you think you need, with proper winter boots, and keep your phone in an inside pocket, because the cold drains batteries quickly. Warm up indoors often. If you have heart or breathing trouble, ask your doctor before going out in such cold. As always, check Canada's travel advice for China."
+    ],
+    "note_title": "Don't miss",
+    "note": "Arrive at the Ice and Snow World in the middle of the afternoon, see the ice in daylight, and stay until the lights come on between four and half past four. The whole frozen city turns red, blue and gold.",
+    "watch": {"label": "The Harbin Ice and Snow World after dark", "search": "Harbin Ice and Snow World night 4K ice festival Saint Sophia Cathedral"},
+    "words": [
+      {"term": "Manchuria", "meaning": "An older name for the northeast of China."},
+      {"term": "Ice lantern", "meaning": "A lamp made by freezing water in a mould and setting a light inside. They were the start of Harbin's festival."},
+      {"term": "Xinnian kuaile", "meaning": "Said 'shin-nyen kwhy-luh': Happy New Year, in Mandarin Chinese."}
+    ],
+    "sources": "People's Daily Online; Wikipedia (Harbin Ice and Snow Sculpture Festival, Harbin, Saint Sophia Cathedral); Trip.com; Wikivoyage"
+  },
+  {
+    "day": 69,
+    "title": "Iceland: fire, ice and hot water",
+    "text": [
+      "A Norseman named Ingólfur Arnarson is said to have settled here around 874. He saw steam rising from the hot springs and called the place Reykjavík, 'smoky bay'. It is now the most northerly capital of any independent country, and nearly two thirds of Icelanders live in or around it. In early January there are fewer than five hours of daylight, but it is milder than you would think. The average in the capital is just above freezing.",
+      "The classic outing is the Golden Circle, a day trip of three great sights. The first is Thingvellir, a valley where the plates of North America and Europe are slowly pulling apart. Icelanders held their first parliament there in the year 930, and UNESCO listed it in 2004. Next is Strokkur, a hot spring that shoots into the air every 10 to 15 minutes. Its neighbour, Geysir, gave us the word 'geyser'. Last is Gullfoss, the 'golden falls', which drops 32 metres in two steps into a deep canyon.",
+      "Canada has its own piece of Iceland. In 1875 a group of Icelanders seeking a better life settled on the shore of Lake Winnipeg and founded New Iceland, around what is now Gimli, Manitoba. For some years they ran it under their own laws, and the community is still proud of its roots.",
+      "June to August has the best weather and almost endless light; September to March has the northern lights. Practical tip: in winter, leave the driving to a tour bus, as wind and ice can close roads with little warning. Wear ice grips on your boots, and expect some paths at the waterfalls to be shut. In town, a lift goes up the tower of Hallgrímskirkja, the tall church that looks like columns of lava, for a view over the coloured roofs."
+    ],
+    "note_title": "Don't miss",
+    "note": "Go for a soak in a neighbourhood swimming pool. The outdoor hot tubs are heated by the earth itself, and this is where Icelanders meet to talk over the news. UNESCO added the custom to its living heritage list in 2025.",
+    "watch": {"label": "The Golden Circle in winter", "search": "Iceland Golden Circle winter 4K Thingvellir Strokkur Gullfoss Reykjavik"},
+    "words": [
+      {"term": "Althing", "meaning": "Iceland's parliament, founded in 930 and one of the oldest in the world."},
+      {"term": "Yule Lads", "meaning": "Thirteen mischievous brothers who come to town one by one before Christmas. The last goes home on 6 January."},
+      {"term": "Takk", "meaning": "Thanks, in Icelandic."}
+    ],
+    "sources": "UNESCO Intangible Cultural Heritage; Visit Iceland; The Canadian Encyclopedia; Wikipedia (Reykjavík, Thingvellir, Golden Circle, Gullfoss, Hallgrímskirkja, Yule Lads)"
+  },
+  {
+    "day": 70,
+    "title": "Kuching: cats and orangutans in Borneo",
+    "text": [
+      "Borneo is one of the largest islands on earth, and it sounds like the end of the world. In fact its friendliest gateway, Kuching, is an easygoing river city with good hotels and wonderful food. It is the capital of Sarawak, a state of Malaysia.",
+      "Its history reads like an adventure novel. In 1841 an Englishman, James Brooke, was made Rajah of Sarawak, and his family ruled it as their own kingdom for a hundred years. They were known as the White Rajahs. The last of them handed it to Britain in 1946. Their palace, the Astana, and their little white fort still face the town across the river, and small wooden ferries, with a roof and a boatman, take you over in a few minutes.",
+      "In Malay, 'kucing' means cat. Nobody is sure that is where the name came from, but the city has run with it. There are cat statues and even a Cat Museum. The splendid Borneo Cultures Museum, opened in 2022, tells the story of the island's many peoples. And about 20 km away, at the Semenggoh Wildlife Centre, orangutans that were orphaned or rescued, and their children, live free in the forest. Rangers put out fruit twice a day, and with luck a few of them swing in to eat.",
+      "June to August is the driest time. January is the wettest month of the year, so bring an umbrella or save this one for our summer. It is hot all year round. Practical tip: go to Semenggoh for the morning feeding, when it is cooler, and keep well back from the animals. They are free to stay away, so sightings are never guaranteed. Canada advises extra caution on the east coast of Sabah, the state at the other end of Borneo, but not here."
+    ],
+    "note_title": "Don't miss",
+    "note": "Walk the riverfront promenade at sunset, when the call to prayer drifts across the water. Next morning, have a bowl of Sarawak laksa for breakfast, and go early, because the best stalls sell out.",
+    "watch": {"label": "Kuching's waterfront and the orangutans of Semenggoh", "search": "Kuching waterfront Sarawak 4K Semenggoh orangutan feeding"},
+    "words": [
+      {"term": "Orangutan", "meaning": "From the Malay for 'person of the forest': the great red ape of Borneo and Sumatra."},
+      {"term": "Sarawak laksa", "meaning": "Thin rice noodles in a spicy coconut and shrimp broth, with chicken, prawns and strips of omelette."},
+      {"term": "Tambang", "meaning": "The small covered boat that ferries people across the Sarawak River."}
+    ],
+    "sources": "Sarawak Museum Department; Lonely Planet; Wikipedia (Kuching, Laksa); Wikivoyage; Government of Canada (travel.gc.ca)"
+  },
+  {
+    "day": 71,
+    "title": "Cologne: the city of the Three Kings",
+    "text": [
+      "Tomorrow, 6 January, is Epiphany, the day the Three Wise Men reached the stable. If you ask people in Cologne where they ended up, they will point to their cathedral. In 1164 the archbishop brought bones said to be those of the Three Kings from Milan. A golden shrine was made to hold them, and it still shines behind the high altar.",
+      "So many pilgrims came that the old church would not do. The first stone of a new one was laid in 1248, but the money and the will ran out, and for some 300 years it stood half finished. It was finally completed in 1880, to the medieval plan, 632 years after it was begun. At 157 metres it was the tallest building in the world for four years. In the Second World War it was hit by 14 bombs, yet it stayed upright while the city around it was destroyed. UNESCO listed it in 1996.",
+      "In many German towns at this time of year, children dressed as the kings go from house to house, singing and collecting for children in need. They chalk a blessing over the door: the year, with the letters C, M and B. Some say these stand for Caspar, Melchior and Balthasar, others for a Latin blessing on the house.",
+      "Cologne is also a fine start for the Rhine. Upstream, between Koblenz and Rüdesheim, the river runs for 65 km through a gorge of vineyards and some 40 castles, a UNESCO site since 2002. Late spring and early autumn are best for a cruise. Practical tip: the cathedral is right outside the main station, so you can see it even between trains. Since July 2026 sightseers need a ticket, though people coming to pray enter free. The tower has 533 steps, so let your eyes do the climbing."
+    ],
+    "note_title": "Don't miss",
+    "note": "Look for the south window by the artist Gerhard Richter, made in 2007 of 11,500 small squares of coloured glass. On a sunny day it scatters bright patches of light across the old stone floor.",
+    "watch": {"label": "Cologne Cathedral and the castles of the Rhine", "search": "Cologne Cathedral inside 4K Shrine of the Three Kings Rhine Gorge castles cruise"},
+    "words": [
+      {"term": "Dom", "meaning": "German for cathedral. In Cologne there is only one that matters."},
+      {"term": "Sternsinger", "meaning": "'Star singers': the children who sing from door to door as the Three Kings."},
+      {"term": "Kölsch", "meaning": "The local beer, served in a slim little glass. The waiter keeps bringing more until you put your coaster on top."}
+    ],
+    "sources": "Cologne Cathedral; Wikipedia (Cologne Cathedral, Star singers, Rhine Gorge, Kölsch); Wikivoyage"
+  },
+  {
+    "day": 72,
+    "title": "Kanazawa: gold leaf and snowy pines",
+    "text": [
+      "On the side of Japan that faces the Asian mainland, where winter brings wet, heavy snow, is one of the country's most graceful cities. Kanazawa was the castle town of the Maeda family, among the richest lords in Japan. They spent their money on gardens, tea, theatre and crafts, and the city has kept its good taste ever since.",
+      "It was also one of the few large Japanese cities spared from bombing in the Second World War, so you can still wander among old wooden houses. Higashi Chaya is a district of teahouses where geisha performed behind lattice windows. Nagamachi was the quarter of the samurai. The name Kanazawa means 'marsh of gold', after a tale of a peasant who found gold flakes while digging potatoes. Fittingly, almost all of Japan's gold leaf is made here.",
+      "The great treasure is Kenroku-en, counted among the three finest gardens in Japan. The Maeda lords worked on it from the 1620s to the 1840s. It has thousands of trees, a fountain that runs without any pump, and a stone lantern standing with one leg in the pond. From November to the middle of March, gardeners tie ropes from tall poles down to the branches of the pines, like the ribs of an umbrella, so that the weight of the snow will not break them.",
+      "Spring and autumn are lovely, and winter has the snow and the crab. Practical tip: the bullet train from Tokyo takes about two and a half hours. It rains a great deal, and the locals say you may forget your lunch box but never your umbrella. A loop bus links the main sights, so there is no need for long walks in the wet. In winter, wear boots with a good grip."
+    ],
+    "note_title": "Don't miss",
+    "note": "See Kenroku-en on a snowy morning, soon after it opens, when the roped pines are white and the paths are quiet. Then warm up with a bowl of something hot at Omicho Market, the city's covered food hall.",
+    "watch": {"label": "Kenroku-en garden in the snow and the old teahouse streets", "search": "Kanazawa Kenrokuen snow yukitsuri Higashi Chaya 4K walk"},
+    "words": [
+      {"term": "Yukitsuri", "meaning": "The cone of ropes that holds up a tree's branches under heavy snow."},
+      {"term": "Chaya", "meaning": "A teahouse. In Kanazawa's old districts, it was a place for music and dance by geisha."},
+      {"term": "Jibuni", "meaning": "A thick, warming duck stew, the home dish of Kanazawa."}
+    ],
+    "sources": "Japan National Tourism Organization; Wikipedia (Kanazawa, Kenroku-en); Wikivoyage"
+  },
+  {
+    "day": 73,
+    "title": "The Bay of Kotor: a second Christmas",
+    "text": [
+      "For many Orthodox Christians, Christmas Day is today, 7 January, because their churches still follow the older Julian calendar. One of the most beautiful places to spend it is the Bay of Kotor in Montenegro, down the coast from Dubrovnik. Last night people carried young oak branches to the churches and burned them on big fires, to bring warmth and luck to the coming year.",
+      "The bay winds 28 km inland between steep grey mountains. It looks like a Norwegian fjord, but it is really a drowned river valley. At one point it narrows to 340 metres, and then it opens again into a hidden inner basin. At the far end is Kotor, a walled town of small stone squares. Venice ruled it from 1420 to 1797, and the Catholic cathedral of Saint Tryphon goes back to 1166. Catholics and Orthodox have lived here side by side for centuries. UNESCO listed the region in 1979.",
+      "Up the bay is Perast, a single row of old captains' houses along the water. Offshore is an island that people made themselves. Legend says sailors found a picture of the Virgin Mary on a rock in 1452, and after every safe voyage they dropped another stone there. In time there was room for a church, Our Lady of the Rocks. Every year, on 22 July, the townspeople still row out with stones.",
+      "May, June, September and early October are best. In high summer it is hot, and cruise ships crowd the old town. Winter is quiet and often rainy. Practical tip: the town is car-free and small enough to walk everywhere. The climb up the walls to the fortress has about 1,350 steps, some of them broken, so admire it from a café below. A local bus and a short boat ride will take you to the island."
+    ],
+    "note_title": "Don't miss",
+    "note": "In the little museum on the island, look for the embroidery that a local woman, Jacinta Kunić-Mijović, worked on for 25 years. She stitched her own hair into the picture.",
+    "watch": {"label": "The Bay of Kotor, Perast and Our Lady of the Rocks", "search": "Bay of Kotor Montenegro 4K Perast Our Lady of the Rocks boat"},
+    "words": [
+      {"term": "Badnjak", "meaning": "Said 'BAHD-nyak': the oak log or branch burned on Orthodox Christmas Eve."},
+      {"term": "Ria", "meaning": "A river valley flooded by the sea. A fjord, by contrast, was carved by ice."},
+      {"term": "Mačka", "meaning": "Said 'MATCH-ka': cat. Kotor is so full of them that it has a Cat Museum, like Kuching."}
+    ],
+    "sources": "Wikipedia (Kotor, Bay of Kotor, Our Lady of the Rocks, Badnjak); WhyChristmas.com; Wikivoyage"
+  },
+  {
+    "day": 74,
+    "title": "Sun Moon Lake: Taiwan's quiet heart",
+    "text": [
+      "After the bright lights of Taipei, which we visited on day 22, the Taiwanese like to come here to breathe out. Sun Moon Lake lies in the green mountains in the middle of the island, 748 metres above the sea. It is the largest lake in Taiwan. The eastern part is said to be round like the sun and the western part curved like a new moon.",
+      "This is the home of the Thao, one of Taiwan's Indigenous peoples. Their legend says hunters followed a white deer through the mountains until it led them to the water, full of fish, and they stayed. A marble deer stands on tiny Lalu Island, which the Thao hold sacred. In 1999 a great earthquake struck the region and part of the island sank.",
+      "Temples look down from the hills all around. The Ci'en Pagoda was built in 1971 by President Chiang Kai-shek in memory of his mother. The slopes also grow a fine black tea with a hint of cinnamon and mint. To the south, for lovers of trains, is the Alishan Forest Railway, opened in 1912 to carry timber. Its narrow tracks climb from near sea level to more than 2,200 metres, looping around a mountain on the way, and the full line reopened in July 2024 after years of repairs.",
+      "Autumn, winter and spring are more comfortable than the hot, wet summer. Practical tip: take the high-speed train to Taichung and then a bus, which needs an hour and a half to two hours. Come on a weekday, when it is calmer. Boats cross the lake about twice an hour in some ten minutes, so you can visit the villages and temples with very little walking. The ride around the lake is about 30 km by bicycle, or you can take the bus and keep your feet up."
+    ],
+    "note_title": "Don't miss",
+    "note": "At the Xuanguang Temple pier, join the line for a tea egg, simmered in dark tea and spices. One family's little stall there is known all over Taiwan.",
+    "watch": {"label": "A boat ride on Sun Moon Lake and the Alishan railway", "search": "Sun Moon Lake Taiwan 4K boat Ci'en Pagoda Alishan Forest Railway"},
+    "words": [
+      {"term": "Thao", "meaning": "Said with a soft 'th', to rhyme with 'how': the Indigenous people of Sun Moon Lake, fewer than a thousand in number."},
+      {"term": "Pagoda", "meaning": "A tower of several storeys with a curved roof at each level, usually part of a Buddhist temple."},
+      {"term": "Ruby tea", "meaning": "A popular name for the red-brown black tea of Sun Moon Lake, also known by its number, 18."}
+    ],
+    "sources": "Wikipedia (Sun Moon Lake, Thao people, Lalu Island, Alishan Forest Railway, Taiwanese tea); Rome2Rio; Wikivoyage"
   }
 ];

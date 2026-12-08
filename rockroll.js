@@ -763,5 +763,527 @@ window.LESSONS_ROCK = [
       {"term": "Billboard Hot 100", "meaning": "The main American chart of the week's most popular songs, started in 1958."}
     ],
     "sources": "NPR; Axios; Billboard; Wikipedia"
+  },
+  {
+    "day": 45,
+    "title": "Otis Redding on the dock of the bay",
+    "text": [
+      "Good news: the band has come back for another set, and our rock and roll story carries on. We start in Memphis with Otis Redding, whom we met only in passing on day 14. He was born in Dawson, Georgia, in 1941 and grew up in Macon, Little Richard's home town. In 1962 he drove a guitar player to a session at Stax Records in Memphis. The session ended early, Otis was allowed to sing two songs, and one of them, \"These Arms of Mine,\" became his first hit.",
+      "He had a rough, pleading voice that could make a slow song ache and a fast one jump. He wrote too: \"Respect\" was his before it was Aretha Franklin's. In June 1967 he closed the Saturday night show at the Monterey Pop Festival and won over a crowd of young rock fans who had hardly heard of him.",
+      "That August he stayed on a houseboat at Sausalito, across the bay from San Francisco, and started a quiet song about sitting and watching the water. He finished it in Memphis with Steve Cropper, the guitarist of Booker T. and the M.G.'s, and recorded it in late November, with a few touches added on December 7. It was so different from his other records that people at Stax had their doubts.",
+      "Three days later, on December 10, 1967, his plane crashed into a lake near Madison, Wisconsin. Otis was 26. Four young members of his band, the Bar-Kays, his valet and the pilot died with him, and only one man, Ben Cauley of the Bar-Kays, survived. Cropper mixed the record, adding the gulls and waves Otis had wanted. In March 1968 it became the first No. 1 single in the United States by an artist who had died. Cropper himself died in December 2025, at 84."
+    ],
+    "listen": {"piece": "(Sittin' On) The Dock of the Bay", "composer": "Otis Redding", "year": "1968", "search": "Otis Redding Sittin On The Dock of the Bay"},
+    "listen_for": "The waves and gulls, and Steve Cropper's small guitar answers after each line. Then the famous whistling as the song fades away. It sounds like a man with all the time in the world.",
+    "words": [
+      {"term": "Posthumous", "meaning": "Released, published or awarded after a person's death."},
+      {"term": "Overdub", "meaning": "A new part recorded on top of a recording that already exists."},
+      {"term": "Fade-out", "meaning": "Ending a record by slowly turning the volume down while the music goes on."}
+    ],
+    "sources": "NPR; PBS NewsHour; Wikipedia"
+  },
+  {
+    "day": 46,
+    "title": "Sam Cooke sees a change coming",
+    "text": [
+      "Sam Cooke may have had the smoothest voice in all of American music. He was born in 1931 in Clarksdale, Mississippi, the same town that gave us Ike Turner on day 5, and grew up in Chicago. At 19 he became lead singer of the Soul Stirrers, one of the top gospel groups in the country. When he crossed over to pop, \"You Send Me\" went to No. 1 in December 1957.",
+      "He was also a businessman at a time when few singers were, and fewer Black singers. He started his own record label, SAR, and his own publishing company, so that the money from his songs came to him. He had hit after hit with light, happy records. Then, in 1963, he heard Bob Dylan's \"Blowin' in the Wind,\" and it struck him that a young white man had written the kind of song he ought to be writing himself.",
+      "That October, in Shreveport, Louisiana, Cooke and his party were turned away from a Holiday Inn because they were Black. He protested and was arrested. Out of that came \"A Change Is Gonna Come,\" recorded in Hollywood on January 30, 1964, with a full orchestra arranged by René Hall. He sang it on Johnny Carson's Tonight Show on February 7, just two days before the Beatles appeared on Ed Sullivan.",
+      "He did not live to see it released as a single. On December 11, 1964, he was shot by the manager of a Los Angeles motel. It was ruled justifiable homicide, though some of his family and friends have long had doubts. He was 33. The single came out eleven days later and became an anthem of the civil rights movement. In 2021 Rolling Stone magazine ranked it the third greatest song of all time."
+    ],
+    "listen": {"piece": "A Change Is Gonna Come", "composer": "Sam Cooke", "year": "1964", "search": "Sam Cooke A Change Is Gonna Come"},
+    "listen_for": "The orchestra changes with each section: strings lead at first, then the mournful French horn comes forward, then the rumble of the kettledrums. Over it all is a gospel singer's voice, calm at the start and nearly breaking by the end.",
+    "words": [
+      {"term": "Publishing company", "meaning": "In music, the business that owns a song and collects the money when it is recorded or played."},
+      {"term": "Kettledrums", "meaning": "Large copper-bowled drums, also called timpani, used mostly in orchestras."},
+      {"term": "Civil rights movement", "meaning": "The long campaign, strongest in the 1950s and 1960s, to end legal segregation in the United States."}
+    ],
+    "sources": "NPR; 64 Parishes; Wikipedia"
+  },
+  {
+    "day": 47,
+    "title": "Muscle Shoals: a small town with a big sound",
+    "text": [
+      "Some of the greatest soul and rock records were made in a quiet corner of northern Alabama, beside the Tennessee River. Around 1960 a young man named Rick Hall set up a studio there called FAME, which stood for Florence Alabama Music Enterprises. His first hit was Arthur Alexander's \"You Better Move On\" in 1961, and he put the money into a new building in the town of Muscle Shoals.",
+      "Word spread. Wilson Pickett came to record, and early in 1967 so did Aretha Franklin, who cut \"I Never Loved a Man (The Way I Love You)\" at FAME, the record that turned her career around. Duane Allman, whom we met on day 40, camped in the parking lot in 1968 just to be near the sessions, and talked Pickett into recording \"Hey Jude.\"",
+      "The house band was four local men: Barry Beckett on keyboards, Roger Hawkins on drums, David Hood on bass and Jimmy Johnson on guitar. They were nicknamed the Swampers. In 1969 they fell out with Hall over money and opened their own place, Muscle Shoals Sound, at 3614 Jackson Highway in nearby Sheffield. That December the Rolling Stones spent three nights there and left with \"Brown Sugar\" and \"Wild Horses.\" Lynyrd Skynyrd tipped their hats to the Swampers in \"Sweet Home Alabama.\"",
+      "Today's record was made there by a family. Roebuck \"Pops\" Staples and his children had sung gospel in Chicago churches since 1948, with his daughter Mavis and her deep, smoky voice out front. \"I'll Take You There\" went to No. 1 in the United States in 1972. Its opening was borrowed from a Jamaican hit, \"The Liquidator.\" And yes, harp players, that is a harmonica you hear, played by the engineer, Terry Manning."
+    ],
+    "listen": {"piece": "I'll Take You There", "composer": "The Staple Singers", "year": "1972", "search": "The Staple Singers I'll Take You There 1972"},
+    "listen_for": "David Hood's rolling bass line, which carries the whole song on just two chords. Listen for the harmonica tucked into the groove, and for Mavis calling out to the players when it is their turn to solo.",
+    "words": [
+      {"term": "Groove", "meaning": "The steady, locked-in feel of bass and drums that makes people want to move."},
+      {"term": "Engineer", "meaning": "The person who sets up the microphones and runs the recording equipment."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 48,
+    "title": "James Brown puts it on the one",
+    "text": [
+      "James Brown was born in a poor family in Barnwell, South Carolina, in 1933 and raised in Augusta, Georgia, where he danced for soldiers to earn small change. At 16 he was sent to a juvenile prison for robbery. A young singer named Bobby Byrd heard him there, and Byrd's family helped him get out early. Brown joined Byrd's group, which became the Famous Flames, and \"Please, Please, Please\" was their first hit, in 1956.",
+      "His stage show was like nothing else. He slid, spun, dropped to his knees and begged. At the end his master of ceremonies would drape a cape over his shoulders and lead him off, worn out, until Brown threw off the cape and ran back for more. When his record company did not want to pay for a live album, he paid for it himself. \"Live at the Apollo,\" recorded in Harlem on October 24, 1962, went to No. 2 on the American album chart.",
+      "Then he changed the beat. Most popular music leans on beats two and four, the backbeat we have talked about since day 1. Brown told his band to come down hard on the first beat of every bar, which he called \"the one,\" and to treat every instrument as if it were a drum. The result was funk, and a great deal of dance music and hip-hop grew from it.",
+      "Today's record, made in Charlotte, North Carolina, in February 1965, is often named as the turning point. It spent eight weeks at No. 1 on the rhythm and blues chart, gave him his first pop top ten hit and won his first Grammy. On April 5, 1968, the night after Martin Luther King Jr. was killed, his concert in Boston was shown live on television to help keep the city calm. He died on Christmas Day, 2006, at 73."
+    ],
+    "listen": {"piece": "Papa's Got a Brand New Bag", "composer": "James Brown", "year": "1965", "search": "James Brown Papa's Got a Brand New Bag 1965"},
+    "listen_for": "Count along and feel the weight on beat one. The horns play short, sharp jabs instead of tunes, and every so often everything stops for a quick, scratchy run of guitar chords by Jimmy Nolen.",
+    "words": [
+      {"term": "Funk", "meaning": "Dance music built on tight, interlocking rhythms with a heavy first beat."},
+      {"term": "The one", "meaning": "James Brown's name for the first beat of the bar, where his whole band landed together."},
+      {"term": "Master of ceremonies", "meaning": "The host who introduces the acts and works up the crowd; MC for short."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 49,
+    "title": "Doo-wop, and four choirboys from Toronto",
+    "text": [
+      "In the late 1940s and the 1950s, teenagers in the big American cities who could not afford instruments made music with nothing but their voices. They practised on street corners, on apartment steps and in subway stations, where the echo was good. One sang lead, one sang a deep bass, and the rest filled in with nonsense syllables in place of a band. Years later, about 1961, the style was given a name in print: doo-wop.",
+      "In 1954 five young men from the Bronx in New York, the Chords, recorded a cheerful song they had written themselves called \"Sh-Boom.\" It was put on the B-side of their first single, but people turned the record over, and it reached the American top ten. Some call it the first rock and roll record to do that.",
+      "Then came the Canadians. The Crew-Cuts were four former students of St. Michael's Choir School in Toronto who had been singing as the Four Tones and then the Canadaires. A Cleveland disc jockey gave them the name of a haircut. Their smoother version of \"Sh-Boom\" spent weeks at No. 1 in the United States in the summer of 1954, nearly a year before Bill Haley got there. As we saw on day 6, the cover version often earned more than the original.",
+      "Another Toronto group, the Diamonds, got together in 1953 around Dave Somerville, a sound man at the CBC. In 1957 they took \"Little Darlin',\" written by Maurice Williams of the Gladiolas, to No. 2 in the United States, and followed it with a dance hit, \"The Stroll.\" In 1984 the Crew-Cuts, the Diamonds and a third Toronto group, the Four Lads, were honoured together at the Juno Awards."
+    ],
+    "listen": {"piece": "Sh-Boom", "composer": "The Crew-Cuts", "year": "1954", "search": "The Crew-Cuts Sh-Boom 1954"},
+    "listen_for": "Four trained voices having a good time over a dance orchestra. Then look up the original by the Chords, with its looser swing and saxophone solo, and decide which one you would rather dance to.",
+    "words": [
+      {"term": "Doo-wop", "meaning": "Vocal group music of the 1950s, with a lead singer, a deep bass voice and nonsense syllables behind."},
+      {"term": "A cappella", "meaning": "Singing with no instruments at all."},
+      {"term": "B-side", "meaning": "The second side of a single record, usually the song the company expected less from."}
+    ],
+    "sources": "The Canadian Encyclopedia; Encyclopedia.com; Wikipedia"
+  },
+  {
+    "day": 50,
+    "title": "Les Paul, Leo Fender and the electric guitar",
+    "text": [
+      "Where did rock's main instrument come from? Two tinkerers deserve much of the credit. Les Paul, born in Waukesha, Wisconsin, in 1915, took up the harmonica at eight, and while still young he made a holder to wear around his neck so he could play harp and guitar together. If you have ever seen Bob Dylan or Neil Young with a harmonica rack, you have seen the same idea.",
+      "Early electric guitars were hollow, and they howled when they were turned up. Around 1940 Les Paul built one around a solid wooden post, four inches by four, which he called the Log. He attached the sides of an ordinary guitar so it would look right. In 1952 the Gibson company brought out a solid guitar with his name on it, and it is still being made.",
+      "In Fullerton, California, Leo Fender ran a radio repair shop. He was not a guitar player himself. His solid-body guitar of 1950 and 1951 became the Telecaster. In 1951 he brought out the Precision Bass, which let a bass player leave the big upright at home and play in tune thanks to frets. The Stratocaster came in 1954, in time for Buddy Holly and later Jimi Hendrix and Stevie Ray Vaughan.",
+      "Les Paul changed recording as well. He learned to record one part, then play along with himself and add another. For today's song, made in January 1951 in the apartment he shared with his wife, the singer Mary Ford, in Queens, New York, he said he stacked up twelve guitar parts and twelve vocal parts. It was No. 1 in the United States for nine weeks. He was still playing a New York club every Monday night in his nineties, and he died in 2009, at 94."
+    ],
+    "listen": {"piece": "How High the Moon", "composer": "Les Paul and Mary Ford", "year": "1951", "search": "Les Paul Mary Ford How High the Moon 1951"},
+    "listen_for": "Only two people made this record. The choir is all Mary Ford, and the whole guitar orchestra, with its sparkling high runs, is Les Paul playing along with himself.",
+    "words": [
+      {"term": "Solid-body guitar", "meaning": "An electric guitar with no hollow sound box, so it can be played loud without howling."},
+      {"term": "Pickup", "meaning": "A magnet wrapped in wire that turns the shaking of a guitar string into an electric signal."},
+      {"term": "Multitrack recording", "meaning": "Recording parts one at a time, then playing them back together."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 51,
+    "title": "Louie Louie and the FBI",
+    "text": [
+      "Here is a three-chord song that worried the government of the United States. Richard Berry, a Los Angeles singer, wrote \"Louie Louie\" in the middle 1950s. The words are as innocent as can be: a lonely sailor tells a bartender named Louie about the girl he misses and the trip home to her. Berry needed money for his wedding, so he sold his rights to it, along with four other songs, for $750.",
+      "The record faded, but bands in Washington and Oregon kept playing the song at dances. The Wailers of Tacoma, with singer Rockin' Robin Roberts, recorded it and had a local hit in Seattle in 1961. On April 6, 1963, a young band from Portland called the Kingsmen booked an hour in a small local studio. The bill came to about fifty dollars at most, and the band members split it.",
+      "Jack Ely's singing came out so slurred that hardly anyone could understand it. After the guitar solo he even came in too early, stopped, and started again, and the mistake stayed on the record. Teenagers decided that words nobody could make out must be dirty ones, and made-up versions were passed around at school. It went to No. 2 in the United States and No. 1 in Canada at the end of 1963.",
+      "The governor of Indiana asked for it to be kept off the air. After parents wrote in to complain, the FBI opened a file and sent the record to its laboratory, where it was played at different speeds. After more than two years, agents gave up: they could not make out the words either. The rough sound those Northwest bands made in garages and dance halls helped lead the way to punk."
+    ],
+    "listen": {"piece": "Louie Louie", "composer": "The Kingsmen", "year": "1963", "search": "The Kingsmen Louie Louie 1963"},
+    "listen_for": "The famous riff on the electric piano, three chords round and round. Right after the guitar solo, catch the singer starting too soon and stopping, while the drummer covers up with a quick fill.",
+    "words": [
+      {"term": "Garage band", "meaning": "A young amateur rock band, named for where so many of them practised."},
+      {"term": "Drum fill", "meaning": "A short burst on the drums that fills a gap or leads into the next part of a song."}
+    ],
+    "sources": "NPR; History.com; Smithsonian Magazine; WTOP News; Wikipedia"
+  },
+  {
+    "day": 52,
+    "title": "Paul Butterfield, a harp player's hero",
+    "text": [
+      "We have bumped into Paul Butterfield before: his guitarist backed Dylan at Newport on day 17, and he blew harp behind Muddy Waters at The Last Waltz on day 19. He was born in Chicago on December 17, 1942, so today is the day for his own story. As a boy he studied classical flute with a member of the Chicago Symphony Orchestra. Then he discovered the harmonica, and the blues.",
+      "In the late 1950s he and his friend Nick Gravenites, two young white men, went to the city's blues clubs to hear the masters. Muddy Waters and others encouraged them and sometimes let them sit in. In 1963 Butterfield formed his own band with the guitarist Elvin Bishop and two men who had played with Howlin' Wolf, the drummer Sam Lay and the bass player Jerome Arnold. Black and white musicians sharing one band was still an unusual sight.",
+      "The guitarist Mike Bloomfield joined them, and their first album came out in October 1965. For many young rock fans it was the first real electric Chicago blues they had ever owned. The second album, \"East-West\" (1966), had a thirteen-minute title piece that brought in jazz and the sound of Indian music, and it pointed the way for the long jams of the San Francisco bands.",
+      "Butterfield played the harp like a horn, with single notes, short phrases and a big, hard tone through an amplifier. His band played Woodstock in 1969, and he later led a group called Better Days. He died in Los Angeles of an accidental drug overdose in May 1987, at 44. The Paul Butterfield Blues Band went into the Rock and Roll Hall of Fame in 2015. Today's song, written by Gravenites, opens that first album."
+    ],
+    "listen": {"piece": "Born in Chicago", "composer": "The Paul Butterfield Blues Band", "year": "1965", "search": "Paul Butterfield Blues Band Born in Chicago 1965"},
+    "listen_for": "The harmonica punching through the band from the first bars, as loud as any guitar. Notice how Butterfield leaves space between his phrases, the way Little Walter did on \"Juke\" on day 2.",
+    "words": [
+      {"term": "Cross harp", "meaning": "Playing a harmonica in a different key from the one stamped on it, usually a fifth higher, to get the bent blues notes; also called second position."},
+      {"term": "Sit in", "meaning": "To join another band on stage for a song or two as a guest."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 53,
+    "title": "The Animals and the House of the Rising Sun",
+    "text": [
+      "The Animals came from Newcastle upon Tyne, a coal and shipbuilding city in the north of England. Eric Burdon had the voice, as deep and rough as a man twice his age. With him were Alan Price on organ, Hilton Valentine on guitar, John Steel on drums and Chas Chandler on bass, who had worked in the shipyards. At the end of 1963 they backed the visiting American harmonica master Sonny Boy Williamson at their home club, and the tape was later released.",
+      "Their great hit was an old folk song about a ruined life in New Orleans. Nobody knows who wrote it. The oldest known recording was made in 1933 by a Tennessee singer, Clarence Ashley, with Gwen Foster, and Bob Dylan had put it on his first album in 1962, with just his voice and guitar. The Animals plugged it in.",
+      "On May 18, 1964, between tour stops, they recorded it in London in a single take. It ran about four and a half minutes, long for a single then, but it went to No. 1 in Britain, Canada and the United States. Only Alan Price's name went on the label as arranger, because, the others were told, there was no room for five. So only he was paid the writer's share, and the bad feeling never quite went away.",
+      "Chas Chandler was born on this date, December 18, in 1938, and his next job mattered even more. In 1966, as the Animals were coming apart, he heard an unknown guitar player in a New York club, the Cafe Wha?, and that September he took him to London and became his manager. The guitar player was Jimi Hendrix, whom we met on day 22."
+    ],
+    "listen": {"piece": "The House of the Rising Sun", "composer": "The Animals", "year": "1964", "search": "The Animals House of the Rising Sun 1964"},
+    "listen_for": "Hilton Valentine's guitar picks out the chords one note at a time, a pattern beginners have been learning ever since. Then Alan Price's organ solo builds the heat, and Burdon lets go.",
+    "words": [
+      {"term": "Arpeggio", "meaning": "The notes of a chord played one after another instead of all at once."},
+      {"term": "Traditional song", "meaning": "An old song whose writer is unknown, passed along from singer to singer."},
+      {"term": "Take", "meaning": "One try at recording a song from start to finish."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 54,
+    "title": "The Lovin' Spoonful and Toronto's Zal Yanovsky",
+    "text": [
+      "Zalman Yanovsky was born in Toronto on December 19, 1944. He taught himself guitar, played the coffee houses of the Toronto folk scene and became known as a clown with a gift. In New York he met John Sebastian, whose father was a famous classical harmonica player. The younger John played harp too, and had been earning his living with it on other people's folk records.",
+      "In 1964 the two of them started a band in Greenwich Village with Steve Boone on bass and Joe Butler on drums. The name, the Lovin' Spoonful, came from a song by the old Mississippi bluesman John Hurt. They mixed folk, blues, jug band music and rock and roll into something sunny they called good-time music. \"Do You Believe in Magic\" was a top ten hit in 1965.",
+      "Sebastian wrote \"Daydream\" on a tour bus in November 1965, trying to cheer himself up. He sang it, whistled it and played the harmonica. It reached No. 2 in the United States and No. 1 in Canada, and Paul McCartney has said that the Beatles' \"Good Day Sunshine\" was written in the same spirit. In the summer of 1966 came \"Summer in the City,\" with real car horns and a pneumatic drill, and that one went to No. 1.",
+      "The band let Zal go in 1967 and broke up the next year. He came home to Canada and found a second calling. In 1979 he and his wife, Rose Richardson, opened a restaurant in Kingston, Ontario, called Chez Piggy, and later a bakery, Pan Chancho, and both became local landmarks. He lived to see the Spoonful enter the Rock and Roll Hall of Fame in 2000, and he died in December 2002, a few days before his 58th birthday."
+    ],
+    "listen": {"piece": "Daydream", "composer": "The Lovin' Spoonful", "year": "1966", "search": "The Lovin' Spoonful Daydream 1966"},
+    "listen_for": "A lazy, strolling beat, like a walk with your hands in your pockets. Listen for John Sebastian's easy harmonica and the whistling near the end. It is a good one to try on your own harp.",
+    "words": [
+      {"term": "Jug band", "meaning": "A homemade band using things like a blown jug, washboard and kazoo along with guitar and harmonica."},
+      {"term": "Greenwich Village", "meaning": "The New York neighbourhood whose coffee houses were the centre of the folk music revival."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 55,
+    "title": "California dreaming with a voice from Halifax",
+    "text": [
+      "Yesterday's Zal Yanovsky had a singing partner in his early days: Denny Doherty, born in Halifax, Nova Scotia, in 1940. They were together in a folk group called the Halifax Three, and then in a New York band called the Mugwumps with a big-voiced American singer, Cass Elliot. When the Mugwumps split, Zal went one way and started the Lovin' Spoonful. Denny and Cass went another.",
+      "They joined John Phillips and his young wife Michelle, and the four became the Mamas and the Papas. John was a careful arranger who stacked their voices like an organ. In 1963, during a cold New York winter, he and Michelle had written a song about how much she missed the warmth of home in California. Denny Doherty from Halifax got to sing the lead.",
+      "They had first sung it as backup singers for Barry McGuire. The producer, Lou Adler, liked it so much that he kept the same backing track, took McGuire's voice off and put Denny's on. The players were the Los Angeles session men we met on day 33. \"California Dreamin'\" came out in December 1965 and reached No. 4 in the United States and No. 3 in Canada. It stayed around so long that Billboard ranked it the top song of all 1966.",
+      "Denny sang lead again on \"Monday, Monday,\" which went to No. 1 and won a Grammy. The group came apart after a few years. Many Canadian grandparents know him from something gentler: from 1993 to 2001 he was the Harbour Master, the storyteller on the CBC children's show \"Theodore Tugboat.\" He died in 2007, at 66. If it is grey outside your window this morning, this is your song."
+    ],
+    "listen": {"piece": "California Dreamin'", "composer": "The Mamas and the Papas", "year": "1965", "search": "The Mamas and the Papas California Dreamin"},
+    "listen_for": "Denny Doherty sings a line and the others answer him like an echo. In the middle, where you expect a guitar solo, there is an alto flute instead, played by the jazz musician Bud Shank.",
+    "words": [
+      {"term": "Alto flute", "meaning": "A larger flute with a lower, darker, breathier sound than the usual one."},
+      {"term": "Backing track", "meaning": "The recorded instruments a singer sings over."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 56,
+    "title": "The Monkees: the band that television built",
+    "text": [
+      "In September 1965 two young producers advertised in the Hollywood trade papers for four young men to play a rock band in a television comedy. More than 400 applied. The four chosen were Micky Dolenz, a former child actor; Davy Jones, an English stage performer; Michael Nesmith, a songwriter from Texas; and Peter Tork, a folk musician. \"The Monkees\" went on the air on September 12, 1966, with the zany spirit of the Beatles' films.",
+      "Behind the scenes it was a song factory. Top writers supplied the tunes and studio musicians played the instruments, while the four mostly sang. When the public found out, critics sneered. The Monkees were not happy about it either. Nesmith and Tork could really play, and early in 1967 they won the right to make their own records. The album that followed, \"Headquarters,\" went to No. 1, and so did the three around it.",
+      "Today's song was written by a young Neil Diamond, who also played acoustic guitar on it, and sung by Micky Dolenz. \"I'm a Believer\" reached No. 1 on the American chart dated December 31, 1966, sixty years ago this month, and stayed there seven weeks. It was No. 1 in Canada and Britain too, and it was the best-selling single of 1967 in the United States.",
+      "And here is one of the oddest pairings in rock history. In July 1967 the opening act on their American tour was the Jimi Hendrix Experience. Picture young girls waiting for Davy Jones and getting \"Purple Haze\" instead. It did not last long. Jones died in 2012, Tork in 2019 and Nesmith in 2021, which left Micky Dolenz as the last of the four."
+    ],
+    "listen": {"piece": "I'm a Believer", "composer": "The Monkees", "year": "1966", "search": "The Monkees I'm a Believer 1966"},
+    "listen_for": "The bright little organ riff that starts it off and keeps coming back. Micky Dolenz sings as if he can hardly keep from smiling, and the whole thing is over in under three minutes.",
+    "words": [
+      {"term": "Hook", "meaning": "The catchy bit of a song that sticks in your head."},
+      {"term": "Trade papers", "meaning": "Newspapers for people who work in one business, such as Variety for show business."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 57,
+    "title": "The Doors and a harp player in disguise",
+    "text": [
+      "In July 1965 two film school acquaintances ran into each other on a beach in Los Angeles. Jim Morrison had been writing poems that wanted to be songs. Ray Manzarek played the organ, and he suggested a band. With Robby Krieger on guitar and John Densmore on drums they became the Doors, named after \"The Doors of Perception,\" a book by Aldous Huxley.",
+      "They had no bass player. On stage Manzarek played the bass part on a small keyboard with his left hand and the organ with his right. Morrison was handsome, moody and unpredictable. \"Light My Fire,\" mostly written by Krieger, spent three weeks at No. 1 in the summer of 1967. That September, The Ed Sullivan Show asked Morrison to change one word that might be taken as a drug reference. He sang it anyway, and the Doors were never invited back.",
+      "After an expensive album full of horns and strings, they went back to the blues with \"Morrison Hotel,\" released in February 1970. The cover shows the band in the window of a real, run-down Los Angeles hotel of that name. They did not have permission, so when the desk clerk stepped away they ran in, took their places, and the photographer snapped the picture from outside.",
+      "The harmonica on the opening song, \"Roadhouse Blues,\" is credited to one G. Puglese. That was John Sebastian of the Lovin' Spoonful, whom we met on day 54, using another name because of his recording contract. Jim Morrison died in Paris on July 3, 1971. Like Hendrix and Janis Joplin less than a year before, he was 27."
+    ],
+    "listen": {"piece": "Roadhouse Blues", "composer": "The Doors", "year": "1970", "search": "The Doors Roadhouse Blues Morrison Hotel"},
+    "listen_for": "A driving bar-room shuffle with the harmonica chugging right beside the guitar. This is John Sebastian again, but how different from the easy stroll of \"Daydream\": here the harp growls.",
+    "words": [
+      {"term": "Roadhouse", "meaning": "A tavern beside a highway outside town, with drinks, music and dancing."},
+      {"term": "Pseudonym", "meaning": "A made-up name used in place of a real one."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 58,
+    "title": "Santana brings in the congas",
+    "text": [
+      "Carlos Santana was born in 1947 in Autlán, a town in western Mexico. His father was a mariachi musician who started him on violin at five and guitar at eight. The family moved to Tijuana, on the American border, and then to San Francisco, where Carlos heard blues, jazz, rock and Latin dance music all within a few city blocks. In 1966 he started the Santana Blues Band.",
+      "What set the band apart was the rhythm. Next to the guitar, organ, bass and drums stood players of congas and timbales, the hand drums and bright metal drums of Cuban dance bands. On August 16, 1969, they played Woodstock. Most of the huge crowd had never heard of them, because their first album would not be out for another two weeks. Their long instrumental \"Soul Sacrifice\" was one of the sensations of the festival.",
+      "The second album, \"Abraxas,\" came out in 1970 and spent six weeks at No. 1 in the United States. Its big hit was a blues song from England. Peter Green had written \"Black Magic Woman\" for his band, Fleetwood Mac, in 1968, and it had been a minor British hit. Santana set it over Latin drums, joined it to a piece by the Hungarian guitarist Gábor Szabó, and took it to No. 4 in both the United States and Canada.",
+      "Almost thirty years later he did it all again. In 1999, at 52, he made \"Supernatural\" with a group of younger singers. The single \"Smooth\" was No. 1 for twelve weeks, and the album won a shelf full of Grammys, including Album of the Year. We will pick up the story of Peter Green and Fleetwood Mac in a few days."
+    ],
+    "listen": {"piece": "Black Magic Woman", "composer": "Santana", "year": "1970", "search": "Santana Black Magic Woman Abraxas"},
+    "listen_for": "The long, singing guitar notes that seem to hang in the air, and the busy chatter of hand drums underneath. The voice belongs to Gregg Rolie, the organist. Near the end the tempo picks up and turns into a dance.",
+    "words": [
+      {"term": "Congas", "meaning": "Tall, narrow Cuban drums played with the hands."},
+      {"term": "Timbales", "meaning": "A pair of shallow metal drums with a sharp, ringing sound, played with sticks in Latin bands."},
+      {"term": "Sustain", "meaning": "How long a note keeps ringing after it is played."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 59,
+    "title": "Darlene Love's Christmas Eve song",
+    "text": [
+      "For Christmas Eve, here is a record that had to wait half a century for its due. On day 33 we met Phil Spector and his Wall of Sound. In the hot August of 1963 he filled Gold Star Studios in Hollywood with musicians and spent about six weeks making a Christmas album with the Ronettes, the Crystals and others. Nearly all the songs were old favourites. One was new, written by Ellie Greenwich and Jeff Barry with Spector.",
+      "It was meant for Ronnie of the Ronettes, but it needed a bigger voice, and the biggest one in the room belonged to Darlene Love. She was used to being invisible. In 1962 she had sung lead on the No. 1 hit \"He's a Rebel,\" and it came out under the Crystals' name. Among the backup singers on the Christmas song was an unknown teenager named Cher.",
+      "The album was released on November 22, 1963, the day President Kennedy was assassinated. Nobody wanted a party record, and it was soon gone from the shops. By the early 1980s Darlene Love was cleaning houses in Beverly Hills. One day, at work, she heard her own voice singing that Christmas song on the radio, and she took it as a sign to go back to music.",
+      "In 1986 she sang it on David Letterman's television show. It became a yearly tradition, with Paul Shaffer from Thunder Bay, Ontario, leading the band, and it lasted until December 2014. She entered the Rock and Roll Hall of Fame in 2011. On the chart dated January 3, 2026, sixty-two years after she recorded it, the song climbed to No. 14, its highest place yet."
+    ],
+    "listen": {"piece": "Christmas (Baby Please Come Home)", "composer": "Darlene Love", "year": "1963", "search": "Darlene Love Christmas Baby Please Come Home 1963"},
+    "listen_for": "A lonely song hidden inside a joyful noise: pianos, bells, horns and saxophone all at once. Listen to the backing voices calling out the holiday, and to Darlene Love rising over the whole wall near the end.",
+    "words": [
+      {"term": "Backup singer", "meaning": "A singer who supports the lead voice, often without getting any credit."},
+      {"term": "Perennial", "meaning": "Something that comes back year after year, like a garden flower or a Christmas song."}
+    ],
+    "sources": "Rolling Stone; BMI; Wikipedia"
+  },
+  {
+    "day": 60,
+    "title": "John and Yoko's Christmas wish, by way of Canada",
+    "text": [
+      "Merry Christmas. Today's song was written in New York, but its story runs through Canada. In 1969, with the war in Vietnam going on and on, John Lennon and Yoko Ono decided to use their fame to advertise peace the way other people advertise soap. At the end of May they went to bed in a Montreal hotel, the Queen Elizabeth, and invited the world's reporters in. On June 1, in Room 1742, they recorded \"Give Peace a Chance\" with a roomful of visitors singing along.",
+      "That September a Toronto promoter phoned Lennon to ask if he would come and host a rock and roll festival. He offered to play instead, though he had no band. He rounded up Eric Clapton and two friends, and they practised on the airplane. On September 13 they played Varsity Stadium on the same bill as Chuck Berry, Little Richard, Jerry Lee Lewis and Bo Diddley, Lennon's boyhood heroes. He later said that day gave him the courage to leave the Beatles.",
+      "In December they were back, staying at Ronnie Hawkins's farm near Toronto, where they tried snowmobiling for the first time. Posters and billboards had just gone up in twelve cities around the world, Toronto among them, with a Christmas greeting from John and Yoko saying the war could be over if people wanted it to be. On December 23 they met Prime Minister Pierre Trudeau in Ottawa. The visit was planned for a few minutes and went on for close to an hour.",
+      "Two years later, in October 1971, Lennon turned the message on those posters into a song. Thirty children from the Harlem Community Choir came in to sing on it. It came out in the United States that December and in Britain a year later. After Lennon was killed in December 1980, it climbed to No. 2 in Britain, and it has come back every Christmas since."
+    ],
+    "listen": {"piece": "Happy Xmas (War Is Over)", "composer": "John and Yoko, the Plastic Ono Band and the Harlem Community Choir", "year": "1971", "search": "John Lennon Happy Xmas War Is Over 1971"},
+    "listen_for": "Before the music starts, two whispered Christmas greetings: Yoko's to her daughter, Kyoko, and John's to his son, Julian. Then listen for the sleigh bells, and the children's voices singing their own tune against the main one.",
+    "words": [
+      {"term": "Bed-in", "meaning": "John and Yoko's peaceful protest of 1969: staying in bed for days and talking to the press about peace."},
+      {"term": "Countermelody", "meaning": "A second tune sung or played at the same time as the main one."}
+    ],
+    "sources": "The Beatles Bible; Ottawa Beatles Site; Insauga; Wikipedia"
+  },
+  {
+    "day": 61,
+    "title": "Boxing Day with \"The Boxer\"",
+    "text": [
+      "What else could we play on Boxing Day? Paul Simon and Art Garfunkel grew up three blocks apart in Queens, New York, and became friends in 1953 in a school production of \"Alice in Wonderland.\" As teenagers they called themselves Tom and Jerry and copied the Everly Brothers, from day 13. They had a small hit in 1957 and then went back to school.",
+      "Their first album as Simon and Garfunkel, in 1964, sold only a few thousand copies, and they gave up. Simon went off to sing in England. Then their producer, Tom Wilson, took one of the album's quiet songs, \"The Sound of Silence,\" and had electric guitars, bass and drums added without telling them. Simon was in Denmark when he found out his old song was climbing the American chart. It was No. 1 on New Year's Day, 1966.",
+      "\"The Boxer,\" released in March 1969, is about a poor boy alone in New York. It took more than a hundred hours to record, partly in Nashville and partly in a university chapel in New York. The crash in the chorus is Hal Blaine, from day 33, hitting a drum in a hallway beside an elevator shaft. The wordless refrain was only meant to hold the place until Simon wrote some words, but it stayed. The song reached No. 7 in the United States and No. 3 in Canada.",
+      "Harp players, listen low. That deep, reedy rumble is a bass harmonica, played by Charlie McCoy of Nashville. As a boy of eight in West Virginia he had sent away for a harmonica he saw advertised in a comic book. He grew up to play on more than 400 recording sessions a year, for Elvis, Roy Orbison, Bob Dylan and hundreds of others, and in 2009 he was inducted into the Country Music Hall of Fame."
+    ],
+    "listen": {"piece": "The Boxer", "composer": "Simon and Garfunkel", "year": "1969", "search": "Simon and Garfunkel The Boxer 1969"},
+    "listen_for": "The bass harmonica in the second verse and again in the last one, like a tugboat under the guitars. Then the boom of that drum in the hallway, and the long ending where more and more instruments pile on.",
+    "words": [
+      {"term": "Bass harmonica", "meaning": "A large harmonica that plays very low notes, often used in harmonica groups to take the place of a bass."},
+      {"term": "Refrain", "meaning": "A part of a song that comes back again and again, usually after each verse."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 62,
+    "title": "Fleetwood Mac: from London blues to Rumours",
+    "text": [
+      "On day 58 we heard a song by Peter Green. He was one of the finest blues guitarists in England, and in July 1967 he started a band in London. He named it after his drummer and the bass player he was hoping to get: Mick Fleetwood and John McVie. The drummer and the bass player are the only two who lasted all the way through. Green, troubled and unwell, left in 1970.",
+      "John's wife, Christine McVie, a blues pianist and singer, joined that same year. Guitarists came and went, and the band moved to California. On New Year's Eve 1974 a young American couple joined, the guitarist Lindsey Buckingham and the singer Stevie Nicks. Fleetwood had wanted only Buckingham, but Buckingham would not come without her. Suddenly the band had three singers who could each write hits.",
+      "In 1976 they went into a studio in Sausalito, the same town where Otis Redding had stayed on his houseboat, and everything fell apart at once. The McVies were divorcing, Buckingham and Nicks were splitting up, and Fleetwood's marriage was ending too. They put it all into the songs, and sang them with each other. John McVie said they were all writing diaries about one another, and suggested the title: \"Rumours.\"",
+      "It came out in February 1977, spent 31 weeks at No. 1 in the United States, won the Grammy for Album of the Year and has sold about 40 million copies. Stevie Nicks wrote \"Dreams\" in about ten minutes, alone in a side room at the studio. It went to No. 1 in Canada and in the United States, where it is still the band's only No. 1 single. In 2020 it was a hit all over again, after a man filmed himself rolling along on a skateboard, sipping juice and mouthing the words."
+    ],
+    "listen": {"piece": "Dreams", "composer": "Fleetwood Mac", "year": "1977", "search": "Fleetwood Mac Dreams Rumours 1977"},
+    "listen_for": "How little there is: a steady drum pattern, a bass that mostly rocks between two notes, and Stevie Nicks's smoky voice. Then the harmonies come in, sung by people who were breaking up with each other at the time.",
+    "words": [
+      {"term": "Tape loop", "meaning": "A short piece of recorded tape joined end to end so that it plays over and over."},
+      {"term": "Rhythm section", "meaning": "The bass and drums, and sometimes piano or guitar, that keep a band's beat."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 63,
+    "title": "Lee Oskar, War and \"Low Rider\"",
+    "text": [
+      "Lee Oskar was born in Copenhagen, Denmark, in 1948. His mother had survived the Nazi camps, and her own mother had died in one. When he was six, a visitor from America gave him a harmonica, and that was that. At 18 he set off for the United States, and by way of New York, Toronto and San Francisco he got to Los Angeles.",
+      "There he met Eric Burdon, the singer from the Animals, whom we heard on day 53. Burdon was looking for a new sound. He and Oskar joined up with a group of Black musicians from the Long Beach area, and in 1969 they became Eric Burdon and War. Their first hit was \"Spill the Wine.\" On September 16, 1970, Jimi Hendrix sat in with them at a London club. It was his last time on a stage, two days before he died.",
+      "Burdon moved on and War became bigger without him, mixing funk, rock, jazz, Latin music and reggae, the sounds of their mixed neighbourhoods. Their 1972 album \"The World Is a Ghetto\" was the best-selling album of 1973 in the United States. Instead of a horn section they had Lee Oskar's harmonica and Charles Miller's saxophone, playing the same lines together like one new instrument.",
+      "\"Low Rider,\" from 1975, is about the slow, shiny, lowered cars that Mexican American drivers in Los Angeles loved to show off. It went to No. 1 on the rhythm and blues chart and No. 7 on the pop chart. In 1983 Lee Oskar started his own harmonica company. His harps, made in Japan by Tombo, have reed plates that can be replaced when they wear out. There may well be one in your drawer."
+    ],
+    "listen": {"piece": "Low Rider", "composer": "War", "year": "1975", "search": "War Low Rider 1975"},
+    "listen_for": "The cowbell, the deep, lazy bass, and then that famous tune. Try to pick apart the harmonica and the saxophone: they play it together so closely that many people never notice the harp is there.",
+    "words": [
+      {"term": "Reed plate", "meaning": "The metal plate inside a harmonica that holds the small vibrating strips, called reeds, that make the notes."},
+      {"term": "Unison", "meaning": "Two or more instruments or voices playing the same notes at the same time."},
+      {"term": "Lowrider", "meaning": "A classic car rebuilt to ride close to the ground, and the person who drives it."}
+    ],
+    "sources": "The Daily Herald (Everett); JMORE; Wikipedia"
+  },
+  {
+    "day": 64,
+    "title": "Heart finds its start in Vancouver",
+    "text": [
+      "On day 27 we mentioned that Heart got its start around Vancouver. Here is how. Ann Wilson was a young singer from the Seattle area. Around 1971 she fell for Mike Fisher, who had gone to Canada rather than be drafted for the war in Vietnam. She followed him north, and the rest of the band, with Mike's brother Roger on guitar, came after. So did her younger sister, Nancy, a fine acoustic guitar player.",
+      "For a time the sisters lived in a small A-frame cottage at Point Roberts, that odd little corner of the United States you can only drive to through Tsawwassen. They wrote songs there. Vancouver had a good studio on West 6th Avenue, known then as Can-Base and later as Mushroom, with its own small record label. A producer there, Mike Flicker, believed in them.",
+      "They recorded \"Dreamboat Annie\" in the summer of 1975, and it came out that September, at first only in Canada. It sold about 30,000 copies here in the first few months. In October they were asked, at a day's notice, to open for Rod Stewart at the Montreal Forum. The album was released in the United States on Valentine's Day 1976 and rose to No. 7, and \"Magic Man,\" Ann's song about Mike Fisher, reached the top ten.",
+      "There was trouble too. The record company ran a tasteless advertisement about the sisters without asking them, and a reporter made a crude remark along the same lines. Ann went back to her hotel room and wrote the furious \"Barracuda.\" In 1977 that was rare: two women leading a hard rock band, writing the songs and answering back. Heart entered the Rock and Roll Hall of Fame in 2013, and the original members got together to play today's song."
+    ],
+    "listen": {"piece": "Crazy on You", "composer": "Heart", "year": "1976", "search": "Heart Crazy on You Dreamboat Annie"},
+    "listen_for": "Nancy Wilson alone on acoustic guitar at the start, fast and flashy. Then the electric guitar gallops in, and Ann's voice goes from nearly a whisper to a full-out wail.",
+    "words": [
+      {"term": "Draft", "meaning": "Being ordered by law to serve in the armed forces; thousands of young Americans came to Canada to avoid it during the Vietnam War."},
+      {"term": "Opening act", "meaning": "The performer who plays first, before the main star of the show."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 65,
+    "title": "Little Mountain: the hit factory on West 7th",
+    "text": [
+      "In the 1980s some of the loudest records in the world were made in a plain building on West 7th Avenue in Vancouver. Little Mountain Sound opened in 1972 as a partnership between the owners of radio station CKNW and a local production company. Then two men turned it into a place rock stars flew to from everywhere.",
+      "One was Bruce Fairbairn, born in Vancouver on this date, December 30, in 1949. He played the trumpet from the age of five and was a member of the Vancouver band Prism before he found that his real gift was producing. The other was Bob Rock, born in Winnipeg and raised partly in Victoria, who started as an apprentice engineer in 1976 and had a band of his own, the Payolas. Their work on Loverboy's first album in 1980 made people in the business ask where that sound came from.",
+      "Part of the answer was the loading bay. They put microphones out there to catch the drums booming off the walls. A New Jersey band called Bon Jovi heard the Loverboy record and came to Vancouver in 1986 to make \"Slippery When Wet.\" It spent eight weeks at No. 1 and sold about 15 million copies in the United States alone. The title, Jon Bon Jovi admitted, came from a night out at a Vancouver strip club.",
+      "Aerosmith followed, and made three hit albums there, \"Permanent Vacation,\" \"Pump\" and \"Get a Grip.\" AC/DC, Mötley Crüe and the Cult came too. The engineer Mike Fraser said one attraction was that people in Vancouver left the stars alone. The studio closed in 1993. Fairbairn died in 1999, at only 49, and Rock went on to produce Metallica and Michael Bublé. Today's song was No. 1 for four weeks in early 1987."
+    ],
+    "listen": {"piece": "Livin' on a Prayer", "composer": "Bon Jovi", "year": "1986", "search": "Bon Jovi Livin on a Prayer"},
+    "listen_for": "The strange talking guitar at the start is a talk box, a tube that lets the player shape the sound with his mouth. Near the end the whole song jumps up to a higher key, and singers in bars everywhere discover they cannot reach it.",
+    "words": [
+      {"term": "Talk box", "meaning": "A device that sends guitar sound through a plastic tube into the player's mouth, so the guitar seems to speak."},
+      {"term": "Ambience", "meaning": "The natural sound of a room, with its echoes, caught by a microphone set some distance away."}
+    ],
+    "sources": "Global News; Wikipedia"
+  },
+  {
+    "day": 66,
+    "title": "New Year's Eve, Dick Clark and the Twist",
+    "text": [
+      "For nearly half a century New Year's Eve in North America belonged to a Canadian. Guy Lombardo, born in London, Ontario, in 1902, led his Royal Canadians on the radio from New York every New Year's Eve from 1929, and later on television, always with \"Auld Lang Syne\" at midnight. By the early 1970s a television host named Dick Clark thought young people might like something with a beat. His \"New Year's Rockin' Eve\" first went on the air on December 31, 1972.",
+      "Clark already had the ear of the young. He took over a local dance show in Philadelphia in 1956, and on August 5, 1957, it went across the United States as \"American Bandstand.\" Teenagers danced to the latest records in front of the cameras. Clark was tidy and polite, the sort of young man parents trusted, and he made rock and roll seem safe in the living room.",
+      "In 1960 a dance called the twist was catching on. The song that went with it was by Hank Ballard and the Midnighters, and had come out as a B-side. Clark wanted a new version, and he knew of a teenager who worked in a poultry shop and did wonderful imitations. The young man's name was Ernest Evans. His boss called him Chubby, and Clark's wife, thinking of Fats Domino, added Checker.",
+      "Chubby Checker's \"The Twist\" went to No. 1 in September 1960. Then the grown-ups found it. Rich New Yorkers took it up, and in January 1962 it went to No. 1 again, the first record ever to do that in two separate runs. You needed no partner and no lessons: just pretend to dry your back with a towel while putting out a cigarette with your toe. He finally entered the Rock and Roll Hall of Fame in 2025. Mind your knees tonight."
+    ],
+    "listen": {"piece": "The Twist", "composer": "Chubby Checker", "year": "1960", "search": "Chubby Checker The Twist 1960"},
+    "listen_for": "A plain twelve-bar blues, the same pattern we met on day 2, with a saxophone and a drummer who never lets up. It is the beat that counts: steady, medium fast and very hard to sit still to.",
+    "words": [
+      {"term": "Dance craze", "meaning": "A dance that everyone suddenly takes up, usually along with a song that tells you how to do it."},
+      {"term": "Auld Lang Syne", "meaning": "Scots for times long past; the Robert Burns song sung at the stroke of midnight."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 67,
+    "title": "U2 and \"New Year's Day\"",
+    "text": [
+      "Happy New Year. In the fall of 1976 a 14-year-old drummer named Larry Mullen Jr. pinned a note to the board at his Dublin high school, looking for people to start a band. On September 25 a handful of boys squeezed into his parents' kitchen. Among them were Paul Hewson, who became known as Bono, David Evans, who became the Edge, and Adam Clayton, who owned a bass. After a spell as Feedback and another as the Hype, they chose the name U2 in 1978.",
+      "The same four people are together still, about fifty years later, which hardly ever happens in rock. They began as beginners and built a style out of what they could do: ringing, echoing guitar, a big plain beat, and a singer who reached for the back row from the start.",
+      "\"New Year's Day\" came out in January 1983. The bass line was born by accident when Clayton was trying to work out the chords of somebody else's record at a sound check. The words began as a love song from Bono to his wife. Then they took on the news from Poland, where the trade union Solidarity had been crushed under martial law. It was U2's first top ten hit in Britain and the first to make the American chart.",
+      "There is a Canadian in the rest of the story. Daniel Lanois, born in Hull, Quebec, started out recording local musicians with his brother in their mother's basement in Ancaster, Ontario, and then ran a studio in an old house in Hamilton. With the Englishman Brian Eno he produced U2's \"The Joshua Tree\" in 1987, which won the Grammy for Album of the Year and made them one of the biggest bands in the world. On that album Bono even plays some harmonica, at the end of \"Running to Stand Still.\""
+    ],
+    "listen": {"piece": "New Year's Day", "composer": "U2", "year": "1983", "search": "U2 New Year's Day 1983"},
+    "listen_for": "The bass plays the tune you will be humming later, and the cold, clear piano answers it. The Edge plays both the piano and the guitar, and on stage he hurries back and forth between the two.",
+    "words": [
+      {"term": "Sound check", "meaning": "A short rehearsal in the hall before a concert to get the volume and balance right."},
+      {"term": "Solidarity", "meaning": "The Polish trade union and freedom movement founded in 1980."},
+      {"term": "Martial law", "meaning": "Rule by the army in place of the ordinary government and courts."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 68,
+    "title": "Tina Turner starts over",
+    "text": [
+      "A new year is a good time for a story about beginning again. Anna Mae Bullock was born in Tennessee in 1939 and grew up around the little community of Nutbush. As a teenager in St. Louis she met the bandleader Ike Turner, whose \"Rocket 88\" we heard on day 5. She sang with his band, he renamed her Tina, and from 1960 the Ike and Tina Turner Revue was one of the hottest shows on the road.",
+      "She sang and danced like a force of nature. In 1966 Phil Spector poured his whole Wall of Sound behind her on \"River Deep - Mountain High,\" which was a top three hit in Britain and a flop at home. Offstage, Ike beat her for years. On July 1, 1976, in Dallas, she ran, with 36 cents and a gasoline credit card in her pocket. In the divorce she gave up nearly everything but the right to keep her stage name.",
+      "For years she worked wherever she could, and the record business treated her as yesterday's news. Then, in London, she was given a song that Cliff Richard had already turned down. \"What's Love Got to Do with It\" came out in May 1984 and spent three weeks at No. 1 in the United States. It was No. 1 in Canada too. At 44 she was the oldest woman up to then to top the American chart on her own, and the record won three Grammys.",
+      "Her album \"Private Dancer\" sold around 10 million copies. In 1988 about 180,000 people came to see her at a stadium in Rio de Janeiro, a world record crowd for a solo performer at the time. She was inducted into the Rock and Roll Hall of Fame twice, with Ike in 1991 and on her own in 2021. She died at her home near Zurich in May 2023, at 83."
+    ],
+    "listen": {"piece": "What's Love Got to Do with It", "composer": "Tina Turner", "year": "1984", "search": "Tina Turner What's Love Got to Do with It 1984"},
+    "listen_for": "She holds back, cool and wary, until the chorus lets her loose. And here is a trick question for harp players: who plays the harmonica solo? Nobody. It is a synthesizer keyboard pretending. Can you tell?",
+    "words": [
+      {"term": "Revue", "meaning": "A fast-moving stage show with a band, singers and dancers, all built around a star."},
+      {"term": "Comeback", "meaning": "A return to success after years out of the spotlight."}
+    ],
+    "sources": "Ultimate Classic Rock; Songfacts; Wikipedia"
+  },
+  {
+    "day": 69,
+    "title": "George Martin and the magic of Abbey Road",
+    "text": [
+      "The man most often called the fifth Beatle was born in London on this date, January 3, in 1926. George Martin served in the Royal Navy's air arm, studied piano and oboe, and in 1950 went to work for Parlophone, a small record label owned by EMI. He was known mostly for comedy records with Peter Sellers and the Goons. That turned out to be perfect training for what came next.",
+      "On June 6, 1962, he tried out a group from Liverpool. He was not sure about their songs. After a long talk he asked if there was anything they did not like, and George Harrison said he did not like Martin's tie. Everyone laughed, and he signed them. He told them to speed up a slow number called \"Please Please Me,\" and it became their first big No. 1. He was the one who suggested a string quartet for \"Yesterday.\"",
+      "They worked at EMI's studios in a big old house on Abbey Road in London, opened in 1931 with Sir Edward Elgar conducting his own music. By late 1966 the Beatles had stopped touring and could spend weeks on a single song. John Lennon had two versions of \"Strawberry Fields Forever,\" one gentle, one heavy with cellos and trumpets. He liked the beginning of the first and the end of the second, and asked Martin to join them.",
+      "The trouble was that they were in different keys and at different speeds. Martin and his engineer, Geoff Emerick, found that by changing the speed of the tapes they could make the two match, and they cut the tapes and joined them. Strawberry Field was a real place, a Salvation Army children's home near Lennon's boyhood home. The studio took its now famous name from the Beatles' 1969 album. Sir George died in 2016, at 90."
+    ],
+    "listen": {"piece": "Strawberry Fields Forever", "composer": "The Beatles", "year": "1967", "search": "The Beatles Strawberry Fields Forever 1967"},
+    "listen_for": "The breathy flutes at the start come from a Mellotron, a keyboard that plays tapes. Then, one minute in, listen for the join: the sound suddenly grows darker and heavier. Once you have heard it, you always will.",
+    "words": [
+      {"term": "Mellotron", "meaning": "A keyboard in which each key plays a strip of tape with a real instrument recorded on it."},
+      {"term": "Splice", "meaning": "To cut two pieces of tape and join them so that they play as one."},
+      {"term": "String quartet", "meaning": "Two violins, a viola and a cello."}
+    ],
+    "sources": "The Beatles Bible; Columbia University (Joseph Brennan); Wikipedia"
+  },
+  {
+    "day": 70,
+    "title": "The Hammond organ, and a night in Edmonton",
+    "text": [
+      "Some of the best sounds in rock came from a piece of church furniture. Laurens Hammond, an American inventor, brought out his electric organ in 1935. Inside, a row of small metal wheels spins beside magnets to make the notes. He sold it to churches that could not afford a pipe organ, and by the middle 1960s about 50,000 of them had one. So it was in church that many young gospel, soul and rock players first met it.",
+      "The favourite model, the B-3, made from 1954 to 1974, weighs more than 400 pounds with its bench and pedals, as any band that carried one up a flight of stairs will tell you. Its best friend is the Leslie speaker, a cabinet with parts that spin and make the sound swirl. Don Leslie offered his invention to Hammond, who was not impressed and even tried to stop people hooking one to his organs. The players ignored him.",
+      "In the spring of 1967 a new English group, Procol Harum, recorded \"A Whiter Shade of Pale.\" Matthew Fisher's organ tune owes a good deal to Johann Sebastian Bach, and nobody has ever been quite sure what the words mean. It was No. 1 in Britain for six weeks and No. 1 in Canada too. Fisher had no writing credit. He went to court decades later, and in 2009 the highest court in Britain agreed that he should share in it.",
+      "The band has a special tie to Alberta. In November 1971 they gave a concert in Edmonton with the city's symphony orchestra and a local choir, the Da Camera Singers. The live album went to No. 5 in the United States and became the best seller of their career, and \"Conquistador,\" taken from it, was a top ten hit in Canada."
+    ],
+    "listen": {"piece": "A Whiter Shade of Pale", "composer": "Procol Harum", "year": "1967", "search": "Procol Harum A Whiter Shade of Pale 1967"},
+    "listen_for": "The stately organ melody over a bass that walks slowly down, step by step, just as it does in Bach. If you have the time afterward, look up \"Conquistador\" and hear what the Edmonton Symphony could do with a rock band.",
+    "words": [
+      {"term": "Drawbars", "meaning": "The sliding controls on a Hammond organ that blend its tones, a little like mixing paint."},
+      {"term": "Leslie speaker", "meaning": "A speaker cabinet with spinning parts that gives the organ its swirling, throbbing sound."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 71,
+    "title": "The Eagles check in to the Hotel California",
+    "text": [
+      "In 1971 the singer Linda Ronstadt needed a band, and four young players around Los Angeles got the work: Glenn Frey from Detroit, Don Henley from a small town in Texas, Bernie Leadon and Randy Meisner. They worked so well together that they went out on their own as the Eagles. They mixed country, folk and rock with four-part harmonies polished until they shone.",
+      "Their first hit, \"Take It Easy,\" was started by another young songwriter, Jackson Browne, who got stuck on it. Frey finished the verse for him. More followed, and a collection called \"Their Greatest Hits (1971-1975)\" became the best-selling album in American history, with about 40 million copies sold there.",
+      "In 1976, with Joe Walsh added on guitar, they wanted something darker. Don Felder, their other guitarist, had made a tape in a rented beach house in Malibu, with a twelve-string guitar over a drum machine. It sounded so odd that its working title was \"Mexican Reggae.\" Henley and Frey turned it into a story about a weary traveller and a beautiful hotel that is not what it seems. Henley has described it as their view of the high life in Los Angeles, and of the dark side of the American dream.",
+      "\"Hotel California\" ran six and a half minutes, far longer than radio liked, and it went to No. 1 in both Canada and the United States in 1977. Success wore them out. They broke up in 1980 and reunited in 1994 for an album with a title that says how likely they had thought that was: \"Hell Freezes Over.\" Glenn Frey died in January 2016, at 67, and Randy Meisner in 2023."
+    ],
+    "listen": {"piece": "Hotel California", "composer": "Eagles", "year": "1977", "search": "Eagles Hotel California original"},
+    "listen_for": "The gentle offbeat rhythm, with a touch of the reggae we heard on day 39. Then the long ending: Don Felder and Joe Walsh trade guitar lines like two people talking, and finish by playing in harmony.",
+    "words": [
+      {"term": "Country rock", "meaning": "Rock with country harmonies, songs and instruments, strong in California in the early 1970s."},
+      {"term": "Twelve-string guitar", "meaning": "A guitar with its strings in pairs, giving a full, shimmering sound."},
+      {"term": "Working title", "meaning": "A temporary name for a song or a film while it is being made."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 72,
+    "title": "Leonard Cohen and the long road of \"Hallelujah\"",
+    "text": [
+      "Leonard Cohen was born in Westmount, Quebec, in 1934, and he was a published poet and novelist long before he was a singer. He was past 30 when he turned to music, and his first album came out at the end of 1967. He was never in a hurry. One song took him about five years, and by his own count he drafted around 150 verses of it.",
+      "He recorded it in New York in June 1984. When he delivered the album, \"Various Positions,\" his American record company refused to put it out. So one of the best-known songs of our time started life as a reject, and hardly anyone noticed it. One person who did was Bob Dylan, who sang it in concert in Montreal, Cohen's own city, in July 1988.",
+      "Then it passed from hand to hand. John Cale, once of the Velvet Underground, recorded a spare version in 1991. A young American, Jeff Buckley, heard that and made his own in 1994, full of longing. In 2001 Cale's recording turned up in \"Shrek,\" a children's film about a green ogre, and a whole new generation learned it. k.d. lang, who grew up in the small town of Consort, Alberta, sang it at the opening of the Vancouver Olympics on February 12, 2010.",
+      "In his seventies Cohen discovered that his manager had taken millions of dollars from him. To earn it back he set out on his first world tour in fifteen years, starting in Fredericton, New Brunswick, in May 2008. He died in November 2016, at 82, and was buried in Montreal. Only then, thirty-two years after he recorded it, did his song reach Billboard's main chart."
+    ],
+    "listen": {"piece": "Hallelujah", "composer": "Leonard Cohen", "year": "1984", "search": "Leonard Cohen Hallelujah Various Positions 1984"},
+    "listen_for": "Cohen almost speaks the verses in his deep, dry voice, while a choir lifts the one-word chorus. Then try k.d. lang's version and hear how differently the same song can stand up.",
+    "words": [
+      {"term": "Hallelujah", "meaning": "From Hebrew, a call to praise God."},
+      {"term": "Standard", "meaning": "A song that has been recorded by so many artists that it belongs to everyone."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 73,
+    "title": "David Bowie, the man who kept changing",
+    "text": [
+      "Tomorrow, January 8, is a double birthday in rock and roll. One belongs to the man we will visit tomorrow. The other is David Bowie's, and he would have been turning 80. He was born David Jones in Brixton, London, in 1947. When Davy Jones of the Monkees became known, he needed another name, and he took Bowie from the American frontiersman with the famous knife.",
+      "His first hit, \"Space Oddity,\" about a lost astronaut, came out in July 1969, days before the flight to the moon. In 1972 he dyed his hair red and became Ziggy Stardust, a rock star from outer space. Then, just as everyone was copying Ziggy, he dropped him and became somebody else. He did that all his life: soul singer, electronic experimenter and, with \"Let's Dance\" in 1983, pop star, with Stevie Ray Vaughan on guitar, as we saw on day 43.",
+      "In 1977, tired and trying to shake off drugs, he was living quietly in West Berlin. He recorded in an old concert hall about 500 yards from the Berlin Wall. One day he saw his producer, Tony Visconti, and a singer kissing near the Wall, and he turned them into two lovers finding a moment of courage in its shadow. \"Heroes\" was only a small hit in Britain at first, but it grew. Ten years later, in June 1987, he sang it in West Berlin at the Reichstag, close by the Wall.",
+      "On his 69th birthday, January 8, 2016, he released an album called \"Blackstar,\" made with a jazz group in New York. Two days later he was dead of cancer, which he had kept secret from nearly everyone. The album was his goodbye, and his first No. 1 in the United States. Harp players should find its last song, \"I Can't Give Everything Away,\" where a harmonica echoes one from a record he had made almost forty years before."
+    ],
+    "listen": {"piece": "Heroes", "composer": "David Bowie", "year": "1977", "search": "David Bowie Heroes 1977 full version"},
+    "listen_for": "He begins low and calm and ends nearly shouting. Visconti set up three microphones, one close, one farther off and one across the hall, and the far ones opened only when Bowie sang loud enough. You can hear the room grow around him.",
+    "words": [
+      {"term": "Glam rock", "meaning": "British rock of the early 1970s with makeup, glitter and theatrical costumes."},
+      {"term": "Alter ego", "meaning": "A made-up character a performer plays, such as Ziggy Stardust."},
+      {"term": "Berlin Wall", "meaning": "The guarded barrier that divided East and West Berlin from 1961 to 1989."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 74,
+    "title": "When Elvis came to Vancouver",
+    "text": [
+      "Elvis Presley was born on January 8, 1935, in Tupelo, Mississippi, so happy birthday to the King. We told his Memphis story on days 7 and 8. Here is one from closer to home. In his whole life Elvis gave only five concerts outside the United States, and every one of them was in Canada, in 1957: two in Toronto on April 2, two in Ottawa on April 3, and one in Vancouver on August 31.",
+      "He came up from Spokane by train with his band and his singing group, the Jordanaires, and one fan remembered him waving from the platform when it stopped at White Rock. The show was at Empire Stadium, built for the 1954 British Empire Games, where Roger Bannister had beaten John Landy in their famous mile race. The host was Red Robinson, a 20-year-old Vancouver disc jockey, born in Comox, who had been one of the first in Canada to play rock and roll regularly on the radio. By the promoter's records, which Robinson kept, nearly 26,000 people paid to get in.",
+      "The stage was two flatbed trucks at one end of the field, about a hundred yards from the seats. That was asking for trouble. When Elvis came on, the fans poured over the grass to get closer. The show was stopped, the crowd was told to go back, and the crowd stayed where it was. He sang only a few songs. His guitarist, Scotty Moore, put the whole thing at about 22 minutes, and then Elvis was gone.",
+      "The Vancouver newspapers were horrified and wrote about lunacy and mass hysteria. Scotty Moore said it was no riot, just people who wanted to see. Red Robinson came back to the same stadium in 1964 to introduce the Beatles, and he was a well-loved voice on B.C. radio for decades. He died in 2023, at 86. Today's song was the big hit of that summer, No. 1 for seven weeks in Canada and the United States. Were you there, or do you know somebody who was?"
+    ],
+    "listen": {"piece": "(Let Me Be Your) Teddy Bear", "composer": "Elvis Presley", "year": "1957", "search": "Elvis Presley Teddy Bear 1957"},
+    "listen_for": "How playful he is, purring one line and bouncing through the next. The Jordanaires bob along behind him with a deep bass voice at the bottom, a little like the doo-wop groups we met on day 49.",
+    "words": [
+      {"term": "Flatbed truck", "meaning": "A truck with a flat, open platform and no sides, often used as a quick stage."},
+      {"term": "Gospel quartet", "meaning": "Four singers in close harmony, the style the Jordanaires brought to Elvis's records."}
+    ],
+    "sources": "ScottyMoore.net; The Canadian Encyclopedia; CTV News; Wikipedia"
   }
 ];

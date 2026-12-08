@@ -778,5 +778,187 @@ window.MOVIES = [
     "why": "Fast, tense and darkly funny, with a terrific cast.",
     "fact": "It is a remake of the 2002 Hong Kong thriller \"Infernal Affairs,\" and it finally won Martin Scorsese his first Oscar for Best Director, along with Best Picture.",
     "sources": "Wikipedia"
+  },
+  {
+    "title": "It's a Wonderful Life", "year": "1946", "director": "Frank Capra", "stars": "James Stewart, Donna Reed, Lionel Barrymore, Thomas Mitchell, Henry Travers",
+    "clues": [
+      "1946. A black-and-white family drama with a touch of fantasy.",
+      "A small-town man who gave up his dreams of travel to run the family business hits rock bottom one Christmas Eve, and gets help from above.",
+      "James Stewart and Donna Reed star.",
+      "A town called Bedford Falls, an angel named Clarence, and a bell that rings on the Christmas tree."
+    ],
+    "story": "George Bailey always meant to see the world, but one thing after another has kept him in Bedford Falls, running the Building and Loan and standing up to the wealthy Mr. Potter. When $8,000 goes missing on Christmas Eve, George wishes he had never been born. Clarence, an angel who has not yet earned his wings, is sent down to change his mind.",
+    "why": "It goes to some dark places, which is why the warmth at the end feels so well earned.",
+    "fact": "All that snow was made in spring and summer, as filming ran from April to July 1946. Earlier movie snow was often made of cornflakes, which crunched so loudly that the actors' lines had to be recorded again, so the studio mixed up a new kind from soap flakes, water, sugar and firefighting foam.",
+    "sources": "Wikipedia"
+  },
+  {
+    "title": "Butch Cassidy and the Sundance Kid", "year": "1969", "director": "George Roy Hill", "stars": "Paul Newman, Robert Redford, Katharine Ross",
+    "clues": [
+      "1969. A western with plenty of laughs.",
+      "Two likeable outlaws rob the same railway once too often, and a posse that won't give up comes after them.",
+      "Paul Newman and Robert Redford star, with Katharine Ross.",
+      "A bicycle ride to \"Raindrops Keep Fallin' on My Head,\" and a leap off a cliff by a man who can't swim."
+    ],
+    "story": "In Wyoming in 1898, Butch is the schemer who leads the Hole-in-the-Wall Gang, and Sundance is the partner with the dry remarks. Their train robberies annoy the head of the Union Pacific so much that he pays a team of lawmen to hunt them down. With the posse closing in, the two decide to try their luck in Bolivia, and Sundance's sweetheart, Etta, goes with them.",
+    "why": "Newman and Redford are such good company that you would follow them anywhere, even to Bolivia.",
+    "fact": "It won four Oscars, for its screenplay, cinematography, score and song. Jack Lemmon, Steve McQueen and Warren Beatty all passed on playing Sundance. Redford later named his Utah ski resort after the character.",
+    "sources": "Wikipedia, Filmsite"
+  },
+  {
+    "title": "The African Queen", "year": "1951", "director": "John Huston", "stars": "Humphrey Bogart, Katharine Hepburn, Robert Morley",
+    "clues": [
+      "1951. An adventure and a romance, filmed in Technicolor.",
+      "As the First World War begins, a prim English missionary and a scruffy boatman head down a dangerous river with a wild plan to sink a German gunboat.",
+      "Humphrey Bogart and Katharine Hepburn star.",
+      "A grubby little steamboat, homemade torpedoes, and a man pulling leeches off himself."
+    ],
+    "story": "Rose Sayer and her brother run a mission in German East Africa, where Charlie Allnut brings the mail and supplies on his old steamboat. When war comes in 1914 and German troops burn the village, Rose and Charlie end up escaping together. Rose wants to turn the boat into a weapon and go after a German gunboat. Charlie thinks the idea is absurd, but Rose is not easily put off.",
+    "why": "Two great stars, mostly alone on one small boat, bickering their way into a lovely romance.",
+    "fact": "Bogart won his only Oscar for it. Charlie was British in C. S. Forester's novel, but Bogart did not want to try a Cockney accent, so the character was made a Canadian. Many of the cast and crew fell sick in Africa, and Bogart claimed that he and Huston stayed well by drinking whisky instead of the water.",
+    "sources": "Wikipedia, Filmsite"
+  },
+  {
+    "title": "The Grey Fox", "year": "1982", "director": "Phillip Borsos", "stars": "Richard Farnsworth, Jackie Burroughs, Ken Pogue, Wayne Robson, Timothy Webber",
+    "clues": [
+      "1982. A Canadian western based on a true story, with British Columbia scenery.",
+      "An old stagecoach robber gets out of prison in 1901, finds the world has moved on without him, and gets a new idea from one of the first movies.",
+      "Richard Farnsworth stars, with Jackie Burroughs as a photographer ahead of her time.",
+      "The polite outlaw is Bill Miner, the \"Gentleman Bandit,\" who hides out in Kamloops."
+    ],
+    "story": "After 33 years behind bars, Bill Miner walks out into a new century that has no place for him. Then he sees \"The Great Train Robbery\" and knows what he wants to do next. After a robbery goes wrong in Washington State, he flees to Canada and settles in Kamloops, posing as a mining engineer. He finds an ally in the local police sergeant and falls for Kate Flynn, but a Pinkerton detective is on his trail.",
+    "why": "A gentle, beautiful western set not far from the Okanagan, with a star who is hard to resist.",
+    "fact": "It won seven Genie Awards, including Best Picture, and Farnsworth used one of Miner's own guns, lent by the Kamloops museum. The real Miner's bungled train robbery at Monte Creek, near Kamloops, brought in only $15 and a bottle of kidney pills, and the pills helped to convict him.",
+    "sources": "Wikipedia, The Canadian Encyclopedia"
+  },
+  {
+    "title": "Moonstruck", "year": "1987", "director": "Norman Jewison", "stars": "Cher, Nicolas Cage, Olympia Dukakis, Vincent Gardenia, Danny Aiello",
+    "clues": [
+      "1987. A romantic comedy about an Italian-American family.",
+      "A widowed bookkeeper in Brooklyn agrees to marry a man she isn't in love with, then falls for his younger brother.",
+      "Cher stars, with Nicolas Cage.",
+      "A baker with a wooden hand, a night at the opera, and the order \"Snap out of it!\""
+    ],
+    "story": "Loretta Castorini believes her first husband died because they skipped the wedding traditions, so when Johnny Cammareri proposes, she wants everything done properly. Johnny leaves for Sicily to be with his dying mother and asks Loretta to invite his estranged brother, Ronny, to the wedding. Ronny works in a bakery, where he lost a hand in a bread slicer, and he blames Johnny for it. Meeting him turns Loretta's sensible plans upside down.",
+    "why": "Funny, romantic and full of family squabbles, with not a dull character in it.",
+    "fact": "Although it is set in Brooklyn, most of it was filmed in Toronto, the hometown of director Norman Jewison. It won three Oscars: Best Actress for Cher, Best Supporting Actress for Olympia Dukakis, and Best Original Screenplay. Early test audiences didn't realize it was a comedy until Dean Martin's \"That's Amore\" was put over the opening.",
+    "sources": "Wikipedia"
+  },
+  {
+    "title": "The Apartment", "year": "1960", "director": "Billy Wilder", "stars": "Jack Lemmon, Shirley MacLaine, Fred MacMurray, Ray Walston, Edie Adams",
+    "clues": [
+      "1960. A bittersweet comedy set in New York, filmed in black and white.",
+      "An ambitious insurance clerk gets ahead at work by lending his home to the bosses for their secret affairs.",
+      "Jack Lemmon stars, with Shirley MacLaine as the elevator operator.",
+      "Spaghetti strained through a tennis racket, and an unfinished game of gin rummy."
+    ],
+    "story": "C. C. Baxter is one small clerk in a big New York insurance company. Four managers take turns using his place, and in return they put in a good word for him. His neighbours think he is quite the ladies' man, but the woman he really likes is Fran Kubelik, who runs the elevator at work. Then the personnel manager, Mr. Sheldrake, wants a turn too, and Baxter's neat arrangement gets painful.",
+    "why": "Funny and sad in just the right amounts, and good company for New Year's Eve.",
+    "fact": "It won five Oscars, including Best Picture and Best Director. To make the office look endless, the set used smaller and smaller desks toward the back, with smaller and smaller people sitting at them, ending with children.",
+    "sources": "Wikipedia"
+  },
+  {
+    "title": "The Sound of Music", "year": "1965", "director": "Robert Wise", "stars": "Julie Andrews, Christopher Plummer, Eleanor Parker, Richard Haydn, Peggy Wood, Charmian Carr",
+    "clues": [
+      "1965. A big, colourful musical set in Austria.",
+      "A high-spirited young woman who isn't quite cut out to be a nun is sent to look after a stern widower's children.",
+      "Julie Andrews stars, with Christopher Plummer.",
+      "Seven children in play clothes made from old drapes, learning \"Do-Re-Mi.\""
+    ],
+    "story": "In Salzburg in 1938, Maria is a novice whose high spirits and lack of discipline worry the abbey. The Mother Abbess sends her to be governess to the seven von Trapp children, whose father, a widowed naval officer, runs the house along military lines. Maria teaches the children to sing, and the Captain begins to thaw. But he is engaged to a baroness, and the Nazis are about to take over Austria.",
+    "why": "Glorious scenery, songs everyone knows, and Julie Andrews at her very best.",
+    "fact": "It won five Oscars, including Best Picture, and passed \"Gone with the Wind\" to become the biggest box-office hit in history up to then. Toronto-born Christopher Plummer's singing was dubbed by Bill Lee. The real Maria von Trapp can be seen for a moment, walking by during \"I Have Confidence.\"",
+    "sources": "Wikipedia"
+  },
+  {
+    "title": "Murder on the Orient Express", "year": "1974", "director": "Sidney Lumet", "stars": "Albert Finney, Lauren Bacall, Ingrid Bergman, Sean Connery, John Gielgud, Vanessa Redgrave",
+    "clues": [
+      "1974. An all-star whodunit set in the 1930s.",
+      "An American businessman is found stabbed in his compartment, and his fellow passengers are the suspects.",
+      "Albert Finney stars, with Lauren Bacall, Ingrid Bergman and Sean Connery among the passengers.",
+      "Agatha Christie's Hercule Poirot, on a famous train from Istanbul that is stuck in a snowdrift."
+    ],
+    "story": "In December 1935, the detective Hercule Poirot boards a train in Istanbul, bound for London. An American named Ratchett, who has been getting death threats, offers him a generous fee to act as his bodyguard, and Poirot turns him down. Soon the train is snowbound in Yugoslavia and Ratchett is dead, stabbed twelve times. Poirot sets out to question the passengers.",
+    "why": "A delicious puzzle, with a famous face behind every compartment door.",
+    "fact": "Ingrid Bergman was offered the part of the princess but asked to play the small role of Greta Ohlsson instead. Her one big scene was filmed in a single take of nearly five minutes, and she won an Oscar. Agatha Christie liked the film but was disappointed with Poirot's moustache.",
+    "sources": "Wikipedia"
+  },
+  {
+    "title": "Some Like It Hot", "year": "1959", "director": "Billy Wilder", "stars": "Marilyn Monroe, Tony Curtis, Jack Lemmon, Joe E. Brown, George Raft",
+    "clues": [
+      "1959. A madcap comedy set in the days of Prohibition.",
+      "Two musicians see a gangland killing in Chicago and have to get out of town in a hurry.",
+      "Tony Curtis and Jack Lemmon star, with Marilyn Monroe.",
+      "Two men disguised as women join an all-girl band bound for Florida, and the last line is \"Well, nobody's perfect!\""
+    ],
+    "story": "Joe plays the saxophone and Jerry plays the bass, and they have just seen something the mob didn't want anyone to see. To get away, they become Josephine and Daphne and join an all-female band heading for Miami by train. Joe falls for the band's singer, Sugar, and poses as an oil heir to impress her. Meanwhile, a real millionaire has his eye on Daphne.",
+    "why": "It hardly stops for breath, and Jack Lemmon doing the tango is worth the price of admission on its own.",
+    "fact": "It was filmed in black and white because the men's makeup looked dreadful in colour tests. The famous last line was only meant to fill the spot until the writers came up with something better. In 2000 the American Film Institute put the film at number one on its list of the funniest American movies.",
+    "sources": "Wikipedia"
+  },
+  {
+    "title": "The King's Speech", "year": "2010", "director": "Tom Hooper", "stars": "Colin Firth, Geoffrey Rush, Helena Bonham Carter, Guy Pearce, Derek Jacobi, Michael Gambon",
+    "clues": [
+      "2010. A British historical drama based on a true story.",
+      "A man with a bad stammer has to talk in public, because the family he was born into makes it impossible to avoid.",
+      "Colin Firth stars, with Geoffrey Rush as an Australian therapist.",
+      "The man is the future George VI, and in 1939 he must go on the radio to a country at war."
+    ],
+    "story": "In 1925 the Duke of York stands up before the crowd at Wembley and struggles to get the words out. His wife, Elizabeth, persuades him to see Lionel Logue, an Australian who has him recite Hamlet with music playing in his headphones. The two men quarrel, but a friendship grows. Then the Duke's older brother, Edward, gives up the throne to marry, and the man with the stammer has to speak to the whole Empire.",
+    "why": "A warm story about courage and friendship, and you will find yourself willing him through every word.",
+    "fact": "Writer David Seidler stammered as a child. When he first wanted to tell the story, the Queen Mother asked him to wait until after her lifetime because the memories were still too painful, and he did. The film won four Oscars, including Best Picture, Best Actor for Firth and Best Original Screenplay for Seidler.",
+    "sources": "Wikipedia"
+  },
+  {
+    "title": "Doctor Zhivago", "year": "1965", "director": "David Lean", "stars": "Omar Sharif, Julie Christie, Geraldine Chaplin, Rod Steiger, Alec Guinness, Tom Courtenay",
+    "clues": [
+      "1965. A sweeping romance set in a time of war and revolution.",
+      "A married Russian physician who writes poetry falls in love with a nurse while their country comes apart around them.",
+      "Omar Sharif and Julie Christie star.",
+      "A long winter train ride, a country house like an ice palace, and the tune \"Lara's Theme.\""
+    ],
+    "story": "Yuri is an orphan raised by family friends in Moscow, and he grows up to be a doctor and a poet and to marry their daughter, Tonya. During the First World War he works in a field hospital beside Lara, a nurse searching for her missing husband. They part, but the Revolution has turned everything upside down. Yuri takes his family by train to the Urals, and Lara is not out of his life yet.",
+    "why": "A grand, old-fashioned epic for a January evening, with a blanket and a pot of tea.",
+    "fact": "The novel was banned in the Soviet Union, so the film could not be made there. Most of it was shot in Spain, where a mild winter meant the crew had to fake much of the snow. Parts of the train journey were filmed in Finland and in Canada, with help from the Canadian Pacific Railway. It won five Oscars.",
+    "sources": "Wikipedia, TCM"
+  },
+  {
+    "title": "Singin' in the Rain", "year": "1952", "director": "Gene Kelly and Stanley Donen", "stars": "Gene Kelly, Donald O'Connor, Debbie Reynolds, Jean Hagen, Cyd Charisse",
+    "clues": [
+      "1952. A Hollywood musical about Hollywood.",
+      "In 1927, talking pictures arrive, and a studio has a problem: its leading lady has a voice like a rusty hinge.",
+      "Gene Kelly stars, with Donald O'Connor and Debbie Reynolds.",
+      "A man in love, an umbrella, a lamppost and a lot of puddles."
+    ],
+    "story": "Don Lockwood and Lina Lamont are stars of silent films, and the public thinks they are a couple, though he can barely stand her. When talkies take over, the studio turns their new picture into a musical. Lina's voice is all wrong for sound, so Don's friend Cosmo has an idea: let Kathy Selden, the young woman Don loves, supply the voice in secret. Lina is not going to like that.",
+    "why": "Pure joy from start to finish, and a sure cure for a grey winter day.",
+    "fact": "Gene Kelly filmed the title number over two or three days while running a high fever, and the water made his wool suit shrink. Debbie Reynolds was a gymnast, not a dancer. Fred Astaire found her crying under a piano after Kelly had insulted her dancing, and let her watch him rehearse.",
+    "sources": "Wikipedia"
+  },
+  {
+    "title": "Tootsie", "year": "1982", "director": "Sydney Pollack", "stars": "Dustin Hoffman, Jessica Lange, Teri Garr, Bill Murray, Dabney Coleman, Charles Durning",
+    "clues": [
+      "1982. A comedy about show business in New York.",
+      "An actor so difficult that he can't get work finds a very unusual way to land a job on television.",
+      "Dustin Hoffman stars, with Jessica Lange and Bill Murray.",
+      "He disguises himself as a woman, and \"Dorothy Michaels\" becomes the star of a hospital soap opera."
+    ],
+    "story": "Michael Dorsey is a talented actor, but he is so hard to work with that the jobs have dried up. When his friend Sandy loses out on a part in the soap opera \"Southwest General,\" Michael goes after it himself, disguised as a woman named Dorothy Michaels. He only wants to earn enough to put on his roommate's play. But Dorothy becomes a national sensation, Michael is falling for his co-star Julie, and Julie's father wants to marry Dorothy.",
+    "why": "The jokes keep coming, and underneath them is a man who turns out to be a better one as Dorothy.",
+    "fact": "Hoffman suggested the title, which came from a pet name his mother used when he was little. He also suggested that director Sydney Pollack play Michael's agent. It was Geena Davis's first film, and Jessica Lange won the Oscar for Best Supporting Actress.",
+    "sources": "Wikipedia"
+  },
+  {
+    "title": "Forrest Gump", "year": "1994", "director": "Robert Zemeckis", "stars": "Tom Hanks, Robin Wright, Gary Sinise, Sally Field, Mykelti Williamson",
+    "clues": [
+      "1994. A comedy-drama that runs from the 1950s to the 1980s.",
+      "A kind-hearted man from Alabama, not the quickest thinker, wanders through one piece of American history after another.",
+      "Tom Hanks stars, with Sally Field as his mother.",
+      "A bench at a bus stop, a shrimp boat, and \"Life was like a box of chocolates.\""
+    ],
+    "story": "At a bus stop in Savannah, Georgia, a man tells his life story to the strangers who sit down beside him. As a boy he wore leg braces, until the day he ran from some bullies and found out how fast he was. Life carries him through college football, Vietnam, ping-pong matches against the Chinese and the shrimp business. Through it all he never stops loving Jenny, the girl he met on his first day of school.",
+    "why": "It can make you laugh and reach for a tissue in the same scene, and you lived through most of the history in it.",
+    "fact": "It won six Oscars, including Best Picture and Best Actor for Hanks, who took a share of the earnings instead of a salary and made about $40 million. His younger brother, Jim, stood in for him in scenes where Forrest runs.",
+    "sources": "Wikipedia"
   }
 ];

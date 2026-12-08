@@ -806,5 +806,545 @@ window.LESSONS_MUSIC = [
       {"term": "Movement", "meaning": "One complete section of a longer piece; audiences usually hold their applause until the last one ends."}
     ],
     "sources": "Britannica; Classic FM; Council of Europe; Wikipedia"
+  },
+  {
+    "day": 45,
+    "title": "Sibelius and the sixteen swans",
+    "text": [
+      "Good morning, and here is a happy surprise: we said goodbye yesterday, but there is so much good music left that the series carries on. We will visit some new countries first, then follow the music of Christmas and New Year, and meet several Canadians on the way. We start in the north, with a composer who had a birthday two days ago.",
+      "Jean Sibelius was born on 8 December 1865 in Hämeenlinna, Finland, which then belonged to the Russian Empire. As a young man he wanted above all to be a star violinist, and giving up that dream hurt him deeply. He became a composer instead, and the voice of a small nation that wanted its freedom. We met his Finlandia in passing on day twenty-four. From 1904 he lived at Ainola, a house in the countryside near a lake, north of Helsinki.",
+      "On 21 April 1915 he saw sixteen swans in flight, and wrote in his diary that it was one of the great experiences of his life. He was working on his Fifth Symphony, ordered by the Finnish government for his fiftieth birthday, which had been made a national holiday. The swans went into the last movement, as a broad, swinging tune for the horns. Sibelius conducted the first performance on his birthday that December, but he was not satisfied. He rewrote the piece twice, and the version we hear today dates from 1919.",
+      "Then comes a mystery. After 1926 Sibelius published no more big works, although he lived another thirty years, until 1957. He worked for years on an Eighth Symphony and promised it to conductors, but it never appeared, and he probably burned it in the 1940s. People call those decades the silence of Järvenpää, after the town where he lived."
+    ],
+    "listen": {"piece": "Symphony No. 5, third movement", "composer": "Jean Sibelius", "year": "1915, final version 1919", "search": "Sibelius Symphony 5 third movement finale"},
+    "listen_for": "The strings rush about at the start like wind over water. After a minute or so the horns come in with the swan tune, rocking slowly back and forth like great wings. At the very end, count the six huge chords with silence between them, and don't clap too soon.",
+    "words": [
+      {"term": "Horn", "meaning": "Also called the French horn: a coiled brass instrument with a round, mellow sound that carries a long way."},
+      {"term": "Commission", "meaning": "An order for a new piece of music, usually with payment and a date."},
+      {"term": "Revision", "meaning": "A composer's reworking of a piece after it was first finished."}
+    ],
+    "sources": "Wikipedia; Finnish Club of Helsinki Sibelius site; Boston Symphony Orchestra; NPR"
+  },
+  {
+    "day": 46,
+    "title": "Grieg and the sunrise that isn't Norway",
+    "text": [
+      "Edvard Grieg (1843 to 1907) was born in Bergen, on the rainy west coast of Norway. His family name came from Scotland, where it was spelled Greig. When he was fifteen a famous violinist, Ole Bull, a friend of the family, heard him play and persuaded his parents to send him to the conservatory in Leipzig. At 25, on a summer holiday in Denmark, he wrote the Piano Concerto that made his name.",
+      "In 1874 the playwright Henrik Ibsen asked him for music to go with his play Peer Gynt. Peer is a charming liar and a braggart who runs away from every duty, wanders the world for most of his life, and comes home an old man to the woman who waited for him. Grieg found it a terribly difficult subject and grumbled his way through the job. The play opened with his music in Christiania, today's Oslo, in February 1876.",
+      "Two of the pieces became some of the best-known tunes in the world. One is In the Hall of the Mountain King, where trolls chase Peer, starting on tiptoe and ending in a stampede. Grieg said he could hardly stand to hear it. The other is Morning Mood. Almost everyone pictures the sun coming up over a fjord, but in the play it rises over Morocco, where Peer has been robbed of his yacht and left stranded.",
+      "Music written to go with a play is called incidental music. Grieg later picked the best numbers and arranged them into two suites for the concert hall, and that is how most of us know them. In 1885 he and his wife Nina, a singer, moved into a villa near Bergen that they called Troldhaugen. He had a tiny hut built by the water so that he could work in peace, away from visitors and kitchen noise. You can still visit both."
+    ],
+    "listen": {"piece": "Peer Gynt Suite No. 1: Morning Mood", "composer": "Edvard Grieg", "year": "1875", "search": "Grieg Morning Mood Peer Gynt Suite"},
+    "listen_for": "The flute sings the tune, the oboe answers, and they keep passing it back and forth. Then the strings take it up and the whole orchestra opens out. Grieg said that first loud moment was the sun breaking through the clouds.",
+    "words": [
+      {"term": "Incidental music", "meaning": "Music written to be played during a stage play."},
+      {"term": "Oboe", "meaning": "A woodwind instrument with a clear, slightly nasal sound, played through a double reed."},
+      {"term": "Fjord", "meaning": "A long, narrow arm of the sea between steep mountains, common in Norway."}
+    ],
+    "sources": "Wikipedia; BBC Music Magazine (classical-music.com); KODE Bergen (Troldhaugen)"
+  },
+  {
+    "day": 47,
+    "title": "Smetana: a river set to music",
+    "text": [
+      "Yesterday a sunrise, today a whole river. Bedřich Smetana (1824 to 1884) was born in Bohemia, now part of the Czech Republic, when it was ruled from Vienna. German was the language of school and government, and Smetana, who is now honoured as the father of Czech music, had to study Czech properly as a grown man. He spent about five years working in Gothenburg, Sweden, then came home to help build a national theatre and write operas in Czech. The Bartered Bride is the famous one.",
+      "In the summer of 1874 he began to hear buzzing and strange noises in his ears. By 20 October he was completely deaf. One month later, on 20 November, he began a piece about the river that runs through Prague, and he finished it in less than three weeks. He never heard an orchestra play a note of it.",
+      "The river is called the Vltava in Czech and the Moldau in German. Smetana left a description of what we are hearing. Two springs, one warm and one cold, join to make a stream. The river grows and flows past a hunt in the forest, then past a country wedding with dancing. Water nymphs play in the moonlight. The river crashes through rapids, and at last it sweeps wide and grand past the rock of Vyšehrad in Prague and disappears into the distance.",
+      "It is the second of six tone poems, the form we met on day twenty, in a cycle called Má vlast, My Homeland. The big river tune is a cousin of an old Italian melody, and another branch of the same family became Hatikvah, the national anthem of Israel. Every year on 12 May, the day Smetana died, the Prague Spring festival opens with the whole cycle."
+    ],
+    "listen": {"piece": "The Moldau (Vltava) from Má vlast", "composer": "Bedřich Smetana", "year": "1874", "search": "Smetana The Moldau Vltava orchestra"},
+    "listen_for": "Two flutes start alone, like trickling water, and the clarinets join as the second spring. Then follow the trip: hunting horns, a village dance, quiet moonlight, the roar of the rapids. Near the end the river tune comes back bright and triumphant.",
+    "words": [
+      {"term": "Cycle", "meaning": "A group of separate pieces that belong together."},
+      {"term": "Clarinet", "meaning": "A woodwind instrument with a single reed and a smooth, warm sound."},
+      {"term": "Polka", "meaning": "A lively Czech dance in two beats, used here for the country wedding."}
+    ],
+    "sources": "Wikipedia; Los Angeles Philharmonic (The Ford); LibreTexts Music Appreciation"
+  },
+  {
+    "day": 48,
+    "title": "Mussorgsky walks through an art show",
+    "text": [
+      "Modest Mussorgsky (1839 to 1881) came from a Russian landowning family and was trained as an officer of the Imperial Guard. He left the army at 19 to live for music, but he had to support himself with a dull job in the civil service. He belonged to a group of friends known as The Five, who wanted music that sounded Russian and not like a copy of Germany. His great opera, Boris Godunov, was first staged complete in 1874.",
+      "One of his friends was an artist and architect, Viktor Hartmann, who died suddenly in 1873 at only 39. The next winter more than 400 of Hartmann's works were shown in St. Petersburg, and Mussorgsky went to see them. That June, in about three weeks, he wrote a set of piano pieces called Pictures at an Exhibition. We walk with him from picture to picture. There is a limping gnome, an old castle, a heavy ox cart, chicks dancing in their shells, and a witch's hut that stands on hen's legs.",
+      "Between the pictures we hear a walking tune called the Promenade. It comes back in different moods, depending on what he has just seen. The last picture is a design for a grand city gate in Kyiv, with a bell tower. Hartmann's plan won a competition, but the gate was never built. It stands only in this music.",
+      "Mussorgsky drank heavily, lost his job, and died a week after his forty-second birthday. The Pictures were not even printed until five years later. Then in 1922 the conductor Serge Koussevitzky asked Maurice Ravel to arrange them for full orchestra, and Ravel's brilliant colours made them famous. Writing out a piece for orchestra like this is called orchestration. It is a bit like a painter being handed a fine pencil drawing."
+    ],
+    "listen": {"piece": "Pictures at an Exhibition: The Great Gate of Kiev (orchestrated by Ravel)", "composer": "Modest Mussorgsky", "year": "1874, orchestrated 1922", "search": "Mussorgsky Ravel Great Gate of Kiev orchestra"},
+    "listen_for": "A great slow hymn rises in the brass, with quiet church-like passages in between. Listen for the bells near the end, and for the walking tune sneaking back in, as if the visitor has stepped right into the picture.",
+    "words": [
+      {"term": "Orchestration", "meaning": "Deciding which instruments play what, or arranging a piece for orchestra."},
+      {"term": "Promenade", "meaning": "A stroll; here, the walking music that links the pictures."},
+      {"term": "The Five", "meaning": "A group of Russian composers who wanted a truly Russian style."}
+    ],
+    "sources": "Wikipedia; Indianapolis Symphony Orchestra; Boston Symphony Orchestra"
+  },
+  {
+    "day": 49,
+    "title": "Sir Ernest MacMillan, from prison camp to podium",
+    "text": [
+      "Now a Canadian with a story fit for a film. Ernest MacMillan was born in 1893 in Mimico, today part of Toronto. He began organ lessons at eight, and at ten he played at a festival in Massey Hall. In the summer of 1914 he was 20 and attending the Wagner festival at Bayreuth, which we heard about on day twenty-two, when war broke out. He was suddenly an enemy alien in Germany.",
+      "He spent most of the war in Ruhleben, a racetrack near Berlin turned into a camp for British and other civilians. The prisoners made a life for themselves, and music was at the heart of it. MacMillan helped write out the music of Gilbert and Sullivan's The Mikado from memory so that they could put it on. He gave talks on all nine Beethoven symphonies, and after each one he and another prisoner, Benjamin Dale, played the whole symphony as a piano duet. While still a prisoner he also earned a doctorate in music from Oxford.",
+      "Back home he became the most important musician in the country. He led the Toronto Symphony for 25 seasons, from 1931 to 1956, and later the Toronto Mendelssohn Choir as well. He conducted Bach's St Matthew Passion every year for thirty years. In 1935 King George V knighted him for his services to music in Canada.",
+      "He had little time left to compose, but one small piece has lasted. In 1927 he was asked to arrange some songs for a folk music festival in Quebec City. He chose two old French-Canadian melodies from a collection by Marius Barbeau and Edward Sapir: one about Our Lord dressed as a poor man, the other about the port of Saint-Malo. The Hart House Quartet of Toronto gave the first performance, and it is still his most played work."
+    ],
+    "listen": {"piece": "Two Sketches on French Canadian Airs", "composer": "Ernest MacMillan", "year": "1927", "search": "Ernest MacMillan Two Sketches French Canadian Airs strings"},
+    "listen_for": "The first sketch is quiet and prayerful, with the old tune floating over soft strings. The second is all sea air and good spirits. Notice that MacMillan never smothers the folk songs; you could sing along with both.",
+    "words": [
+      {"term": "Internment", "meaning": "Locking up civilians from an enemy country during a war."},
+      {"term": "Podium", "meaning": "The small raised platform where a conductor stands."},
+      {"term": "Air", "meaning": "An old word for a tune or a song."}
+    ],
+    "sources": "The Canadian Encyclopedia; Wikipedia; Library and Archives Canada; University of Toronto Faculty of Music"
+  },
+  {
+    "day": 50,
+    "title": "Rodrigo and the guitar",
+    "text": [
+      "Many of us have strummed a guitar around a campfire, but it took a long time to be welcomed in the concert hall. It is a quiet instrument, and an orchestra can easily bury it. The man who found the answer could not play the guitar, and he could not see.",
+      "Joaquín Rodrigo was born in Sagunto, on the east coast of Spain, in 1901. At three he lost his sight after an illness, diphtheria. He became a fine pianist, and he wrote all his music in Braille, the raised dots that blind people read with their fingers, after which it was copied out for other musicians. In 1933 he married Victoria Kamhi, a pianist from Turkey, and they were together until her death in 1997.",
+      "He wrote the Concierto de Aranjuez in Paris in 1939, as the Spanish Civil War was ending and a bigger war was coming. Aranjuez is a royal palace south of Madrid, famous for its gardens, and Rodrigo wanted to catch the scents, the birds and the fountains he remembered. The piece was first played in Barcelona in November 1940, with Regino Sainz de la Maza on guitar.",
+      "The slow middle movement is the one the world knows. For years people said it was about the bombing of the town of Guernica. Much later Victoria explained that it held memories of their honeymoon, and of their grief when they lost their first baby before it was born. In 1960 the trumpeter Miles Davis recorded his own version on the album Sketches of Spain. Rodrigo was not pleased at first, but he came to accept it, since it led so many listeners to the original. In 1991 the King of Spain made him Marquess of the Gardens of Aranjuez. He died in 1999, at 97, and is buried there beside Victoria."
+    ],
+    "listen": {"piece": "Concierto de Aranjuez, second movement (Adagio)", "composer": "Joaquín Rodrigo", "year": "1939", "search": "Rodrigo Concierto de Aranjuez Adagio guitar"},
+    "listen_for": "The guitar strums softly while the cor anglais, the mellow cousin of the oboe from day twenty-four, sings the tune. Then the guitar answers with its own decorated version. See how Rodrigo keeps the orchestra thin so that one guitar can fill the room.",
+    "words": [
+      {"term": "Adagio", "meaning": "Italian for slow and at ease; also a name for a slow movement."},
+      {"term": "Braille", "meaning": "A system of raised dots read by touch, which can also be used to write music."},
+      {"term": "Classical guitar", "meaning": "A guitar with nylon strings, played with the fingers and not with a pick."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 51,
+    "title": "Carol of the Bells, a song about a swallow",
+    "text": [
+      "From today until the 25th we will open a musical Advent calendar. The first door hides a tune you have heard in every shopping mall in December. It comes from Ukraine, and it was not about Christmas or bells at all.",
+      "Mykola Leontovych, born in December 1877, came from a long line of village priests. He earned his living as a teacher and choir leader in small Ukrainian towns, and he loved to take old folk songs and turn them into small masterpieces for unaccompanied choir. One of them, Shchedryk, is built on an ancient chant for the New Year. A swallow flies into a household and tells the family that a year of plenty is coming. The title comes from the Ukrainian word for bountiful.",
+      "The choir of Kyiv University first sang it in December 1916, led by Oleksander Koshetz. Ukraine was soon fighting for its independence, and Koshetz took a national choir on tour through Europe, and then America, to show the world that the country had a voice of its own. On 5 October 1922 they sang Shchedryk at Carnegie Hall in New York. Leontovych did not live to know it. He had been shot in January 1921 by an agent of the Soviet secret police.",
+      "In the New York audience was a young musician, Peter Wilhousky. In 1936 he published completely new English words, with bells in place of the swallow, and it became Carol of the Bells. There is a Canadian ending too. Koshetz spent his last summers teaching in Winnipeg, and he died there in 1944. The city's O. Koshetz Choir still carries his name."
+    ],
+    "listen": {"piece": "Shchedryk (Carol of the Bells)", "composer": "Mykola Leontovych", "year": "first performed 1916", "search": "Leontovych Shchedryk Ukrainian choir"},
+    "listen_for": "The whole piece grows out of one tiny pattern of four notes, repeated over and over like a blues riff. Listen to the other voices piling up around it, louder and louder, until it all fades away to almost nothing.",
+    "words": [
+      {"term": "Ostinato", "meaning": "A short pattern repeated again and again; a riff."},
+      {"term": "Arrangement", "meaning": "A new setting of an existing tune for particular voices or instruments."},
+      {"term": "Chant", "meaning": "A simple sung melody on a few notes, often connected with a ritual."}
+    ],
+    "sources": "Wikipedia; Ukrainian History and Education Center; O. Koshetz Choir, Winnipeg"
+  },
+  {
+    "day": 52,
+    "title": "Sleigh Ride, written in a heat wave",
+    "text": [
+      "Today's piece makes everyone smile, and it was dreamed up in the middle of summer. In July 1946 the American composer Leroy Anderson was staying in Woodbury, Connecticut, during a heat wave and a drought. He was digging trenches, trying to find some old pipes that led from a spring, when the idea for a sleigh ride came to him. He finished it in February 1948, and the Boston Pops Orchestra played it for the first time that May, when there was no snow in sight.",
+      "Anderson (1908 to 1975) was born in Cambridge, Massachusetts, to Swedish parents, and his mother, a church organist, gave him his first piano lessons. He studied at Harvard and had a gift for languages. Besides English and Swedish he learned Danish, Norwegian, Icelandic, German, French, Italian and Portuguese. During the Second World War the American army sent him to Iceland as an interpreter.",
+      "Arthur Fiedler, conductor of the Boston Pops, noticed his clever arrangements and asked to see his own music. Out came one small gem after another: The Syncopated Clock, Blue Tango, and The Typewriter, in which the soloist really does play a typewriter, bell and all. This kind of music, short, tuneful and beautifully made, is called light music. It is harder to write than it sounds. The film composer John Williams has called Anderson one of the great American masters of it.",
+      "Anderson never meant Sleigh Ride as a Christmas piece. It describes a winter outing and nothing more. The words were added in 1950 by another man, Mitchell Parish, and they don't mention Christmas either. That has not stopped it from becoming one of the most played pieces of the season, every single year."
+    ],
+    "listen": {"piece": "Sleigh Ride", "composer": "Leroy Anderson", "year": "1948", "search": "Leroy Anderson Sleigh Ride Boston Pops orchestra"},
+    "listen_for": "Pick out the sound effects: sleigh bells all the way through, hollow wooden blocks for the horse's hooves, and the crack of a whip. In the middle the tune starts to swing like a dance band. At the very end a trumpet whinnies like a horse.",
+    "words": [
+      {"term": "Light music", "meaning": "Short, tuneful orchestral pieces written to entertain."},
+      {"term": "Temple blocks", "meaning": "Hollow wooden blocks struck with sticks, giving a clip-clop sound."},
+      {"term": "Pops orchestra", "meaning": "An orchestra that plays popular and light classical music."}
+    ],
+    "sources": "Leroy Anderson Foundation; Wikipedia"
+  },
+  {
+    "day": 53,
+    "title": "Corelli's Christmas Concerto",
+    "text": [
+      "Step back three centuries, to Christmas Eve in Rome. Arcangelo Corelli (1653 to 1713) was the most admired violinist of his time, and his patrons were the grandest people in the city: cardinals, and Queen Christina of Sweden, who had given up her throne and moved to Rome. One of them, Cardinal Pietro Ottoboni, gave him a home in his own palace.",
+      "Corelli was fussy in the best way. He wanted all the violinists in his orchestra to move their bows up and down together, and if he saw one bow out of step, he stopped the rehearsal. Every orchestra does it today. He published very little, polishing each piece for years. He also collected art, and when he died he left 142 paintings. He is buried in the Pantheon, one of the great monuments of ancient Rome.",
+      "His twelve concertos, opus 6, came out in 1714, the year after his death. They are not for one star soloist, like the Vivaldi we heard on day eight. This is the concerto grosso, Italian for big concerto, in which a small group of players trades phrases with the full band. Here the small group is two violins and a cello. Jazz and blues bands do the same thing when a few players step forward and then everyone comes back in.",
+      "On number 8 are the words \"made for the night of Christmas\". For its ending Corelli added a Pastorale, shepherds' music. Every December, shepherds used to come down from the mountains to play their bagpipes in the squares of Rome. Composers copied that sound, with a gentle rocking tune over a long held note. Handel used it too, for the shepherds in his Messiah."
+    ],
+    "listen": {"piece": "Concerto Grosso in G minor, Op. 6 No. 8, \"Christmas Concerto\": Pastorale", "composer": "Arcangelo Corelli", "year": "published 1714", "search": "Corelli Christmas Concerto Pastorale"},
+    "listen_for": "Let the rhythm rock you; it lilts like a cradle. Under the two violins, listen for the long, steady notes that imitate the drone of the bagpipes. The music does not finish with a bang. It simply fades into the night.",
+    "words": [
+      {"term": "Concerto grosso", "meaning": "A Baroque piece in which a small group of soloists plays in turn with the full orchestra."},
+      {"term": "Pastorale", "meaning": "Gentle, rocking music that suggests shepherds."},
+      {"term": "Patron", "meaning": "A wealthy person who supports an artist."}
+    ],
+    "sources": "Wikipedia; Wanted in Rome"
+  },
+  {
+    "day": 54,
+    "title": "The harp, and a bookshop in Halifax",
+    "text": [
+      "We met Benjamin Britten on day thirty-one, giving us a tour of the orchestra. Here he is again, for his Christmas music and for an instrument we have hardly mentioned, the harp. And the story passes through Nova Scotia.",
+      "In March 1942 Britten and his partner, the tenor Peter Pears, sailed home to wartime England after three years in the United States. They travelled on a Swedish cargo ship, the Axel Johnson, in danger from German submarines the whole way. The cabins were hot and stuffy, and Pears did not think much of the company. Soon after leaving New York the ship stopped briefly in Halifax. Britten wandered into a bookshop and bought The English Galaxy of Shorter Poems, a collection with some lovely old verses in it. On the Atlantic he began setting them to music.",
+      "The result is A Ceremony of Carols, for high voices, children or women, with a single harp. It begins with the singers walking in, singing an ancient plainchant for Christmas Day, like the chant we heard on day two. It ends with the same chant as they walk out again. In between come short carols, most of them on words from the Middle Ages, and one piece for harp alone. It was first performed in England that December.",
+      "A concert harp usually has 47 strings. The C strings are red and the F strings are black or blue, so that the player can find her way. At the foot are seven pedals, one for each note of the scale, which raise or lower all the strings of that note. So while the hands look calm and graceful, the feet are often very busy."
+    ],
+    "listen": {"piece": "A Ceremony of Carols: \"This Little Babe\"", "composer": "Benjamin Britten", "year": "1942", "search": "Britten Ceremony of Carols This Little Babe"},
+    "listen_for": "It lasts only a minute and a half, so play it twice. First everyone sings together. Then the voices chase each other, a split second apart, so that the tune seems to echo around the walls. Under it all the harp hammers away like an army on the march.",
+    "words": [
+      {"term": "Harp", "meaning": "A large, upright instrument whose strings are plucked with the fingers of both hands."},
+      {"term": "Carol", "meaning": "A joyful song, often for Christmas; in the Middle Ages carols were sung at other seasons too."},
+      {"term": "Treble", "meaning": "A high child's voice, especially a boy's."}
+    ],
+    "sources": "BBC Music Magazine (classical-music.com); Wikipedia"
+  },
+  {
+    "day": 55,
+    "title": "Praetorius and the winter rose",
+    "text": [
+      "Today is the fourth Sunday of Advent, and here is one of the quietest and loveliest carols ever written. In German it is called Es ist ein Ros entsprungen. In English most people know it as Lo, How a Rose E'er Blooming, from a translation made in 1894 by Theodore Baker.",
+      "Nobody knows who wrote the words or the tune. The oldest copy comes from a monastery in Trier, in western Germany, and the song was first printed in 1599. It uses a picture from the prophet Isaiah, of a new shoot growing from an old family tree. In the song the shoot becomes a rose that blooms in the cold, in the middle of a winter night.",
+      "In 1609 Michael Praetorius gave the tune the harmony that choirs still sing. He was born Michael Schultze, about 1571. Educated people liked to put their names into Latin, and that is how he became Praetorius. He was music director at the court of Wolfenbüttel, in northern Germany, and he never seemed to rest. He published book after book of church music, and a collection of more than 300 dances called Terpsichore. He also wrote a kind of encyclopedia of music, with such careful pictures of the instruments of his day that we still know what they looked like.",
+      "His setting is in four parts: soprano, alto, tenor and bass. They mostly move together, so the words are clear and the chords glow. This is the hymn style that Bach would later bring to perfection. The carol has crossed every border. It began among Catholics, was harmonized by a Lutheran, and is now sung in churches of every kind. Brahms wrote a tender organ piece on it in 1896, the year before he died."
+    ],
+    "listen": {"piece": "Es ist ein Ros entsprungen (Lo, How a Rose E'er Blooming)", "composer": "Michael Praetorius", "year": "1609", "search": "Praetorius Es ist ein Ros entsprungen choir"},
+    "listen_for": "Try to tap your foot and you will find that the beat keeps shifting. The music follows the breath of the words and not a drum. Then choose one of the lower voices, the tenors or the basses, and follow it through a whole verse.",
+    "words": [
+      {"term": "Advent", "meaning": "The four weeks of preparation before Christmas."},
+      {"term": "Harmonize", "meaning": "To add other voices or chords to a melody."},
+      {"term": "Four-part harmony", "meaning": "Music for soprano, alto, tenor and bass, from the highest voice to the lowest."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 56,
+    "title": "Holst: midwinter and the planets",
+    "text": [
+      "Today is the winter solstice, the shortest day of the year, with the longest night for looking at the stars. The composer for tonight is Gustav Holst (1874 to 1934). He was born in Cheltenham, England, in a family with German roots, as Gustavus Theodore von Holst. He dropped the \"von\" in 1918, when a German name was a burden.",
+      "Holst hoped to be a pianist, but a nerve problem in his right arm put an end to that. He took up the trombone and earned his living in theatre and opera orchestras. Then he became a teacher, and he was director of music at St Paul's Girls' School in London from 1905 until he died. He composed at weekends and on holidays. His closest friend was Ralph Vaughan Williams, whom we met with his harmonica on day twenty-seven, and for nearly forty years each was the other's most honest critic.",
+      "Many of us know Holst without realizing it. In 1906 he wrote the simple tune for In the Bleak Midwinter, a poem by Christina Rossetti, and it is sung every Christmas wherever English carols are known.",
+      "His big success was The Planets, written between 1914 and 1917. It was inspired by astrology more than astronomy. Each of the seven movements is a character: Mars brings war, Venus peace, Saturn old age. The last, Neptune, ends with women's voices singing in a side room while the door is slowly closed, until you can't tell whether you still hear them. Jupiter is the Bringer of Jollity, and in the middle he has a broad, noble melody that later became a patriotic hymn. There is no Pluto, because it was not discovered until 1930. Since 2006 it has no longer counted as a full planet, so Holst turned out to be right."
+    ],
+    "listen": {"piece": "The Planets: Jupiter, the Bringer of Jollity", "composer": "Gustav Holst", "year": "1914 to 1917", "search": "Holst The Planets Jupiter Bringer of Jollity"},
+    "listen_for": "It starts with a whirl of strings and a jolly tune in the horns. About three minutes in, everything slows down and the great melody arrives, low and warm, then climbs higher each time. If you have a clear sky tonight, listen first and then step outside.",
+    "words": [
+      {"term": "Trombone", "meaning": "A brass instrument with a long slide that changes the notes."},
+      {"term": "Solstice", "meaning": "The day with the least, or the most, daylight in the year."},
+      {"term": "Offstage", "meaning": "Played or sung from outside the stage, to sound far away."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 57,
+    "title": "The Huron Carol",
+    "text": [
+      "This is often called Canada's oldest Christmas carol, and it was not first sung in English or in French. Its name is Jesous Ahatonhia, and its language is Wendat, spoken by the people the French called the Huron, who lived near Georgian Bay in what is now Ontario.",
+      "The words are usually credited to Jean de Brébeuf, a French Jesuit missionary who learned the language well and lived among the Wendat. He is said to have written them around 1642. Historians are careful about this, because there is no proof. The tune is related to a French song of the 1500s, Une jeune pucelle, A Young Maid. In 1649 Brébeuf was killed in the war between the Wendat and the Haudenosaunee, or Iroquois. The Wendat were scattered, and some of them settled near Quebec City, where their descendants live today at Wendake.",
+      "They kept the song alive by singing it. In the late 1700s a priest at their village wrote it down, about 150 years after it was made. Later Paul Picard, a Wendat man, put the words into French.",
+      "The English version most of us learned at school was written by Jesse Edgar Middleton of Toronto in 1926. It is a poem of his own and not a translation. He put in furs, a bark lodge, and a name for God that comes from a different language altogether. The Wendat words tell people to take courage, because Jesus is born. The story was not finished there. In recent years the Wendat poet Andrée Levesque Sioui has written new words, and worked with two other women on a fresh version for choirs. It is still European church music, sent out to win converts, and it is also a song that a people chose to carry with them when they had lost nearly everything."
+    ],
+    "listen": {"piece": "Jesous Ahatonhia (The Huron Carol)", "composer": "Traditional; words credited to Jean de Brébeuf", "year": "about 1642", "search": "Huron Carol Jesous Ahatonhia sung in Wendat"},
+    "listen_for": "Look for a recording with at least one verse in Wendat, and listen to the sound of the language even if you can't follow it. The melody is in a minor key, dark and steady, with a narrow range that anyone can sing.",
+    "words": [
+      {"term": "Wendat", "meaning": "The people's own name for the nation the French called Huron, and the name of their language."},
+      {"term": "Minor key", "meaning": "A scale that tends to sound darker or sadder than a major key."},
+      {"term": "Oral tradition", "meaning": "Songs and stories passed on by voice and memory, not in writing."}
+    ],
+    "sources": "The Canadian Encyclopedia; Jesuits of Canada; The Catholic Register; CBC; Wikipedia"
+  },
+  {
+    "day": 58,
+    "title": "Hansel and Gretel, on its birthday",
+    "text": [
+      "On this very day, 23 December, in 1893, a fairy tale came to life on the stage of the court theatre in Weimar, Germany. The opera was Hansel and Gretel, the composer was Engelbert Humperdinck, and the conductor was a young man named Richard Strauss, who would become famous himself.",
+      "Yes, that was his real name. The pop singer many of us remember was born Arnold Dorsey, and he borrowed the name in 1965. The first Engelbert Humperdinck (1854 to 1921) was a quiet German who had worked for Richard Wagner. He helped prepare Wagner's last opera, Parsifal, at Bayreuth, and taught music to Wagner's son.",
+      "The opera began as a family game. Humperdinck's sister, Adelheid Wette, had turned the Grimm brothers' story into a play for her children, and she asked him for a few songs. It grew and grew until it was a full opera with a big Wagner-style orchestra. You might expect that to crush a nursery story, but Humperdinck filled it with tunes that sound like folk songs, and it works like a charm. Two children get lost in the woods, find a house made of gingerbread, and push the witch into her own oven.",
+      "It was a hit at once, and it has been a Christmas favourite ever since, although there is no Christmas in it. Hansel is sung by a woman, a mezzo-soprano, as boys in opera often are, and sometimes the witch is sung by a man. In 1931 it was the first complete opera that the Metropolitan Opera in New York broadcast on the radio. In the second act, alone in the dark forest, the children sing their evening prayer and fall asleep, and in a dream fourteen angels come down to watch over them."
+    ],
+    "listen": {"piece": "Hansel and Gretel: Evening Prayer (Abendsegen)", "composer": "Engelbert Humperdinck", "year": "1893", "search": "Humperdinck Hansel and Gretel Evening Prayer"},
+    "listen_for": "Two voices, close together, sing as simply as children do at bedtime. Listen to how the lower voice, Hansel, moves gently under Gretel's tune. If you have ten more minutes, play the overture. It opens with the same prayer, on four soft horns.",
+    "words": [
+      {"term": "Duet", "meaning": "A piece for two singers or two players."},
+      {"term": "Trouser role", "meaning": "The part of a boy or young man sung by a woman."},
+      {"term": "Pantomime", "meaning": "A scene acted without words; here, the angels' dream scene."}
+    ],
+    "sources": "Wikipedia; bhso.org.uk (orchestra programme note)"
+  },
+  {
+    "day": 59,
+    "title": "Silent Night",
+    "text": [
+      "Tonight it is exactly 208 years since a village congregation in Austria heard a new song. On 24 December 1818 Joseph Mohr, the young assistant priest at Oberndorf, near Salzburg, went to see his friend Franz Xaver Gruber, the schoolmaster and organist in the next village. Mohr had a poem that he had written two years before. Could Gruber make a tune for it, for two voices and a guitar, for that same night?",
+      "He could. At the Christmas Eve service in the church of St. Nicholas, Mohr sang tenor and played the guitar, and Gruber sang bass. You may have heard that mice had chewed the bellows of the organ, or that the river had ruined it. It makes a good story, but there is no proof of it.",
+      "An organ builder is said to have carried the song home to his valley in the Tyrol. Families of travelling singers there, who were the folk groups of their day, took it across Europe, and in 1839 the Rainer family sang it in New York. People often took it for a folk song, or the work of some famous composer. Then in 1995 a manuscript turned up in Mohr's own handwriting, dating from about 1820. It confirmed that the poem was his.",
+      "The song has now been translated into about 300 languages. The old church was lost to floods, and a small memorial chapel stands in its place. Gruber's first version moved along more quickly than ours, with the lilt of an Italian shepherd's dance, close to the Corelli we heard on Friday. It became slower and softer as it travelled. Two men, one guitar and an ordinary village church: you don't need an orchestra to write music that lasts. Merry Christmas Eve."
+    ],
+    "listen": {"piece": "Stille Nacht (Silent Night), original version with guitar", "composer": "Franz Xaver Gruber", "year": "1818", "search": "Stille Nacht original version 1818 two voices guitar"},
+    "listen_for": "Find a recording with two men's voices and a guitar, as it was that first night. Notice the rocking rhythm, like a cradle, and a few small turns in the melody that differ from the one you know. Then sing it your own way.",
+    "words": [
+      {"term": "Bass", "meaning": "The lowest male singing voice."},
+      {"term": "Siciliana", "meaning": "A gentle, rocking dance rhythm from Italy, often used for shepherd scenes."},
+      {"term": "Manuscript", "meaning": "Music or words written out by hand."}
+    ],
+    "sources": "Wikipedia; History Today; CBC"
+  },
+  {
+    "day": 60,
+    "title": "Christmas morning with Bach",
+    "text": [
+      "Merry Christmas! This morning's music was made for this very day. On 25 December 1734, early in the morning, the people of Leipzig took their seats in the church of St. Nicholas and heard a drum. Then trumpets, then flutes and oboes and rushing strings, and then the whole choir, calling on everyone to rejoice. In the afternoon Johann Sebastian Bach and his musicians did it again across town, at St. Thomas.",
+      "We have met Bach three times already, with the fugue, with Glenn Gould and with the suite. Today he is in a party mood. The Christmas Oratorio is really six cantatas, one for each of six holy days between Christmas and Epiphany on 6 January. The first tells of the birth, the second of the shepherds, and the last of the wise men. Leipzig heard it in instalments, like a good television series. Today it is usually sung in one evening, or spread over two, and the whole thing lasts nearly three hours.",
+      "Here is a secret about that glorious opening. Bach had used the music before. A year earlier he had written a birthday cantata for Maria Josepha, Queen of Poland and wife of his ruler. Its first words told the drums to sound and the trumpets to ring out, and that is why the piece starts with the drums all alone. For Christmas he put new words to it. A birthday piece could be used only once, and he must have known that this one was too good to leave in a drawer.",
+      "Reusing music with new words was normal at the time, and nobody thought it was cheating. After Bach's death the oratorio was put aside. The next complete public performance that we know of was in Berlin in December 1857, more than 120 years after the first. Now it belongs to Christmas all over Germany, the way Messiah does here."
+    ],
+    "listen": {"piece": "Christmas Oratorio, BWV 248: opening chorus, \"Jauchzet, frohlocket\"", "composer": "Johann Sebastian Bach", "year": "1734", "search": "Bach Christmas Oratorio Jauchzet frohlocket opening chorus"},
+    "listen_for": "Five notes on the drums, all alone, and you are off. Listen for the three trumpets flashing above everything else. When the choir comes in, notice that at first they sing in unison, copying the drums. Play it loud; it's Christmas.",
+    "words": [
+      {"term": "Epiphany", "meaning": "The feast on 6 January that recalls the visit of the wise men."},
+      {"term": "Parody", "meaning": "In Bach's day, giving an older piece of music new words; no joke was intended."},
+      {"term": "Kettledrums", "meaning": "Another name for timpani, the large tuned drums of the orchestra."}
+    ],
+    "sources": "Wikipedia; bach-cantatas.com"
+  },
+  {
+    "day": 61,
+    "title": "Berlioz fools the critics",
+    "text": [
+      "For Boxing Day, a lovely choir piece and a practical joke. Hector Berlioz (1803 to 1869) was the wild man of French music. His father, a doctor, sent him to Paris to study medicine, but he gave it up for music. He played the flute and the guitar, and hardly any piano, which was unusual for a composer. We met his Symphonie fantastique, with its march to the scaffold, on day twenty. Many critics in Paris found him noisy and strange.",
+      "In 1850 he wrote a little organ piece for a friend, the architect Joseph-Louis Duc. It sounded simple and old-fashioned, so he turned it into a chorus of shepherds saying goodbye to the Holy Family as they leave for Egypt. Then he put it on a concert program that November, under another name. The composer, he announced, was one Ducré, a forgotten music master at the Sainte-Chapelle in Paris in 1679. The old manuscript was supposed to have been found inside a wall during repairs.",
+      "There was no Ducré. Berlioz had made him up, with a wink at his friend's name. The audience was charmed. One lady who couldn't stand Berlioz is said to have declared that he could never have written anything so lovely. He let them enjoy it for a while, and then he told the truth.",
+      "The chorus grew into a whole work, L'enfance du Christ, The Childhood of Christ, for which Berlioz wrote the words as well as the music. It tells of King Herod's fear, the flight into Egypt, and the family that takes the tired travellers in. It was first performed complete in Paris in December 1854, and for once nearly everyone loved it. People said he had changed his style. He answered that he had not; only the subject was different."
+    ],
+    "listen": {"piece": "L'enfance du Christ: The Shepherds' Farewell", "composer": "Hector Berlioz", "year": "1850", "search": "Berlioz Shepherds' Farewell L'enfance du Christ choir"},
+    "listen_for": "Oboes and clarinets pipe a little introduction between the verses, like shepherds' instruments. Each verse is sung to the same gentle tune. Listen to the last one, where the choir drops to almost a whisper as the family goes out of sight.",
+    "words": [
+      {"term": "Hoax", "meaning": "A trick that makes people believe something false."},
+      {"term": "Critic", "meaning": "A writer who reviews concerts, plays or books."},
+      {"term": "Verse", "meaning": "One section of a song; the tune stays the same while the words change."}
+    ],
+    "sources": "Wikipedia; Interlude; New Statesman"
+  },
+  {
+    "day": 62,
+    "title": "Widor and the king of instruments",
+    "text": [
+      "It is Sunday, so let us climb the stairs to the organ loft. The pipe organ is often called the king of instruments. The player sits at several keyboards, with another one for the feet, and pulls knobs called stops to choose which sets of pipes will speak. The sounds run from a whisper to a thunder that you feel in the pew.",
+      "In the 1800s a French builder, Aristide Cavaillé-Coll, made organs so rich and smooth that they could rival an orchestra. One of his greatest, finished in 1862, stands in the church of Saint-Sulpice in Paris. In January 1870 a young man from Lyon, Charles-Marie Widor, was appointed organist there. He was 25, and the job was only provisional, for one year. He stayed until the end of 1933, almost 64 years.",
+      "Widor (1844 to 1937) wrote pieces for solo organ that he called symphonies, because on an instrument like his, one person really could sound like a hundred. He was also a great teacher. One of his pupils was Albert Schweitzer, who became a famous doctor in Africa and an expert on Bach. Widor and Schweitzer worked together on an edition of Bach's organ music.",
+      "The last movement of his Fifth Organ Symphony, from 1879, is the Toccata. If you have ever walked out of a church at Christmas, at Easter or after a wedding with a flood of joyful sound at your back, it may well have been this. It was played at the wedding of Princess Margaret in 1960. In 1932 Widor recorded it himself at Saint-Sulpice, at the age of 88. There was so much trouble with the microphones and the echo that the session went on until midnight."
+    ],
+    "listen": {"piece": "Organ Symphony No. 5: Toccata", "composer": "Charles-Marie Widor", "year": "1879", "search": "Widor Toccata organ symphony 5 Saint-Sulpice"},
+    "listen_for": "The right hand starts a sparkling pattern that hardly ever stops. Then the feet come in with a huge, slow tune at the bottom. Halfway through it all becomes soft and distant before the great wave builds again. Use good speakers if you can, for the low notes.",
+    "words": [
+      {"term": "Toccata", "meaning": "A fast, showy piece for keyboard, from the Italian word for touch."},
+      {"term": "Stop", "meaning": "A knob that turns on one set of organ pipes; using them all is called pulling out all the stops."},
+      {"term": "Pedalboard", "meaning": "The organ's keyboard for the feet, which plays the lowest notes."}
+    ],
+    "sources": "Wikipedia; Interlude; Gramophone"
+  },
+  {
+    "day": 63,
+    "title": "Ravel's concerto for one hand",
+    "text": [
+      "Maurice Ravel died on this day, 28 December, in 1937. We heard about his Boléro on day twenty-five. Today's piece has the better story behind it.",
+      "Paul Wittgenstein was born in Vienna in 1887, into one of the richest families in Austria. The philosopher Ludwig Wittgenstein was his younger brother. Paul had just begun a career as a concert pianist when the First World War started. In 1914 a bullet shattered his right elbow, the arm had to be amputated, and he was taken prisoner and sent to Siberia. In the camp he drew a keyboard on a wooden box and began to work out how to play with five fingers. Back home he practised seven hours a day, and he returned to the stage.",
+      "Because the family was wealthy, he could order new music for the left hand from the best composers of the time. He was not easy to please. He told Prokofiev that he did not understand a single note of his concerto, and he never played it. When Ravel heard that Wittgenstein had made changes of his own to the concerto he had written, he was furious. In the end Wittgenstein agreed to play it as it stood. He gave the first performance in Vienna in January 1932.",
+      "Ravel himself had driven army trucks near the front, at the age of forty. In 1928 he had toured North America for four months, with stops in Toronto and Vancouver, and he had listened to jazz with delight. Both the war and the jazz can be heard here. The concerto is one dark sweep of about eighteen minutes, with a swaggering march in the middle. Ravel set himself a puzzle: to make five fingers sound like ten. Close your eyes and you will swear that there are two hands at work."
+    ],
+    "listen": {"piece": "Piano Concerto for the Left Hand", "composer": "Maurice Ravel", "year": "1929 to 1930", "search": "Ravel Piano Concerto for the Left Hand"},
+    "listen_for": "It starts in the cellar, with the double basses murmuring and a contrabassoon growling a tune. The orchestra builds up like a sunrise, and then the piano storms in alone. If you watch a video, keep an eye on the right hand, resting on the bench or the knee.",
+    "words": [
+      {"term": "Contrabassoon", "meaning": "The largest and lowest of the woodwinds, with a deep, rumbling voice."},
+      {"term": "Double bass", "meaning": "The biggest and lowest of the string instruments, played standing or on a high stool."},
+      {"term": "Soloist", "meaning": "The player who has the leading part in front of the orchestra."}
+    ],
+    "sources": "Wikipedia; Chicago Symphony Orchestra"
+  },
+  {
+    "day": 64,
+    "title": "Casals, 150 years old today",
+    "text": [
+      "Pablo Casals, or Pau, as his own people call him, was born exactly 150 years ago today, on 29 December 1876, in El Vendrell, a small town in Catalonia, in the northeast of Spain. No one did more to show the world what a cello can do.",
+      "When he was 13, his father bought him his first full-sized cello, and that same day, in an old music shop near the harbour in Barcelona, the boy found a worn copy of Bach's suites for cello alone. Hardly anyone played them, and people thought of them as dry exercises. He worked on them every day for years before he dared to play one in public. His recordings, made between 1936 and 1939, turned them into some of the best-loved music there is.",
+      "In 1939, when General Franco won the civil war, Casals went into exile in Prades, a French town near the border, and vowed not to return until Spain was free. After the Second World War he refused to perform in any country that recognized Franco's government, and for some years he hardly played in public at all. He made an exception in 1961, when he played at the White House for President Kennedy.",
+      "In exile he made a habit of playing one short tune, an old Catalan Christmas song called The Song of the Birds. In it the birds, one after another, greet the newborn child. He played it at the United Nations in October 1971, at the age of 94, after accepting the UN Peace Medal. The birds in his homeland, he told the delegates, sing of peace. He died two years later, before Spain was a democracy again. In 1979 his remains were brought home to El Vendrell."
+    ],
+    "listen": {"piece": "The Song of the Birds (El cant dels ocells), played by Pablo Casals", "composer": "Traditional Catalan, arranged by Pablo Casals", "year": "", "search": "Casals Song of the Birds El cant dels ocells cello"},
+    "listen_for": "High trills flutter at the start, like birds at first light. Then the cello sings the old melody, slow and bare. If you find the film from the United Nations, listen to the speech as well, and remember that the man with the cello is 94.",
+    "words": [
+      {"term": "Suite for solo cello", "meaning": "A set of dances for one cello, with no other instrument."},
+      {"term": "Exile", "meaning": "Living away from your own country because you can't, or won't, go back."},
+      {"term": "Trill", "meaning": "A rapid wobble between two notes next to each other."}
+    ],
+    "sources": "Pau Casals Foundation; Wikipedia; The Strad"
+  },
+  {
+    "day": 65,
+    "title": "Gilbert and Sullivan beat the pirates",
+    "text": [
+      "On this day, 30 December, in 1879, a touring company in the seaside town of Paignton, in Devon, gave a hurried performance of a brand-new comic opera. It was done to protect the copyright in Britain. The real opening night was in New York the next evening, New Year's Eve. Why go to so much trouble? Because of pirates.",
+      "W. S. Gilbert (1836 to 1911) wrote the words, and Arthur Sullivan (1842 to 1900) wrote the music. Their H.M.S. Pinafore had been such a hit that about 150 American companies put it on without paying them a penny, since American law did not protect foreign authors. So this time they came over to New York to get in first. They called the new show The Pirates of Penzance. In New York Sullivan discovered that he had left his sketches for the first act at home in England, and he had to write it out again from memory.",
+      "The plot is pure Gilbert. Young Frederic has been apprenticed to a band of soft-hearted pirates until his twenty-first birthday. But he was born on 29 February, so he has a birthday only once every four years, and by that reckoning he will be in his eighties before he is free.",
+      "The two men wrote fourteen comic operas together. Their producer, Richard D'Oyly Carte, built the Savoy Theatre in London for them, the first public building in the world lit entirely by electricity. They did not always get along, and once they fell out over the bill for a carpet. Their shows led the way to the modern musical, with its witty words and songs that carry the story. And one pirate chorus from this show got new words in America and became Hail, Hail, the Gang's All Here."
+    ],
+    "listen": {"piece": "The Pirates of Penzance: the Major-General's Song", "composer": "Arthur Sullivan, words by W. S. Gilbert", "year": "1879", "search": "Pirates of Penzance Modern Major-General song"},
+    "listen_for": "The Major-General boasts that he knows everything about history, mathematics and science, and then admits that he knows next to nothing about fighting a war. Listen for the spots where he gets stuck for a rhyme. The last verse is usually taken at breakneck speed.",
+    "words": [
+      {"term": "Comic opera", "meaning": "A light, funny opera with spoken lines between the songs."},
+      {"term": "Patter song", "meaning": "A fast, funny song with many words and tongue-twisting rhymes."},
+      {"term": "Libretto", "meaning": "The words of an opera or musical; Italian for little book."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 66,
+    "title": "Auld Lang Syne, arranged by Beethoven",
+    "text": [
+      "Tonight millions of people will link arms and sing a song they only half know. Auld Lang Syne is Scots for something like old times, or long long ago. The poet Robert Burns sent the words to a song collection, the Scots Musical Museum, in 1788, saying it was an old song. How much of it he wrote himself, nobody can say for certain. The tune that we sing was put with the words in a book published by George Thomson of Edinburgh in 1799.",
+      "Thomson was a clerk with a great love of Scottish songs, and he had a bold idea. He would ask the best composers in Europe to write accompaniments for them, so that families could play and sing them at home. Joseph Haydn said yes, and so did Beethoven. Between 1809 and 1820 Beethoven arranged 179 folk songs, most of them Scottish, Irish or Welsh. Thomson sometimes complained that the piano parts were too hard for his customers and asked for easier ones.",
+      "One of them, from 1818, is Auld Lang Syne, for voices with violin, cello and piano. So the composer of the Ninth Symphony also arranged the world's favourite party song.",
+      "How did it become the song of New Year's Eve in North America? Through a Canadian. Guy Lombardo, born in London, Ontario, in 1902, was the son of Italian immigrants. He and his brothers had a dance band, and they learned the song while playing in the Scottish settlements around their home town. On New Year's Eve 1929 his band, the Royal Canadians, was on the radio from New York, on one network until just before midnight and on another just after. They played Auld Lang Syne to bridge the gap. They did it every year until 1976, and their recording is still played in Times Square after midnight. Happy New Year's Eve."
+    ],
+    "listen": {"piece": "Auld Lang Syne, WoO 156 No. 11", "composer": "Ludwig van Beethoven (arrangement)", "year": "1818", "search": "Beethoven Auld Lang Syne WoO 156 Scottish songs"},
+    "listen_for": "Beethoven gives the violin, cello and piano a little introduction of their own, so you may have to wait for the tune. It is brisker than the slow version we sing at midnight, with a Scottish snap in the rhythm. Then everybody joins in for the chorus.",
+    "words": [
+      {"term": "Accompaniment", "meaning": "The music that supports a singer or a solo player."},
+      {"term": "WoO", "meaning": "Short for the German for work without opus number; used for Beethoven pieces that have no Op. number."},
+      {"term": "Scotch snap", "meaning": "A short note on the beat followed by a longer one, typical of Scottish tunes."}
+    ],
+    "sources": "The Canadian Encyclopedia; Wikipedia; The Complete Beethoven (Charles Petzold); IMSLP"
+  },
+  {
+    "day": 67,
+    "title": "New Year's Day in Vienna",
+    "text": [
+      "Happy New Year! While most of British Columbia was asleep, the Vienna Philharmonic was to play its New Year's Concert in the Golden Hall of the Musikverein, at a quarter past eleven in the morning, Vienna time. We touched on this concert on day thirty-six, with The Blue Danube. Today, the rest of the story, and the march that ends it.",
+      "The Radetzky March is by Johann Strauss the father (1804 to 1849), who built the family business with his own dance orchestra. He wanted none of his sons to become musicians, and three of them did. He wrote the march in 1848, in honour of an old Austrian field marshal, Joseph Radetzky, who had just won a battle in Italy. It is said that the officers at the first performance began to clap and stamp in time. Audiences in Vienna do it to this day, softly at first and then loudly, and the conductor turns around to lead them.",
+      "The concert has a darker beginning than its flowers and gold suggest. The first one was on 31 December 1939, when Austria was part of Nazi Germany, and it was used for propaganda. After the war it became something else, a friendly greeting from Vienna to the world, seen by tens of millions of people on television.",
+      "A year ago today the conductor was a Canadian, Yannick Nézet-Séguin, born in Montreal in 1975. He brought something new, a waltz by a Black American woman, Florence Price, whom we will meet tomorrow. This year's conductor was announced as Tugan Sokhiev, his first time in the job, and the program was planned to honour Josef Strauss, the second son, who was born in 1827, so that 2027 is his 200th birthday year. Josef was an engineer who designed a street-sweeping machine before music claimed him. His famous brother Johann said that Josef was the more gifted of the two."
+    ],
+    "listen": {"piece": "Radetzky March, Op. 228", "composer": "Johann Strauss I", "year": "1848", "search": "Radetzky March Vienna Philharmonic New Year's Concert"},
+    "listen_for": "Watch a video if you can, and follow the conductor. He keeps the audience quiet for the soft parts, then waves them in for the loud ones. Clap along in your kitchen; that is how it is meant to be heard.",
+    "words": [
+      {"term": "March", "meaning": "Music with a strong, steady beat in two or four, made for walking in step."},
+      {"term": "Musikverein", "meaning": "Vienna's famous concert hall, home of the Vienna Philharmonic's concerts; the name means music society."},
+      {"term": "Philharmonic", "meaning": "From the Greek for loving music; a name many orchestras use."}
+    ],
+    "sources": "Vienna Philharmonic; Wikipedia; visitingvienna.com"
+  },
+  {
+    "day": 68,
+    "title": "Florence Price and the abandoned house",
+    "text": [
+      "In 2009 a couple began fixing up an abandoned house in St. Anne, Illinois, south of Chicago. It was badly run-down, but in one part that had stayed dry they found piles of papers, letters and handwritten music. They belonged to a composer named Florence Price, who had once used the house in the summer. The University of Arkansas got a telephone call, and many of the papers are now safe in its library.",
+      "She was born in Little Rock, Arkansas, in 1887. She studied at the New England Conservatory in Boston and graduated in 1906. After a lynching in Little Rock in 1927, the family moved north to Chicago, as so many Black families did in those years. In 1931 she left an abusive husband and was on her own with two daughters. She played the organ for silent films and wrote songs for radio advertisements to pay the bills.",
+      "That same year she broke her foot. At last she had time to sit still, and she worked on her First Symphony. The next year it won the first prize of 500 dollars in a competition for Black composers. On 15 June 1933 the Chicago Symphony Orchestra performed it in a concert connected with the World's Fair. She was the first Black woman to have a symphony played by a major American orchestra. One newspaper critic said it deserved a regular place in concerts. She didn't get it. She wrote to famous conductors, who did not program her music, and after her death in 1953 she was nearly forgotten.",
+      "The papers in that house included two violin concertos and a fourth symphony, and now orchestras everywhere play her. Instead of the usual third movement, she wrote a juba. That was a dance of enslaved people on the plantations, who were often not allowed drums, and so they patted the rhythm on their arms, legs and chest. Blues fans know its grandchild, the Bo Diddley beat."
+    ],
+    "listen": {"piece": "Symphony No. 1 in E minor, third movement (Juba Dance)", "composer": "Florence Price", "year": "1932", "search": "Florence Price Symphony No 1 Juba Dance"},
+    "listen_for": "The violins skip along like a country fiddler, with the accents landing off the beat, while the lower strings go oom-pah underneath. Listen for the drums, and for a comical whistle that slides. Try keeping your feet still.",
+    "words": [
+      {"term": "Juba", "meaning": "An African American dance in which the rhythm is clapped and patted on the body."},
+      {"term": "Syncopation", "meaning": "Putting the accents where you don't expect them, off the main beat."},
+      {"term": "Premiere", "meaning": "The very first public performance of a work."}
+    ],
+    "sources": "Chicago Symphony Orchestra; Wikipedia; WOSU Public Media"
+  },
+  {
+    "day": 69,
+    "title": "Mahler and a voice from Montreal",
+    "text": [
+      "Gustav Mahler (1860 to 1911) was two people in one year. From autumn to spring he was a famous conductor, and for ten years the head of the Vienna Court Opera. In the summer he shut himself up in a little hut by a lake or in the mountains and composed enormous symphonies. The Second, called the Resurrection, needs a huge orchestra, an organ, a choir and two solo singers, and lasts about an hour and a half.",
+      "He was stuck on how to end it. Then, in 1894, he went to the funeral of the conductor Hans von Bülow, whom we have met twice already, and heard a choir sing a hymn about rising again. It struck him like lightning, he said, and he had his ending. He conducted the first complete performance in Berlin in December 1895. One of his helpers was a young man of 19 named Bruno Walter.",
+      "More than sixty years later Walter, by now an old and honoured conductor in America, was looking for a deep woman's voice for that same symphony. He found it in Maureen Forrester. She was born in 1930 into a working-class family in Montreal, left school at 13 to help out at home, and paid for her singing lessons by working as a secretary. She knew little of Mahler's music. In February 1957 she sang the Second with Walter and the New York Philharmonic in Carnegie Hall, and the world took notice.",
+      "She was a contralto, the lowest and rarest female voice. She made about 130 recordings, gave first performances of many Canadian works, and later was head of the Canada Council. British Columbia heard her early. In 1958 she sang Brahms in Vancouver, with Walter conducting. She died in 2010. Today's song is called Urlicht, which means something like primal light. After an hour of storm, one human voice asks quietly for a little light to find the way."
+    ],
+    "listen": {"piece": "Symphony No. 2, \"Resurrection\": fourth movement, Urlicht (Maureen Forrester)", "composer": "Gustav Mahler", "year": "1894", "search": "Maureen Forrester Mahler Urlicht Bruno Walter"},
+    "listen_for": "The voice begins almost alone, and then the brass answers very softly, like a hymn from another room. It is only about five minutes long. Listen to how dark and warm Forrester's low notes are, without any strain.",
+    "words": [
+      {"term": "Contralto", "meaning": "The lowest female singing voice, often shortened to alto."},
+      {"term": "Resurrection", "meaning": "Rising from the dead to new life."},
+      {"term": "Canada Council", "meaning": "The national body that supports the arts in Canada."}
+    ],
+    "sources": "The Canadian Encyclopedia; Wikipedia"
+  },
+  {
+    "day": 70,
+    "title": "Villa-Lobos: Bach goes to Brazil",
+    "text": [
+      "Let us escape the snow and fly to Rio de Janeiro. Heitor Villa-Lobos was born there in 1887. His father was a librarian who loved music, and the boy learned a great deal by sitting on the stairs and listening in on musical evenings at home. He played the cello, the clarinet and the guitar. The father died when he was 12, and Heitor helped to support the family by playing in cinemas and theatres. He also slipped out to play guitar with the street bands, the chorões, whose mixture of European dances and African rhythms you can still hear in Rio.",
+      "As a young man he travelled into the interior of Brazil to hear the music of its people. He came back with wonderful tales, and not everyone believes them all. In the 1920s he lived in Paris for some years and made a name for himself. Back home he was put in charge of music in the schools and wrote songbooks for children. He is said to have written about 2,000 pieces by the time he died in 1959.",
+      "He loved Bach above all, and he thought Bach's music had something in common with the songs of Brazil. Between 1930 and 1945 he wrote nine pieces called Bachianas Brasileiras, which you could translate as Brazilian pieces in the manner of Bach. The first was for a group of cellos, and he dedicated it to Pablo Casals, whose birthday we marked last Tuesday. The second ends with a little steam train puffing through the countryside.",
+      "Number 5 is the favourite, for one soprano and eight cellos. The opening Aria was first heard in Rio in March 1939. The singer, Ruth Valadares Corrêa, also wrote the words for the middle part, about the moon rising at evening. The rest has no words at all. The voice simply floats, like one more cello that has learned to fly."
+    ],
+    "listen": {"piece": "Bachianas Brasileiras No. 5: Aria (Cantilena)", "composer": "Heitor Villa-Lobos", "year": "1938", "search": "Villa-Lobos Bachianas Brasileiras 5 Aria soprano cellos"},
+    "listen_for": "Some of the cellos pluck their strings, like one big guitar, while the soprano and another cello sing the same long melody. In the middle the voice turns to words and becomes restless. Then the wordless tune comes back, softer than before.",
+    "words": [
+      {"term": "Vocalise", "meaning": "Singing on a vowel, without words."},
+      {"term": "Choro", "meaning": "A style of street music from Rio de Janeiro; the players are called chorões."},
+      {"term": "Cantilena", "meaning": "A smooth, song-like melody."}
+    ],
+    "sources": "Wikipedia; All Classical Portland; Apple Music Classical; IMSLP"
+  },
+  {
+    "day": 71,
+    "title": "The Butterfly Lovers",
+    "text": [
+      "Ask a music lover from China to name a violin concerto, and you will probably not hear Mendelssohn or Beethoven. You will hear The Butterfly Lovers. It is played and loved wherever Chinese people have settled.",
+      "The story is an old legend, sometimes called the Chinese Romeo and Juliet. Zhu Yingtai is a clever girl in a time when girls can't go to school, so she dresses as a boy and goes anyway. For years she studies beside Liang Shanbo, her best friend, who never guesses. When at last he learns the truth and asks for her hand, her family has promised her to another man. Liang dies of a broken heart. On the way to her wedding, Zhu stops at his tomb. It opens, she throws herself in, and two butterflies fly out together, never to be parted.",
+      "The concerto was written in 1959 by two students at the Shanghai Conservatory, He Zhanhao and Chen Gang. They wanted to make the violin, a Western instrument, speak Chinese. They borrowed melodies from the local opera, and they asked the violinist to slide between notes in the way players do on the erhu, the Chinese fiddle with two strings. At the first performance, in Shanghai that May, the soloist was also a student, Yu Lina, who was 18.",
+      "A few years later came the Cultural Revolution, when China's rulers attacked old stories and Western music alike. The concerto was both, and it was banned. It came back in the late 1970s and was soon more popular than ever. It is a true mixture, with a Western orchestra, a Chinese tale and a five-note scale, the pentatonic, which we met with Dvořák on day twenty-four, and which every harmonica player knows from the blues."
+    ],
+    "listen": {"piece": "The Butterfly Lovers, violin concerto (opening)", "composer": "He Zhanhao and Chen Gang", "year": "1959", "search": "Butterfly Lovers violin concerto"},
+    "listen_for": "Soft woodwinds set a spring scene, and then the violin enters with the love theme, sliding gently from note to note. The violin is Zhu, and the cello is Liang. A few minutes in, listen for the two of them in conversation.",
+    "words": [
+      {"term": "Erhu", "meaning": "A Chinese fiddle with two strings, held upright on the knee and played with a bow."},
+      {"term": "Slide", "meaning": "Gliding smoothly from one note to the next, also called portamento."},
+      {"term": "Theme", "meaning": "A main melody that returns during a piece."}
+    ],
+    "sources": "Wikipedia; The China Project"
+  },
+  {
+    "day": 72,
+    "title": "Three kings on live television",
+    "text": [
+      "Today is Epiphany, the day of the three kings, so here is an opera about them. It was the first one ever written for American television.",
+      "Gian Carlo Menotti was born in northern Italy in 1911, the sixth of ten children. He came to Philadelphia as a teenager to study at the Curtis Institute of Music, where he met the composer Samuel Barber, who became his partner for many years. Menotti always wrote the words of his operas as well as the music, and two of them won Pulitzer Prizes.",
+      "The NBC network had asked him for a Christmas opera. By November 1951, with the broadcast only weeks away, he had nothing. Walking through the Metropolitan Museum in New York, he stopped at a painting by Hieronymus Bosch, The Adoration of the Magi. It brought back his childhood. In Italy it was the three kings who brought the presents, and he and his brother used to lie awake, trying to hear them come. Now he had his story. He wrote as fast as he could, and Barber helped him with the orchestration.",
+      "Amahl and the Night Visitors went out live on Christmas Eve 1951, and about five million people watched. Amahl is a poor shepherd boy who walks with a crutch and is known for his tall tales. One night he tells his mother that there is a king at the door, and of course she doesn't believe him. The kings are on their way to a newborn child. The mother is tempted by their gold, and Amahl offers the only thing he owns, his crutch. I won't spoil what happens next. NBC showed the opera every year into the 1960s, and you may remember it. A later television version, from 1978, starred a Canadian as the mother, the great soprano Teresa Stratas, born in Toronto."
+    ],
+    "listen": {"piece": "Amahl and the Night Visitors (complete, about 50 minutes, or just the opening)", "composer": "Gian Carlo Menotti", "year": "1951", "search": "Menotti Amahl and the Night Visitors 1951 NBC"},
+    "listen_for": "After the quiet introduction, an oboe plays a winding tune. That is Amahl's shepherd's pipe, out under the stars. Then listen for the three kings arriving from far off, their voices getting closer with each verse of their marching song.",
+    "words": [
+      {"term": "Magi", "meaning": "The wise men, or kings, who followed the star to Bethlehem."},
+      {"term": "One-act opera", "meaning": "A short opera performed without an intermission."},
+      {"term": "Boy soprano", "meaning": "A boy who sings in the high range before his voice changes."}
+    ],
+    "sources": "BBC Music Magazine (classical-music.com); Wikipedia; Wise Music Classical"
+  },
+  {
+    "day": 73,
+    "title": "Jeremy Dutcher sings with his ancestors",
+    "text": [
+      "More than a hundred years ago, between about 1907 and 1914, an anthropologist named William Mechling travelled along the Saint John River in New Brunswick with a machine that recorded sound on cylinders of wax. The Wolastoqiyik, whom outsiders called the Maliseet, sang their songs into its horn. The cylinders are now in the Canadian Museum of History in Gatineau, across the river from Ottawa. Some have broken or worn away, but many of the voices can still be heard.",
+      "Jeremy Dutcher, born in Fredericton in 1990, belongs to that people and is a member of the Tobique First Nation. He studied music and anthropology at Dalhousie University in Halifax and was trained as an operatic tenor. An elder and song carrier, Maggie Paul, told him about the recordings and urged him to go and listen. He sat in the archive with headphones on, writing down the songs of his own ancestors note by note.",
+      "Then he answered them. On his first album, from 2018, he plays the piano and sings in his great voice, with strings around him, and through the music come the old voices from the wax, scratchy and alive. Every word is in Wolastoqey, a language that now has only a small number of fluent speakers, most of them older people. The album won the Polaris Prize for the best Canadian album of the year. His second one won it too, in 2024, and no one else had ever won twice.",
+      "Is this classical music? It has a trained voice, a piano, strings, and songs carefully written down and passed on. Brahms, Dvořák and Villa-Lobos all built new music on the old songs of a people. The difference here is that the composer is one of the people the songs belong to."
+    ],
+    "listen": {"piece": "Mehcinut, from the album Wolastoqiyik Lintuwakonawa", "composer": "Jeremy Dutcher, from a traditional Wolastoqey song", "year": "2018", "search": "Jeremy Dutcher Mehcinut"},
+    "listen_for": "Wait for the old recording to come through, crackling, with the voice of a man named Jim Paul from over a century ago. Dutcher sings along with him as if they were in the same room. It is a song about death, but he hears in it a celebration of life.",
+    "words": [
+      {"term": "Wax cylinder", "meaning": "An early way of recording sound, in grooves cut into a roll of wax."},
+      {"term": "Song carrier", "meaning": "A person trusted to know the songs of a community and pass them on."},
+      {"term": "Archive", "meaning": "A place where old documents and recordings are kept."}
+    ],
+    "sources": "CBC; Wikipedia; Vice; NPR; The Walrus"
+  },
+  {
+    "day": 74,
+    "title": "Satie, the velvet gentleman",
+    "text": [
+      "After the holidays, something calm, by one of the oddest men in music. Erik Satie was born in Honfleur, on the coast of Normandy, in 1866. At the Paris Conservatoire one of his teachers called him the laziest student in the place. He found work playing the piano at the Chat Noir, the Black Cat, a cabaret in Montmartre. In 1888, when he was only 21, he wrote three short piano pieces and called them Gymnopédies, after a festival of dancing in ancient Greece.",
+      "They were like nothing else. In the age of Wagner's giant orchestras, here was music with hardly any notes, no storm and no climax. It seems to walk slowly around a statue, looking at it from different sides. Claude Debussy, whom we met on day twenty-five, was his friend, and liked two of them so much that he arranged them for orchestra.",
+      "Satie went his own way in everything. In 1895 he bought seven identical velvet suits, and for years he wore nothing else. He started his own church, and he was its only member. He gave his pieces titles such as Three Pieces in the Shape of a Pear and Flabby Preludes for a Dog. At 39, when other composers were teaching, he went back to school to learn counterpoint. One short piece, Vexations, carries a note that seems to ask for it to be played 840 times.",
+      "He also had an idea that was decades ahead of its time. He called it furniture music, music that would simply be in the room, like a chair or a lamp, and that nobody had to listen to. Think of that the next time you are in an elevator or on hold with the bank. When he died in 1925, friends went into his room in a suburb of Paris, and in the mess they found pieces of music that everyone had thought were lost."
+    ],
+    "listen": {"piece": "Gymnopédie No. 1", "composer": "Erik Satie", "year": "1888", "search": "Satie Gymnopedie No 1 piano"},
+    "listen_for": "The left hand rocks between a low note and a soft chord, over and over, and never hurries. Above it comes a melody so simple that a child could pick it out. Notice the chords, though. They are slightly sour and unresolved, the kind that jazz pianists would fall in love with later on.",
+    "words": [
+      {"term": "Cabaret", "meaning": "A café or club with music and entertainment."},
+      {"term": "Furniture music", "meaning": "Satie's name for background music."},
+      {"term": "Unresolved chord", "meaning": "A chord that sounds as if it still wants to move on to another one."}
+    ],
+    "sources": "Wikipedia"
   }
 ];
