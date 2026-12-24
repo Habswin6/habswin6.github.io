@@ -1402,5 +1402,575 @@ window.LESSONS_GARDEN = [
       {"term": "Keeper", "meaning": "A variety that stores well for months after harvest."}
     ],
     "sources": "University of Minnesota Extension; Iowa State University Extension; University of Nebraska Extension; The Old Farmer's Almanac (onions and Kelowna frost dates)"
+  },
+  {
+    "day": 75,
+    "title": "Bush tomato or climbing tomato?",
+    "text": [
+      "January is when tomatoes are chosen, even though they are not sown until spring. The catalogues offer hundreds of them, and two long words in the small print matter more than the photograph: determinate and indeterminate.",
+      "A determinate tomato grows to a set height and stops, like a well-behaved shrub. It flowers and ripens its fruit in one short burst, so it suits a big day of sauce or canning, and its compact size suits a small garden. An indeterminate tomato has no idea when to stop. It sprawls, climbs, flowers and fruits until frost ends the party. Iowa State University Extension says it usually gives the heavier crop over two or three months, but starts later and does best in a cage or tied to a stake.",
+      "Here are some names to look for. 'Roma VF' is a determinate paste tomato, and 'Silvery Fir Tree' is a compact early one. The cherry tomato 'Sun Gold' and the well-known 'Brandywine' are both indeterminate. With our short season, look at the days as well. Purdue University Extension calls a tomato early if it ripens 55 to 65 days after planting out, and late if it needs more than 80.",
+      "Those capital letters after a name are a code. The Chicago Botanic Garden explains that V and F mean the plant resists two wilt diseases caused by fungi, N means it resists tiny root worms called nematodes, and T means it resists a virus. If your tomatoes have wilted before, the letters are worth having. A good plan for most of us is one of each kind: a determinate for the freezer, and one cherry tomato by the back door for grazing."
+    ],
+    "note_title": "Try this",
+    "note": "Pick two tomatoes for this summer, one determinate and one indeterminate. Write the names and the days to maturity in your garden notebook.",
+    "watch": {"label": "The difference between determinate and indeterminate tomatoes", "search": "determinate vs indeterminate tomatoes explained for beginners"},
+    "words": [
+      {"term": "Determinate", "meaning": "A tomato that grows to a set size, ripens most of its fruit over a short time and then stops."},
+      {"term": "Indeterminate", "meaning": "A tomato that keeps growing, flowering and fruiting until frost. It needs a cage or stake."},
+      {"term": "Nematode", "meaning": "A microscopic worm in the soil. Some kinds attack the roots of tomatoes and other vegetables."}
+    ],
+    "sources": "Iowa State University Extension; Purdue University Extension; Chicago Botanic Garden"
+  },
+  {
+    "day": 76,
+    "title": "A bath for the houseplants",
+    "text": [
+      "Sunday is a good day for a bath, and today it is the plants' turn. By January the furnace has been running for months, and a grey film has settled on every flat surface in the house, leaves included.",
+      "Dust does more than look dull. Leaves live on light, and in our short winter days they need every bit they can get. Iowa State University Extension adds that clean leaves can improve growth and may help keep insects and mites down, so this is also a quiet way of dealing with the pests we met on day 33.",
+      "For large, smooth leaves such as a rubber plant's, use a soft cloth or sponge dampened with plain lukewarm water. Hold one hand under the leaf so it does not crack, wipe gently, and rinse the cloth when it turns grey. Skip the soap in most cases. Household detergents can strip the leaf's natural waxy coat and leave brown marks, while plain water does the job in nearly every case. Smaller plants can stand in the sink or shower for a gentle, lukewarm rinse. Test the water on your wrist first, as you would for a baby.",
+      "Fuzzy leaves, like those of the African violet, are the exception. Clean them with a soft brush, such as a child's paintbrush, or a soft cloth that is barely damp. While you are there, pick off yellow leaves and look underneath the others. Let everything drain well before it goes back on its saucer. The whole job takes half an hour, and the plants look as if they have been to the spa."
+    ],
+    "note_title": "Try this",
+    "note": "Wipe one leaf of your biggest houseplant and compare it with the leaf beside it. If you can see the difference, do the rest.",
+    "watch": {"label": "How to clean dusty houseplant leaves", "search": "how to clean dusty houseplant leaves damp cloth shower"},
+    "words": [
+      {"term": "Cuticle", "meaning": "The thin, waxy coat on a leaf that keeps water in. Strong soaps can damage it."},
+      {"term": "Rubber plant", "meaning": "A tough houseplant with large, thick, shiny leaves that show dust very quickly."},
+      {"term": "Lukewarm", "meaning": "Neither hot nor cold to the touch, which is what most houseplants like for a rinse."}
+    ],
+    "sources": "Iowa State University Extension"
+  },
+  {
+    "day": 77,
+    "title": "The tulip craze, and the tale that grew taller",
+    "text": [
+      "You may have heard the story. In the 1630s the Dutch went mad for tulips, chimney sweeps gambled their savings on bulbs, and when prices crashed in February 1637, ruined men threw themselves into canals. It is a wonderful story. Most of it seems to be untrue.",
+      "The flowers were real enough. Tulips reached Europe from the Ottoman Empire in the 1500s, and the botanist Carolus Clusius helped to establish them in the Netherlands, where they were in bloom by 1594. The most treasured had flames and feathers of colour on white. We now know that those stripes were caused by a virus, which also weakened the bulb and slowed the growth of new ones. The rarest beauties were rare because they were sick.",
+      "The prices were real too. The historian Anne Goldgar searched the old Dutch archives and found that the dearest bulbs went for around 5,000 guilders, about the price of a good house. But she could name only 37 people who paid more than 300 guilders, roughly a skilled craftsman's yearly wage, and most of them were wealthy merchants. She did not find one person ruined by tulips.",
+      "So where did the wild tales come from? Satirical songs and pamphlets made fun of the traders, and in 1841 a writer named Charles Mackay drew on them for a famous book about the madness of crowds. The tale has been repeated ever since. For gardeners there is a happier ending, because a bag of tulip bulbs now costs about as much as lunch. The deer, of course, still consider them priceless."
+    ],
+    "note_title": "Notice this",
+    "note": "Next time you see a Dutch flower painting, look for a tulip with streaks like flames. You are looking at a plant virus that people once paid a fortune for.",
+    "watch": {"label": "What really happened in Dutch tulip mania", "search": "tulip mania true story Anne Goldgar myth explained"},
+    "words": [
+      {"term": "Broken tulip", "meaning": "A tulip whose plain colour has split into streaks and flames because of a virus."},
+      {"term": "Guilder", "meaning": "The old Dutch coin, used until the euro replaced it."},
+      {"term": "Satire", "meaning": "Writing or song that makes fun of people's foolishness, often by exaggerating it."}
+    ],
+    "sources": "The Conversation (Anne Goldgar); Wikipedia (Tulip mania)"
+  },
+  {
+    "day": 78,
+    "title": "Next summer's water is falling on the hills",
+    "text": [
+      "If you want to know how your garden will fare next July, look up. Much of the water that will run through Okanagan hoses this summer is lying on the hills right now, as snow.",
+      "The provincial government says the flow into Okanagan Lake is ruled by the spring snowmelt, and that it varies enormously. In a poor year it may be 78 million cubic metres, and in a big one 1.4 billion, about eighteen times as much. Mission Creek alone supplies about 30 percent of it.",
+      "Since 1935, people in British Columbia have gone out to measure the snow by hand. They push a hollow aluminum tube down to the ground, pull it out with a core of snow inside, and weigh it. The scale is marked in centimetres of water, because depth alone can fool you. Fluffy snow holds far less water than old, packed snow. They return to the same spots month after month, and the results go into a bulletin that anyone can read online. This month's was planned for about now, and there will be another around the 8th to the 10th of February. Most mountain sites hold the most snow in early April.",
+      "Last year showed why it matters. In April 2026 the Okanagan snowpack was reported at 58 percent of normal, the lowest since records began in 1980. A provincial hydrologist compared snow to a savings account: melt it early and there is less to draw on in summer. For a gardener, the bulletin is an early hint. In a lean year, plant fewer thirsty things, mulch early, and put the new trees off until fall."
+    ],
+    "note_title": "Try this",
+    "note": "Search online for 'BC snow survey bulletin' and find the figure for the Okanagan. Write it in your garden notebook and check it again in April.",
+    "watch": {"label": "How snow surveys predict summer water in British Columbia", "search": "BC snow survey how snowpack is measured River Forecast Centre"},
+    "words": [
+      {"term": "Snowpack", "meaning": "The snow that builds up on high ground over the winter and melts in spring."},
+      {"term": "Snow water equivalent", "meaning": "How deep the water would be if the snow were melted on the spot. It matters more than the depth of the snow."},
+      {"term": "Freshet", "meaning": "The rush of water in creeks and rivers when the mountain snow melts in spring."}
+    ],
+    "sources": "Government of British Columbia (Okanagan Lake Regulation System; About Snow Surveys; Snow Survey and Water Supply Bulletin); Global News"
+  },
+  {
+    "day": 79,
+    "title": "David Douglas, the man behind the tree",
+    "text": [
+      "On day 50 we learned that the Douglas-fir is not a true fir. The Douglas in its name was a Scottish gardener who walked, paddled and stumbled across this corner of the continent looking for plants.",
+      "David Douglas was born in Scone, Scotland, in 1799 and was apprenticed in the gardens of a local earl while he was still a boy. In 1825 the London Horticultural Society sent him to the Pacific Northwest. He gathered about 500 kinds of plants there by the end of that first year. By his own cheerful reckoning, he covered more than 3,900 miles, or some 6,300 kilometres, in 1826 alone. The Dictionary of Canadian Biography credits him with sending more species to Britain than any other single person.",
+      "In March 1833 he left the fur traders' brigade at Fort Okanagan, in what is now Washington State, and headed north into what is now British Columbia. On 13 June his canoe went over a cataract on the Fraser River, below today's Prince George. He was swept through a whirlpool and thrown onto the rocks. He lived, but his botanical notes and a collection of some 400 species were gone. The next year, in Hawaii, he was found dead in a pit made to trap wild cattle, with a bull in it. He was 35, and how he came to fall in has never been settled.",
+      "His plants had better luck. Some of the Douglas-firs grown from his seed still stand in Britain. Red-flowering currant, Oregon grape, California poppy and several lupines and penstemons also went into British gardens through his work. If you grow an Oregon grape, you have a plant that he thought worth carrying halfway round the world."
+    ],
+    "note_title": "Notice this",
+    "note": "On your next drive or walk, find a Douglas-fir and look on the ground for its cones, with the little three-pointed tongues sticking out between the scales.",
+    "watch": {"label": "The travels of plant hunter David Douglas", "search": "David Douglas plant hunter documentary Douglas fir Scone"},
+    "words": [
+      {"term": "Plant hunter", "meaning": "Someone who travels to find plants new to gardeners or scientists and send them home."},
+      {"term": "Brigade", "meaning": "A large party of fur traders moving goods and furs together by horse or canoe."},
+      {"term": "Specimen", "meaning": "A plant, or part of one, that is pressed, dried and kept for study."}
+    ],
+    "sources": "Dictionary of Canadian Biography; HistoryLink; US National Park Service; Wikipedia (David Douglas)"
+  },
+  {
+    "day": 80,
+    "title": "The African violet comes back into fashion",
+    "text": [
+      "Almost everybody's grandmother had one, on a saucer, on a doily, on the sill above the sink. The African violet is not a violet at all, but it is one of the few plants that will flower indoors in the middle of January.",
+      "It was found in 1892 by a German colonial official, Baron Walter von Saint Paul, growing in shady places in the Usambara Mountains of what is now Tanzania. Seeds went home to Germany, and a California company brought some to North America in 1926. The early plants were all blue. Then American breeders set to work, and there are now thousands of named kinds in white, pink, red and purple, some with ruffles or stripes.",
+      "Extension advisers in Missouri and Iowa agree on what it likes. Give it bright light but no hot sun, ideally in a north or east window, and a room between about 18 and 27°C. Keep the soil just moist. The great enemy is cold water on the leaves, which leaves pale spots that never fade, so use water at room temperature and let the plant drink from a saucer. Pour off whatever is left once the soil is damp. A small pot is best, about 10 cm across or less, since too much wet soil rots the crown.",
+      "If yours has leaves but no flowers, light is the first thing to check. A dose of African violet food at a weak strength helps as well. An old plant with a long bare neck can be repotted deeper, up to its lowest leaves. And there is good news for pet owners: the ASPCA lists the African violet as non-toxic to cats and dogs."
+    ],
+    "note_title": "Try this",
+    "note": "Move an African violet that refuses to bloom to your brightest east or north window, and see whether buds appear in the next month or two.",
+    "watch": {"label": "Getting an African violet to bloom again", "search": "African violet care how to get it to bloom watering from below"},
+    "words": [
+      {"term": "Saintpaulia", "meaning": "The old botanical name of the African violet, given in honour of the man who found it."},
+      {"term": "Crown rot", "meaning": "When the centre of a plant turns soft and dies, usually from too much water."},
+      {"term": "Named variety", "meaning": "A plant with its own registered name, kept going by growers because it looks different from the others."}
+    ],
+    "sources": "University of Missouri (Integrated Pest Management); Iowa State University Extension; ASPCA"
+  },
+  {
+    "day": 81,
+    "title": "The oldest pot plant in the world",
+    "text": [
+      "If you feel guilty about the houseplant you have not repotted for three years, here is some comfort. In the Palm House at Kew Gardens in London lives a plant that arrived in 1775 and has been in a pot ever since.",
+      "It is an Eastern Cape giant cycad from South Africa, collected in the days of Captain Cook. It looks like a palm with a very long neck, but it is not one. Cycads bear cones, and their family goes back more than 200 million years, so their relatives shared the world with dinosaurs. When this one reached England, Confederation was still 92 years away.",
+      "It grows about 2.5 cm a year. After two and a half centuries it is about four metres tall, and it leans so much that it has to rest on props. In all that time it is said to have produced only one cone. Nobody can accuse it of rushing.",
+      "In 2009 it was given a new home, a mahogany box holding about a ton of soil. The move took three months of planning, a crane and nine people to guide the trunk. If you are tempted to grow a cycad of your own, the one sold in shops is usually the sago palm, and the ASPCA warns that it can cause liver failure and death in dogs and cats, so it does not belong in a house with pets. The lesson from Kew is a gentler one. A plant in the right spot, with the right light and patient hands, may outlive everyone who waters it."
+    ],
+    "note_title": "Notice this",
+    "note": "Which is the oldest plant in your house? Work out roughly when it came to you and who gave it, and write that on a label for the pot.",
+    "watch": {"label": "Kew's famous old cycad in the Palm House", "search": "oldest pot plant in the world Kew Gardens cycad Palm House"},
+    "words": [
+      {"term": "Cycad", "meaning": "An ancient group of slow-growing plants that look like palms but carry cones."},
+      {"term": "Palm House", "meaning": "The great Victorian glasshouse at Kew Gardens, kept warm and damp for tropical plants."},
+      {"term": "Living fossil", "meaning": "A nickname for a plant or animal whose close relatives are known from very old fossils."}
+    ],
+    "sources": "Guinness World Records; UPI; Gardening Know How; Wikipedia (Encephalartos altensteinii); ASPCA"
+  },
+  {
+    "day": 82,
+    "title": "One lonely seedling and all the McIntosh apples",
+    "text": [
+      "In the spring of 1811 a farmer named John McIntosh was clearing land near today's Dundela, in eastern Ontario, and came across some wild apple seedlings. He moved about a dozen of them closer to the house. All but one died, and that one gave us the McIntosh.",
+      "There was a problem. If you plant a McIntosh seed, you do not get a McIntosh tree. Every apple seed is a new mixture of two parents, and most of the results are small and sour. The family had one splendid tree and no way to make another.",
+      "According to Canada's History magazine, the answer arrived on foot. Around 1835 a travelling hired man showed John and his son Allan how to graft. You cut a twig from the tree you love and join it to the roots of another apple tree. If the cut surfaces meet well, they heal together and the twig grows into a true copy. Allan built up a nursery and sent trees across Ontario and into the northeastern United States. The original was badly burned in a house fire in 1894 and did not last many years after that. Its descendants are everywhere.",
+      "Every McIntosh you have ever eaten came from a piece of that one seedling, passed along from tree to tree. It has children, too. The Canadian Encyclopedia lists Cortland, Empire and Spartan, the Summerland apple we met on day 18, as its offspring. It also gave its name, with a small change of spelling, to a computer. Late winter is when gardeners cut twigs for grafting, so if a neighbour has a wonderful old apple tree that nobody can name, this is the season to start a friendly conversation."
+    ],
+    "note_title": "Notice this",
+    "note": "Look near the bottom of a young fruit tree for a bump or a bend in the trunk. That is where the named variety was joined to its roots.",
+    "watch": {"label": "How grafting makes a copy of an apple tree", "search": "how to graft an apple tree whip and tongue explained for beginners"},
+    "words": [
+      {"term": "Grafting", "meaning": "Joining a twig of one plant to the roots of another so that they grow as one."},
+      {"term": "Scion", "meaning": "The twig from the tree you want to copy. Said like 'sigh-on'."},
+      {"term": "Rootstock", "meaning": "The root and lower stem that a scion is joined to. It can also decide how big the tree will grow."}
+    ],
+    "sources": "Canada's History; The Canadian Encyclopedia"
+  },
+  {
+    "day": 83,
+    "title": "Do plants really have friends?",
+    "text": [
+      "Carrots love tomatoes, the old books say, and marigolds chase everything bad away. Companion planting is one of the nicest ideas in gardening. How much of it is true?",
+      "Some of it holds up. University of Delaware specialists say much of the old advice is closer to folklore, but that mixing plants does bring real benefits. Flowers with plenty of nectar feed the tiny wasps, hover flies and lacewings that attack pests. Strong-smelling or bushy neighbours can also confuse insects that hunt by sight and scent. Penn State Extension recommends basil among the tomatoes for that reason, since its smell helps to hide them from thrips and hornworms. Dill, cilantro and sweet alyssum are good for feeding the helpful insects.",
+      "Marigolds are more complicated. They can reduce root nematodes a little, but mainly when they are grown the season before and dug into the soil, and even that does not always work. A few plants around the edge are there for their cheerful looks.",
+      "The most famous partnership is much older than the gardening books. Indigenous farmers in eastern North America grew corn, beans and squash together. The corn holds up the beans, the beans add nitrogen to the soil in time, and the broad squash leaves shade the ground. Cornell University's guide suggests sowing the corn in low hills once the soil is warm, and adding the beans and squash when the corn is about 15 cm tall. All those plants still share the same water and food, so in our dry valley give them room, compost and a steady drink."
+    ],
+    "note_title": "Try this",
+    "note": "On your garden plan, pencil in basil beside the tomatoes and a row of sweet alyssum or dill along one edge. Leave enough space for all of them to breathe.",
+    "watch": {"label": "Growing corn, beans and squash together", "search": "Three Sisters garden how to plant corn beans squash"},
+    "words": [
+      {"term": "Companion planting", "meaning": "Growing different plants close together in the hope that they help one another."},
+      {"term": "Three Sisters", "meaning": "Corn, beans and squash grown together, a method developed by Indigenous farmers."},
+      {"term": "Thrips", "meaning": "Very small, slender insects that scrape and suck at leaves and flowers. The word is the same for one or many."}
+    ],
+    "sources": "University of Delaware Cooperative Extension; Penn State Extension; Cornell University (Cornell Garden-Based Learning); University of California Agriculture and Natural Resources"
+  },
+  {
+    "day": 84,
+    "title": "Who's awake? The owls are courting",
+    "text": [
+      "Step outside on a still January night and listen for a minute. If you hear a deep, soft hooting, five or so notes with a pause, you may be overhearing a proposal.",
+      "The great horned owl is among the earliest birds to nest. The pairs begin calling to each other in the coldest part of the year, and in many places the female is already sitting on eggs by February, with snow still on the ground. You can tell the two voices apart. The female's is the higher one, with an extra note at the start. The male puffs out his white bib and bows to her. If she bows back, things are going well.",
+      "They rarely bother to build. A pair will take over an old nest made by some other bird, or settle in a tree, on a ledge or in an empty building. There are one to four eggs, and they take about a month to hatch. Bare winter trees make the nest easier to see, so look for ear tufts poking over the edge. Enjoy them from a distance, because the parents will strike at anyone who comes too close.",
+      "An owl in the neighbourhood is one of the best mouse and vole catchers a gardener can have, and it needs one thing from us. A poisoned mouse can poison the owl that eats it. An owl rehabilitation centre in Oliver said in 2021 that it usually sees at least ten poisoning cases a year. The strongest rodent poisons are now off limits to ordinary homeowners in British Columbia, and the province suggests traps and blocked-up holes instead. Your night-shift helper will thank you."
+    ],
+    "note_title": "Notice this",
+    "note": "On the next calm evening, open a window or stand on the step for two minutes with the lights off. Count the hoots, and listen for a second, higher voice.",
+    "watch": {"label": "A pair of great horned owls calling to each other", "search": "great horned owl pair duet hooting winter male female call"},
+    "words": [
+      {"term": "Ear tufts", "meaning": "The feathers that stand up like horns on some owls. They are not ears at all."},
+      {"term": "Incubate", "meaning": "To sit on eggs and keep them warm until they hatch."},
+      {"term": "Secondary poisoning", "meaning": "When an animal is poisoned by eating another animal that had swallowed poison."}
+    ],
+    "sources": "Northern Woodlands; National Audubon Society; iNFOnews; Government of British Columbia (rodenticides)"
+  },
+  {
+    "day": 85,
+    "title": "The jade plant, a houseplant for life",
+    "text": [
+      "Some houseplants are guests. A jade plant is more like a member of the family. Give it a bright window and leave it mostly alone, and it slowly turns into a small tree with a thick grey trunk and fat, shiny leaves.",
+      "It comes from South Africa and stores water in its leaves and stems, which tells you nearly everything about its care. South Dakota State University Extension recommends a soil that drains quickly, such as a cactus mix, and watering only when it is dry to the touch. Too much water rots the roots, and that is by far the easiest way to lose one. In winter it is resting, so it needs even less. It likes ordinary room temperatures, about 16 to 24°C.",
+      "If the stems are stretched and bare, the plant wants more light. A good bright spot can even bring out a red edge on the leaves. Turn the pot now and then, or it will lean toward the window until it topples. Young plants can be repotted every few years and old ones every four or five. You can start a new one from a single leaf or a piece of stem. Let the cut end dry for a few days first, then set it in barely damp soil.",
+      "Flowers are possible, small white or pink stars, but NC State Extension says they are rare indoors, so count yourself lucky if you see any. One caution belongs with this plant. The ASPCA lists jade as toxic to cats, dogs and horses. It can cause vomiting and loss of balance, so keep it on a high shelf if you have a nibbler."
+    ],
+    "note_title": "Try this",
+    "note": "Push a finger into the soil of your jade plant. If there is any dampness at all, put the watering can down and check again next week.",
+    "watch": {"label": "Caring for a jade plant and shaping it like a tree", "search": "jade plant care watering pruning into tree shape beginners"},
+    "words": [
+      {"term": "Succulent", "meaning": "A plant that stores water in thick leaves or stems to get through dry times."},
+      {"term": "Root rot", "meaning": "When roots die and turn soft, most often because the soil has stayed wet."},
+      {"term": "Callus", "meaning": "The dry skin that forms over a cut on a plant. Succulent cuttings should have one before they are planted."}
+    ],
+    "sources": "South Dakota State University Extension; NC State Extension; ASPCA"
+  },
+  {
+    "day": 86,
+    "title": "Sissinghurst and a garden for the evening",
+    "text": [
+      "In 1930 the writer Vita Sackville-West and her husband, the diplomat Harold Nicolson, bought a run-down group of old buildings in Kent, in the south of England. Over the next thirty years they made it into one of the most admired gardens in the world.",
+      "They were a perfect team because they disagreed. Harold liked straight lines, hedges and order. Vita liked plants tumbling out of every crack, and her advice was to cram them in. So he drew the plan and she overfilled it. The garden is divided into outdoor rooms with tall hedges and brick walls for sides, and each has its own colour or season.",
+      "The most famous is the White Garden, made in the early 1950s where some roses had outgrown their space. Vita allowed only white, green, grey and silver in it. Low mounds of silvery leaves were set with tall white flowers such as foxgloves, delphiniums and lilies. Dark hedges behind them make the pale colours shine.",
+      "White and silver are the last colours to fade as the light goes, which makes this a clever idea to borrow. If you sit outside after supper in July, when the heat has gone, you want flowers you can still see at nine o'clock. Many silver-leaved plants, such as lavender and artemisia, are at home in dry, sunny places, so an evening corner suits the Okanagan very well. Choose the spot for your chair first. Then add white flowers and grey leaves in front of something dark, such as a hedge or a stained fence. One caution: foxgloves are poisonous, so leave them out where pets or small children play."
+    ],
+    "note_title": "Try this",
+    "note": "Decide where you like to sit on a summer evening. On your garden plan, mark one small bed nearby for white flowers and silver leaves.",
+    "watch": {"label": "The White Garden at Sissinghurst", "search": "Sissinghurst White Garden tour Vita Sackville-West National Trust"},
+    "words": [
+      {"term": "Garden room", "meaning": "A part of a garden closed in by hedges or walls, with a look of its own."},
+      {"term": "Artemisia", "meaning": "A group of plants with fine, silvery, scented leaves. Our native sagebrush belongs to it."},
+      {"term": "Colour scheme", "meaning": "A planned choice of a few colours for one bed or one part of a garden."}
+    ],
+    "sources": "National Trust; Google Arts and Culture (Creating Sissinghurst); ASPCA"
+  },
+  {
+    "day": 87,
+    "title": "Where to put a shade tree",
+    "text": [
+      "In the middle of January it is hard to believe that in six months we will be hiding from the sun. But if one side of your house is an oven in July, the cure may be a tree, and winter is the time to work out where it should go.",
+      "Utah State University Extension, writing for another hot, dry place, gives simple rules. The best spots are to the west and the east, where a tree throws its shade on the walls and windows while the sun is low, in the late afternoon and the morning. A tree that will reach about eight metres or more can stand roughly 3 to 6 metres from the house. Do not crowd the south side. The summer sun is almost overhead there, so the tree gives little shade, and in winter even its bare branches block sunshine you would like to have.",
+      "Choose a tree that drops its leaves, so it shades you in summer and lets the light in after October. Look at its full-grown width, and keep its trunk at least half that distance from walls and other obstacles. Check for overhead wires, too. Remember our fire lessons as well: keep conifers well away from the house, and plant nothing in the first 1.5 metres.",
+      "Kelowna has often run a program called NeighbourWoods that sells trees to residents at a reduced price, so it is worth checking the city's website as spring comes closer. A new tree needs regular deep watering for its first few summers, even if it will be drought-tolerant later on. Until your tree is big enough, a patio umbrella is a perfectly respectable substitute."
+    ],
+    "note_title": "Try this",
+    "note": "Stand in the room that gets hottest in summer and look west. Mark on your garden plan where a tree would stand to block the late afternoon sun.",
+    "watch": {"label": "Planting trees in the right place to shade a house", "search": "where to plant shade trees to cool your house west side energy savings"},
+    "words": [
+      {"term": "Deciduous", "meaning": "Losing its leaves in fall, like a maple or an oak."},
+      {"term": "Mature width", "meaning": "How far a tree's branches will spread from side to side when it is fully grown."},
+      {"term": "Subsidized", "meaning": "Sold for less than the full price because someone else, such as a city, pays part of it."}
+    ],
+    "sources": "Utah State University Extension; Global News (NeighbourWoods)"
+  },
+  {
+    "day": 88,
+    "title": "Bitterroot, the flower that comes back to life",
+    "text": [
+      "Out on the dry, gravelly slopes of the southern Interior, a small plant is getting ready. By May it will open a flower like a pink water lily, sitting almost flat on the bare ground. This is bitterroot, and few plants anywhere have a better story.",
+      "Its Latin name is Lewisia rediviva. The first part honours the American explorer Meriwether Lewis, who collected it. The second means brought back to life. His dried and pressed specimen still showed signs of life months later, and when it was planted, it grew. The secret is a thick, fleshy root that can wait out a drought. The leaves come first and have usually withered by the time the flower opens.",
+      "Long before Lewis, people here knew it well. The Syilx Okanagan people tell how the four food chiefs, Black Bear, Salmon, Bitterroot and Saskatoon Berry, met and agreed to give themselves so that the people to come would have food. Bitterroot, called spitlem, spoke for everything that grows under the ground. The story is still used today as a guide to making decisions together. The roots were dug in spring before the flowers opened, with a digging stick of hard wood, then peeled and dried or cooked, often with saskatoon berries.",
+      "Bitterroot has become harder to find because of overgrazing, building and invasive plants, so please leave wild ones where they grow. If you would like one of your own, buy it from a native plant or rock garden nursery. It wants full sun, gritty soil that drains at once, and a dry rest after it blooms. Too much kindness with the watering can will kill it."
+    ],
+    "note_title": "Notice this",
+    "note": "Write a reminder for the middle of May to look for bitterroot in flower on a dry, sunny slope. Take a photograph and leave the plant.",
+    "watch": {"label": "Bitterroot in bloom and its place in Syilx culture", "search": "bitterroot Lewisia rediviva Okanagan syilx four food chiefs"},
+    "words": [
+      {"term": "Syilx", "meaning": "The Indigenous people of the Okanagan, also called the Okanagan people."},
+      {"term": "Food chiefs", "meaning": "In the Syilx story of how food was given, the four leaders who offered themselves to feed the people."},
+      {"term": "Rosette", "meaning": "A circle of leaves lying close to the ground, all growing from one point."}
+    ],
+    "sources": "Syilx Okanagan learning site (learn.syilx.org); BC Ministry of Forests (Bitter-root); BC Living; Wikipedia (Bitterroot)"
+  },
+  {
+    "day": 89,
+    "title": "Slow flowers first",
+    "text": [
+      "If your fingers are itching to sow something, there are a few flowers that want to be started now. They grow so slowly from seed that people who wait until March have to buy theirs.",
+      "Iowa State University Extension counts back from planting-out time in early to mid May, which is close to our own calendar. Geraniums from seed, wax begonias and pansies need 12 to 14 weeks indoors, so they can go in from now until early February. Impatiens and dusty miller take 10 to 12 weeks. Petunias, snapdragons and coleus take 8 to 10 weeks and are happier waiting for the first half of February. Pansies and snapdragons do not mind a chill and can go outside earlier than the rest.",
+      "The seeds themselves are a surprise. Petunia seed is like dust, with about 10,000 seeds to a gram. Begonia, petunia and snapdragon seeds need light to sprout, so do not bury them. Scatter them on damp seed-starting mix, press them down lightly, and cover the tray with clear plastic until the seedlings show. Petunias like about 24 to 27°C to sprout, then a cooler spot, around 16 to 18°C, with the grow light just above them. If you can buy pelleted seed, which has been coated to make it larger, your eyes and fingers will be grateful.",
+      "Be honest about space and light before you begin. A tray sown today has to live with you until May. One packet of one slow flower is a fine first try, and there is no shame at all in buying the rest at the garden centre."
+    ],
+    "note_title": "Try this",
+    "note": "Choose one flower from this list, count back from the second week of May, and write its sowing date on the calendar.",
+    "watch": {"label": "Starting petunias and other tiny seeds indoors", "search": "how to start petunia seeds indoors tiny seeds surface sow light"},
+    "words": [
+      {"term": "Surface sowing", "meaning": "Leaving seeds on top of the soil, uncovered, because they need light to sprout."},
+      {"term": "Pelleted seed", "meaning": "Very small seed wrapped in a harmless coating so that it is easier to see and handle."},
+      {"term": "Bedding plant", "meaning": "A flower grown for one season of colour in beds and pots, such as a petunia or an impatiens."}
+    ],
+    "sources": "Iowa State University Extension; University of Missouri Extension"
+  },
+  {
+    "day": 90,
+    "title": "A thousand small employees in the basement",
+    "text": [
+      "The compost pile outside is probably frozen solid. If you miss it, there is a way to keep composting indoors, in a plastic tote under the basement stairs. The work is done by worms.",
+      "Not just any worms. The ones you want are red wigglers, which live near the surface among rotting leaves and enjoy the temperature of a house. University of Maryland Extension says garden worms and night crawlers simply die in a bin. A pound of red wigglers, somewhere between 500 and 1,000 of them, is enough to begin. Buy them from a worm grower, and ask for them by their proper name, Eisenia fetida.",
+      "Choose a dark, shallow tote with a lid, and drill about ten holes in the bottom and another ten near the top for air. Stand it on blocks over a tray. Fill it about 15 cm deep with strips of newspaper, damp as a wrung-out sponge, and keep it somewhere between about 15 and 24°C. Then bury a little food each time: vegetable peelings, coffee grounds, tea leaves, crushed eggshell. No meat, dairy, oil or citrus peel, and go easy on cabbage unless you like the smell. Penn State Extension says a pound of worms gets through roughly 225 to 450 grams of scraps a week, so start small.",
+      "After three or four months there will be dark, crumbly castings to use. Mix them into potting soil, no more than one part in four, because they are strong. One last kindness to the wild: on day 70 we learned that earthworms can harm forests. Penn State suggests freezing the castings for one to four weeks before they go into the garden, which kills any stray worms and eggs."
+    ],
+    "note_title": "Try this",
+    "note": "Save your vegetable peelings for one week in a covered pail and weigh them. That tells you whether a worm bin would suit your kitchen.",
+    "watch": {"label": "Setting up a simple indoor worm bin", "search": "how to make an indoor worm bin red wigglers plastic tote beginners"},
+    "words": [
+      {"term": "Vermicompost", "meaning": "Compost made by worms, also called worm castings."},
+      {"term": "Red wiggler", "meaning": "A small reddish worm that lives in rotting plants near the surface and does well in a bin."},
+      {"term": "Bedding", "meaning": "The damp paper or leaves that worms live in. In time they eat that as well."}
+    ],
+    "sources": "University of Maryland Extension; Penn State Extension"
+  },
+  {
+    "day": 91,
+    "title": "A thistle, a daisy and a red, red rose",
+    "text": [
+      "Tonight, all over the world, people will be reciting poetry to a haggis. It is the birthday of Robert Burns, born on 25 January 1759 in Alloway, Scotland. For us he counts as one of our own, because for much of his life he earned his living from the soil.",
+      "Burns was the son of a tenant farmer, and he worked a string of farms himself. In April 1786 he was behind the plough when he turned over a small daisy and crushed its stem. Most of us would have carried on. He wrote a poem to it, apologizing, and it went into his first book that same year. Anybody who has ever sliced through a tulip with a spade will know the feeling. His most famous flower came later, in 1794, in a song that compares his love to a red rose. He built it partly from old verses that country people already sang.",
+      "The other plant at the table tonight is the thistle, the emblem of Scotland. The legend says that Norse raiders took off their shoes to creep up on a sleeping Scottish camp, until one of them stepped on a thistle and yelled. What we know for certain is that the thistle was on Scottish coins by the 1470s. The motto that goes with it means that nobody harms me and gets away with it, which is just what a thistle would say.",
+      "Be careful about planting one in tribute, though. The big Scotch thistle can reach three metres in British Columbia, where it is listed as a regional noxious weed. If you want something spiky and blue-grey, a globe thistle or a sea holly from a garden centre has the look. Check the name against the provincial invasive plant list first. And if the haggis comes round again, have some, and ask what is in it afterward."
+    ],
+    "note_title": "Try this",
+    "note": "Name a plant that you once damaged by accident and still feel badly about. Tell the story to someone at supper tonight, as Burns would have.",
+    "watch": {"label": "Robert Burns and his poem to a mountain daisy", "search": "Robert Burns To a Mountain Daisy poem reading explained"},
+    "words": [
+      {"term": "Emblem", "meaning": "A picture or object that stands for a country, a family or a group."},
+      {"term": "Tenant farmer", "meaning": "A farmer who rents the land that he works."},
+      {"term": "Regional noxious weed", "meaning": "A weed that the law in British Columbia names as harmful in certain parts of the province."}
+    ],
+    "sources": "Wikipedia (Robert Burns; To a Mountain Daisy; A Red, Red Rose); Historic UK; Invasive Species Council of BC"
+  },
+  {
+    "day": 92,
+    "title": "The grapevine's big haircut",
+    "text": [
+      "Drive past a vineyard at this time of year and the vines look like rows of tidy skeletons. Now look at the one on your own back fence. If it resembles a bird's nest after a windstorm, this lesson is for you. We only plan today. The cutting comes in a few weeks.",
+      "Pruning a grapevine takes courage, because you remove nearly all of it. University of Illinois Extension says a proper job takes off 80 to 90 percent of the wood. The reason is simple. Grapes come only from shoots that grow on wood made last summer. Leave all of it, and the vine tries to ripen hundreds of little bunches and does none of them well. Cut hard, and you get fewer, better ones.",
+      "So learn to tell the wood apart. The trunk and the thick old arms have shaggy, peeling bark. Last year's growth is smoother and about as thick as a pencil, and those are the canes that matter. There are two ways to deal with them. You can cut each good cane back to a short stub with a few buds, called a spur, or keep a few longer canes with 8 to 16 buds and take off the rest. Concords and other American grapes usually do better with the longer canes.",
+      "The time is late winter, after the worst cold has passed but before the buds swell. For most of us that means March. If you wait too long, the cuts will drip sap. Iowa State University Extension says the dripping does no harm, while other advisers would rather avoid it. So mark a date in early March, wear gloves, and harden your heart."
+    ],
+    "note_title": "Try this",
+    "note": "Go and look at a grapevine. Find one pencil-thick cane from last summer and follow it back to the old, shaggy wood it grew from.",
+    "watch": {"label": "Pruning an overgrown backyard grapevine", "search": "how to prune an overgrown backyard grapevine late winter spur cane"},
+    "words": [
+      {"term": "Cane", "meaning": "A long shoot from last summer that has turned brown and woody."},
+      {"term": "Spur", "meaning": "A cane that has been cut back to a short stub with only a few buds."},
+      {"term": "Trellis", "meaning": "A frame of wires or wood that holds up a climbing plant."}
+    ],
+    "sources": "University of Illinois Extension; University of Connecticut Home and Garden Education Center; Iowa State University Extension"
+  },
+  {
+    "day": 93,
+    "title": "The woman who taught roses to like winter",
+    "text": [
+      "On day 11 we tucked in our tender roses with mounds of soil. There are roses that need none of that fuss, and many of them exist because of one determined scientist in Ottawa.",
+      "Felicitas Svejda was born in Vienna in 1920 and earned a doctorate in agricultural science there. She came to Canada in 1953 and spent her first years at the federal Department of Agriculture working on statistics about grain. In 1961 she took over the rose breeding at the Central Experimental Farm in Ottawa. The goal was a rose that could stand outside through a Canadian winter without protection, shrug off disease, and still bloom more than once in a summer.",
+      "It took eight years to produce her first success. The roses were named after explorers, which seems right for plants sent out into the cold. In all, 25 Explorer roses were released between 1968 and 1999, and she had bred 13 of them herself. Among hers are 'John Cabot', 'Henry Hudson', 'Champlain' and 'William Baffin'. The last is a big climber with deep pink flowers that can reach two to three metres, and it is known as one of the hardiest. Her plants are grown today in Finland, Russia and Iceland.",
+      "She also gave us hardy weigelas named after dances, with names like 'Minuet', 'Polka' and 'Tango', and the forsythia 'Northern Gold'. If you have given up on roses, start again with an Explorer. Ask for one growing on its own roots. If a terrible winter kills it to the ground, whatever grows back will still be the rose you paid for."
+    ],
+    "note_title": "Try this",
+    "note": "Look up two Explorer roses in a Canadian nursery catalogue, one climber and one shrub. Write down their height and colour for a sunny spot in your yard.",
+    "watch": {"label": "Canada's Explorer roses and how to grow them", "search": "Explorer roses Canada William Baffin John Cabot hardy roses Svejda"},
+    "words": [
+      {"term": "Own-root rose", "meaning": "A rose grown from a cutting on its own roots, and not joined to the roots of another kind."},
+      {"term": "Repeat-blooming", "meaning": "Flowering more than once in a season, or on and off all summer."},
+      {"term": "Weigela", "meaning": "A spring and summer flowering shrub with trumpet-shaped blooms. Said like 'why-GEE-la'."}
+    ],
+    "sources": "Wikipedia (Felicitas Svejda; Rosa 'William Baffin'); University of Illinois Extension"
+  },
+  {
+    "day": 94,
+    "title": "Clematis without tears",
+    "text": [
+      "No plant causes more worry on a mild day in late winter than the clematis. Cut it at the wrong time and you may lose a year of flowers. The books divide them into three groups, which sounds like an exam. In fact one question will get you through: when does yours bloom?",
+      "If it flowers early in spring, leave it alone. Those buds were made last summer and are sitting on the old stems now. The only pruning it wants is a light tidy right after the flowers finish. If it has big, showy flowers in late spring or early summer, and perhaps a few more in August, go lightly. In late winter take off the dead ends, cutting just above a fat pair of buds, and stop there.",
+      "If it waits until midsummer or later, be bold. Those kinds bloom at the tips of new stems. The Royal Horticultural Society in England says to cut them down hard every February, to the lowest pair of healthy buds. Left alone, they turn into a tangle, bare at the bottom, with all the flowers up where only the neighbours can see them. In the Okanagan, wait for early March, when the worst cold has passed and the buds are beginning to swell.",
+      "And if you have no idea what you have? Then do nothing this year. Note when it blooms, and decide next winter. A clematis that is left unpruned for a season will forgive you. Do wear gloves, because the sap can irritate skin, and NC State Extension warns that the plant is poisonous to people, dogs, cats and horses if eaten. Clean up the clippings where a pet might chew them."
+    ],
+    "note_title": "Try this",
+    "note": "Make one line in your garden notebook for each clematis, with the colour and the month it blooms. If you don't remember, leave a blank to fill in this summer.",
+    "watch": {"label": "The three clematis pruning groups made simple", "search": "clematis pruning groups 1 2 3 explained simply when to prune"},
+    "words": [
+      {"term": "Pruning group", "meaning": "One of three sets that clematis are sorted into, according to when they bloom and how they are pruned."},
+      {"term": "New wood", "meaning": "Stems that grow during the present season. Late-blooming clematis flower on it."},
+      {"term": "Climber", "meaning": "A plant that grows upward by twining or clinging to something else."}
+    ],
+    "sources": "Royal Horticultural Society; NC State Extension"
+  },
+  {
+    "day": 95,
+    "title": "The plant with its own furnace",
+    "text": [
+      "In the swamps of eastern Canada there is a plant that does not wait for spring. It turns up the heat, melts a neat hole in the snow and opens for business. It is the eastern skunk cabbage, and it grows wild from Nova Scotia to Manitoba.",
+      "The flower sits inside a thick, purple hood close to the ground. For about two weeks it burns the food stored in its root so fast that it stays near 20°C, day and night, while the air around it may be close to freezing. Over those two weeks it uses about as much energy as a small mammal would. If the night gets colder, it burns more. It has something very like a thermostat.",
+      "Why bother? Warmth protects the flower from frost, and it also spreads the smell, which is like rotting meat. That is no compliment at our supper table, but it is an excellent invitation to the few flies awake that early. They come for the smell, find a warm room, and carry the pollen from plant to plant.",
+      "Our own western skunk cabbage is a different plant, with a bright yellow hood, and it grows in wet woods and stream sides in British Columbia. You will often read that it melts snow too, but botanists say it makes no heat of its own. It has other talents. Bears eat it after they come out of their dens, and Indigenous cooks used the huge leaves to line berry baskets and wrap salmon for baking. Neither kind is a salad green for us. Enjoy them from a boardwalk in spring, with your nose at a respectful distance."
+    ],
+    "note_title": "Notice this",
+    "note": "On a sunny day, look at the snow around tree trunks and dark stones. It melts there first as well, but the heat is borrowed from the sun.",
+    "watch": {"label": "How skunk cabbage melts its way through the snow", "search": "eastern skunk cabbage makes heat melts snow thermogenic plant"},
+    "words": [
+      {"term": "Thermogenic", "meaning": "Able to make its own heat."},
+      {"term": "Spathe", "meaning": "The hood or sheet that wraps around the flowers of plants such as skunk cabbage and calla lily."},
+      {"term": "Pollinator", "meaning": "Any creature that carries pollen from flower to flower. Flies do a great deal of this work."}
+    ],
+    "sources": "Nautilus; Wikipedia (Symplocarpus foetidus; Lysichiton americanus; Thermogenic plant)"
+  },
+  {
+    "day": 96,
+    "title": "Guisachan, a Kelowna garden with a long memory",
+    "text": [
+      "In the middle of Kelowna, behind the shops and houses near Gordon Drive, there is a garden that still keeps old-fashioned hours. It is about a hectare in size and is called Guisachan Heritage Park.",
+      "In 1890 Lord Aberdeen, a Scottish nobleman, bought a ranch of 480 acres here, about 195 hectares, and the house went up the next year. His wife named it Guisachan after her childhood home in the Highlands. It means the place of the fir. The Aberdeens planted about 200 acres of orchard when the fruit business was young. Lord Aberdeen went on to be Governor General of Canada from 1893 to 1898. A row of fir seedlings from Scotland was planted along the drive, but they were later replaced with the tall native cedars that visitors see today.",
+      "The Cameron family bought the place in the early 1900s and stayed for most of the century. Paddy Cameron ran a dairy and later raised beef, while the garden around the house was planted in the Edwardian manner. After he died in 1984 the city took over the site, and the house and gardens were restored. The park was opened on 19 May 1990 by the Aberdeens' grandson.",
+      "Put it on your list for spring. Tourism Kelowna says to look for lilacs, tulips, irises, bleeding hearts and purple columbines, along with a rose garden, a woodland path and a sunken garden. Look at how it is put together, too: deep beds, old trees, and a veranda from which to admire them. These are plants that have proved they can grow old in Kelowna, which is better evidence than any label."
+    ],
+    "note_title": "Try this",
+    "note": "Pick a week in May to visit, and take your garden notebook. Write down three plants that look happy there and would fit in your yard.",
+    "watch": {"label": "A walk through Guisachan Heritage Park in Kelowna", "search": "Guisachan Heritage Park Kelowna garden walk"},
+    "words": [
+      {"term": "Edwardian garden", "meaning": "A style from the early 1900s, with full, generous flower beds set around a house, its paths and its lawns."},
+      {"term": "Heritage park", "meaning": "A park that protects an old building or landscape because of its history."},
+      {"term": "Veranda", "meaning": "A roofed porch along the outside of a house. The one at Guisachan wraps around it."}
+    ],
+    "sources": "Canada's Historic Places; Tourism Kelowna; Community Stories (After the Aberdeens); iNFOnews"
+  },
+  {
+    "day": 97,
+    "title": "Peonies, the flower you leave in your will",
+    "text": [
+      "There are peonies that have stayed in the same corner of the same garden through three owners and two new roofs. Purdue University Extension says a peony can go on growing and blooming for more than fifty years. Few things you can buy for a garden come with that sort of guarantee.",
+      "Gardeners in Asia grew them more than 2,500 years ago, and in China the peony was called the king of flowers. The name comes from Paeon, a healer in Greek myth. One old white variety, 'Festiva Maxima', was introduced in 1851 and is still a favourite, and that makes it older than Canada.",
+      "The commonest complaint is a big, healthy plant with no flowers. Usually it was planted too deep. The red buds, called eyes, should lie no more than 5 cm below the surface, and that includes any mulch or soil you have added over the years. The next suspect is shade. A peony wants at least six hours of sun, and the little tree you planted nearby in 1995 may not be so little now. A young or newly moved plant may also sulk for two or three years. As for the ants on the buds, leave them be. They come for the nectar and do no harm, and the buds would open perfectly well without them.",
+      "Fall is the time to plant or divide peonies, in September or October, so there is no digging to do now. This is the season for choosing one, and for choosing the place, since you will not want to move it. One caution: the ASPCA lists peonies as toxic to dogs, cats and horses. Plant it where the dog does not dig, and it may still be blooming when somebody else owns the house."
+    ],
+    "note_title": "Try this",
+    "note": "If you have a peony that will not bloom, write a reminder for early spring to scrape back the soil gently and measure how deep the red buds are.",
+    "watch": {"label": "Why a peony does not bloom, and what to do", "search": "why peonies don't bloom planted too deep eyes sun"},
+    "words": [
+      {"term": "Peony eye", "meaning": "A pink or red bud on a peony root, from which a new stem will grow."},
+      {"term": "Herbaceous", "meaning": "Having soft stems that die back to the ground in winter, as most garden peonies do."},
+      {"term": "Divide", "meaning": "To dig up a large plant and cut it into smaller pieces to replant, each with roots and buds."}
+    ],
+    "sources": "Purdue University Extension; University of Wisconsin Extension; University of Missouri (Integrated Pest Management); ASPCA"
+  },
+  {
+    "day": 98,
+    "title": "A bargain that looks like a bundle of sticks",
+    "text": [
+      "The first of February is a good day to go shopping for something that looks dead. Bare-root plants are sold while they are asleep, with no pot and no soil, only a few twigs above and a tangle of roots below. They are among the best bargains in gardening.",
+      "Iowa State University Extension says they are the cheapest kind of nursery plant. They are light, so they travel well in the mail, and that opens up unusual roses, fruit trees and shrubs that a local shop may not carry. The catch is time. They are shipped in early spring and have to go into the ground before they leaf out. Good kinds sell out early, which is why we talk about it now.",
+      "When the box arrives, open it at once. The roots should be firm and heavy, and the packing damp. If you cannot plant right away, keep the bundle around 4°C, in an unheated garage that does not freeze or in a spare fridge, and never let the roots dry out. On planting day, soak the roots for an hour or two and trim off any broken ones. Dig a wide hole and make a cone of soil in the middle. Sit the plant on top like a rider on a horse and spread the roots down the sides. Fill in with the same soil you dug out. Iowa State advises against mixing in compost here.",
+      "The top roots should end up just below the surface. Water it well, build a low ring of soil to hold the water, and spread some mulch without touching the stem. A bare-root tree will likely need a stake for its first year. By July your bundle of sticks will have the last laugh."
+    ],
+    "note_title": "Try this",
+    "note": "Decide on one rose, shrub or fruit tree you would like, and ask a nursery this week whether they will sell it bare-root and on what date.",
+    "watch": {"label": "Planting a bare-root rose or shrub step by step", "search": "how to plant bare root rose shrub cone of soil soak roots"},
+    "words": [
+      {"term": "Bare-root", "meaning": "Sold while dormant, with no soil around the roots."},
+      {"term": "Leaf out", "meaning": "To open new leaves in spring."},
+      {"term": "Backfill", "meaning": "To put soil back into the hole around a plant's roots."}
+    ],
+    "sources": "Iowa State University Extension"
+  },
+  {
+    "day": 99,
+    "title": "Groundhog Day, Okanagan style",
+    "text": [
+      "This morning some sleepy rodents were asked about the weather. In Ontario the job belongs to Wiarton Willie, in the business since 1956. In Vernon, the Allan Brooks Nature Centre has its own forecaster, Okanagan Okie, who began in 2022. Okie is a yellow-bellied marmot, and he is also a stuffed toy, because the real ones have better things to do in February.",
+      "The custom is older than the groundhog. The second of February is Candlemas, and people in medieval Europe watched for hibernating animals as a sign that winter was ending. German settlers brought the idea to North America. As for accuracy, The Canadian Encyclopedia reports that records from 13 Canadian cities over 30 to 40 years gave the groundhogs a score of 37 percent. Pure luck would give about 33. Do not move your tomatoes on their advice.",
+      "The real marmots are asleep. Yellow-bellied marmots live in Kelowna, Penticton, Osoyoos and Kamloops, among rocks and banks. They hibernate for up to eight months, living on their own fat with no food or water at all. They usually show themselves in March or April. Then they spend their days sunbathing, whistling at danger and eating grass and flowers.",
+      "Those flowers may include yours. If you garden near a rocky slope, plan your fence now, before the neighbours wake up hungry. Marmots dig, so bend the bottom of the wire outward along the ground or bury it. And if you must have a forecast, ours is simple. There are about six more weeks of winter on the calendar, whatever anybody's shadow says."
+    ],
+    "note_title": "Notice this",
+    "note": "Write today's weather in your garden notebook, sun or cloud, with your own guess about spring. Check on 20 March to see if you beat 37 percent.",
+    "watch": {"label": "Yellow-bellied marmots of the British Columbia Interior", "search": "yellow-bellied marmot British Columbia Okanagan Kamloops hibernation"},
+    "words": [
+      {"term": "Hibernate", "meaning": "To spend the winter in a deep sleep, with the body slowed down to save energy."},
+      {"term": "Marmot", "meaning": "A large ground squirrel that lives in burrows. The groundhog is one kind."},
+      {"term": "Candlemas", "meaning": "A Christian festival on 2 February, when candles are blessed. It falls midway between the solstice and spring."}
+    ],
+    "sources": "The Canadian Encyclopedia; Global News; Science World; US National Park Service; Washington Department of Fish and Wildlife"
+  },
+  {
+    "day": 100,
+    "title": "The century plant, for our hundredth lesson",
+    "text": [
+      "This is lesson one hundred, and there is only one plant to invite to the party. The century plant got its name because people believed it bloomed once in a hundred years. It is not quite that slow, but it does know how to make an entrance.",
+      "It is a kind of agave from Mexico and the southwestern United States. For years it is a rosette of thick, blue-grey leaves, each with a wicked spine at the tip, about two metres high and even wider. Nothing much seems to happen. Then, usually somewhere between 10 and 30 years of age, it decides that the time has come. A single stalk shoots up from the middle, thick as a young tree, and climbs to six or nine metres. Yellowish flowers open along the top, and in its homeland bats come by night to feed on them.",
+      "Then the plant dies. It has spent everything it saved. In a greenhouse at Indiana University, a century plant thought to be over fifty years old finally sent up its stalk in 2019 and grew right into the roof. It was gone by November. But the staff had potted one of its young offshoots sixteen years before, and that one took its place. Gardeners call those offshoots pups, and nearly every century plant leaves some behind.",
+      "It cannot live outdoors through our winters, though a small one will grow in a pot in a very sunny window. Handle it with thick gloves, because the sap can give you a painful rash. There is something in it for us, too. Most of what we do in a garden shows very little for a long while. Thank you for a hundred days of company. We promise not to bloom and vanish."
+    ],
+    "note_title": "Try this",
+    "note": "Look back through your garden notebook, or your memory, to last October. Write down the one thing from these lessons that you actually did.",
+    "watch": {"label": "A century plant sending up its giant flower stalk", "search": "century plant agave americana flower stalk time lapse bloom"},
+    "words": [
+      {"term": "Agave", "meaning": "A group of spiny, thick-leaved plants from dry parts of the Americas. Tequila is made from one of them."},
+      {"term": "Monocarpic", "meaning": "Flowering once and then dying."},
+      {"term": "Pup", "meaning": "A young plant that grows from the base of its parent and can be potted on its own."}
+    ],
+    "sources": "Chicago Botanic Garden; Indiana University Biology Greenhouse; NC State Extension"
+  },
+  {
+    "day": 101,
+    "title": "Spring in a vase",
+    "text": [
+      "You can have a branch of yellow forsythia on the kitchen table before the end of the month, while the bush outside is still standing in snow. The flowers are already there in the bud, as we saw on New Year's Day. All you need to do is persuade them that it is April.",
+      "The buds have to feel some winter first. Purdue University Extension says they need at least eight weeks of temperatures below about 4°C, and our garden has had that by now. The later you cut, the shorter the wait. Forsythia and pussy willow usually open in one to three weeks. Crabapple and other fruit wood takes two to four, and is better cut closer to March, when you can use the prunings from your apple tree.",
+      "Choose a mild day and safe footing. Look for young branches with plump, round buds, and take them from a crowded part of the bush, so that you are thinning it as you go. Cut pieces 30 to 60 cm long. Indoors, make a fresh slanted cut and stand them in a tall container of water. If they were frozen when you cut them, let them lie in cool water for a few hours first. Keep them in a cool, dim place, around 16 to 18°C, mist them now and then, and change the water every day.",
+      "When the buds show colour, bring them into a bright room, but keep them out of direct sun and move them somewhere cool at night. They will last longer that way. On day 67 we said to keep the pruners in the shed. You have permission to take them out for three or four branches. The rest of the bush can wait for spring in the usual way."
+    ],
+    "note_title": "Try this",
+    "note": "Cut three forsythia branches on the next mild afternoon and write the date on the vase. Count the days until the first yellow flower.",
+    "watch": {"label": "Forcing forsythia branches to bloom indoors", "search": "how to force forsythia branches indoors winter step by step"},
+    "words": [
+      {"term": "Chilling", "meaning": "The weeks of cold that buds need before they are able to open."},
+      {"term": "Pussy willow", "meaning": "A willow whose flower buds are soft and silvery, like a cat's paw."},
+      {"term": "Prunings", "meaning": "The branches and twigs that you cut off when you prune."}
+    ],
+    "sources": "Purdue University Extension; Iowa State University Extension"
+  },
+  {
+    "day": 102,
+    "title": "Sweet peas, from a monk's garden to yours",
+    "text": [
+      "In the late 1600s a Sicilian monk named Francesco Cupani grew a scrambling little pea with small flowers and a glorious scent. In 1699 or so he sent some seed to a schoolmaster in England, Robert Uvedale, and gardeners have been burying their noses in sweet peas ever since.",
+      "For a long time there were only a few kinds. Then a Scottish gardener named Henry Eckford took them up, and by 1901 he had bred 115 of the 264 kinds on sale. People called him the Sweet Pea King. Around the same time the gardener at Earl Spencer's estate showed one with large, wavy petals. By 1911 the craze was so great that a London newspaper offered £1,000 for the best bunch from an amateur, and about 38,000 bunches arrived. A Mrs Fraser from the Scottish village of Sprouston won. Her husband had entered too, and came third.",
+      "Sweet peas like cool weather, so an early start is the secret in our quick, hot spring. Buy the seed now. Sow it indoors about six weeks before the last frost, which for Kelowna means the last week of March. Nick the hard coat with nail clippers, push two seeds 2 to 3 cm deep into a pot of damp mix, and give them bright light. When there are three or four pairs of leaves, pinch off the tip to make them bushy. They can go outside as soon as the soil can be worked, since they take a light frost.",
+      "Give them something to climb, steady water and deep mulch, and cut the flowers often, because the more you pick, the more you get. For scent, choose an old kind such as 'Cupani'. One warning: these are not garden peas. The seeds are poisonous if eaten in any quantity, so keep the packets away from grandchildren and from the vegetable seeds."
+    ],
+    "note_title": "Try this",
+    "note": "Order one packet of an old, strongly scented sweet pea this week, and write 'sow sweet peas' on the calendar for the last week of March.",
+    "watch": {"label": "Starting sweet peas indoors, from nicking to pinching", "search": "how to start sweet peas from seed indoors nick pinch out"},
+    "words": [
+      {"term": "Nicking", "meaning": "Cutting a tiny notch in a hard seed coat so that water can get in and wake the seed."},
+      {"term": "Pinching", "meaning": "Removing the growing tip of a young plant so that it makes more side shoots."},
+      {"term": "Amateur", "meaning": "Someone who does a thing for love and not for a living. In gardening it is a compliment."}
+    ],
+    "sources": "The Garden History Blog; Wikipedia (Sweet pea); Horticulture magazine; Renee's Garden"
+  },
+  {
+    "day": 103,
+    "title": "Flowers for the Year of the Goat",
+    "text": [
+      "Happy Lunar New Year! Today the Year of the Horse gives way to the Year of the Goat. The date moves around because it follows the moon, usually landing on the second new moon after the winter solstice. In many homes the celebration would not be complete without plants.",
+      "The flower with the longest story is the plum blossom, from a tree that is closer to an apricot than to our plums. It opens on bare branches in the cold, and so it stands for courage and hope. Its five petals are said to be five blessings: long life, wealth, health, love of virtue and a peaceful end. There is a charming old custom to go with it. At the winter solstice a family would paint a bare plum branch and then add one blossom each day. After 81 days the branch was full and the coldest part of the year was over.",
+      "Other plants bring other wishes. A kumquat or tangerine tree covered in small orange fruit means wealth and luck, partly because its name sounds like good luck in Chinese. The narcissus, called the water fairy flower, is a cousin of the paperwhites we grew in pebbles, and it promises good fortune. Peonies stand for beauty and affection. Pussy willow means growth and coming prosperity, which is handy, since we learned only on Thursday how to bring some into bloom.",
+      "The painted branch would suit gardeners anywhere. We have our own long stretch of cold to get through, and it is easier to bear when it can be counted in flowers. The solstice is behind us, but you could begin today and add a blossom a day until spring arrives on 20 March. That makes 43 flowers. It costs one sheet of paper and a red pencil."
+    ],
+    "note_title": "Try this",
+    "note": "Draw a bare branch on a sheet of paper and put it on the fridge. Colour in one blossom today, and another each day until the first day of spring.",
+    "watch": {"label": "Plum blossoms and the plants of Lunar New Year", "search": "Lunar New Year flowers meaning plum blossom kumquat narcissus"},
+    "words": [
+      {"term": "Lunar New Year", "meaning": "The new year in calendars that follow the moon, celebrated in China and in many other parts of Asia."},
+      {"term": "Kumquat", "meaning": "A small, oval orange fruit, eaten skin and all, that grows on a neat little evergreen tree."},
+      {"term": "Plum blossom", "meaning": "The winter flower of Prunus mume, a small tree from China related to the apricot."}
+    ],
+    "sources": "Farmers' Almanac; Lan Su Chinese Garden; China Highlights"
+  },
+  {
+    "day": 104,
+    "title": "Ten hours of light",
+    "text": [
+      "Have you noticed? When these January lessons began, on the 9th, Kelowna had about eight and a half hours between sunrise and sunset. Today there are nearly ten. By Thursday we will cross that line, and gardeners have a reason to celebrate it.",
+      "Eliot Coleman, a farmer in Maine who grows vegetables all winter, noticed that his plants almost stopped when the day was shorter than ten hours, even under cover and safe from frost. They did not die. They simply waited. He called those weeks the Persephone days, after the Greek story in which the daughter of the harvest goddess is carried off to the underworld and nothing grows until she comes home. In our valley she leaves at about the end of October. This week she turns up the path.",
+      "You may see the change first on the windowsill. Look for a new leaf on a houseplant or a fresh shoot on the geranium you saved. As they begin to grow, they will need a little more to drink. Outside, the soil is still far too cold, but the season's first jobs are close. Onion seeds can go into their trays this week, as we planned on day 74. If you have a cold frame, sweep it off and face it south. Iowa State University Extension says it lets you start lettuce, spinach and radishes two to four weeks ahead of the open garden.",
+      "So the slow half of winter is behind us. We have chosen tomatoes, measured the snow, listened for owls and planned a tree. From here the light grows by more than three minutes a day, and it does not need any help from us. Open the curtains wide tomorrow morning. She is nearly home."
+    ],
+    "note_title": "Notice this",
+    "note": "Look at each houseplant today for one sign of new growth, however small. Write down which one woke up first.",
+    "watch": {"label": "Persephone days and the ten-hour rule for winter gardens", "search": "Persephone days ten hours daylight winter gardening Eliot Coleman explained"},
+    "words": [
+      {"term": "Persephone days", "meaning": "The part of the winter with less than ten hours of daylight, when plants hardly grow. Said like 'per-SEF-uh-nee'."},
+      {"term": "Cold frame", "meaning": "A low box with a clear lid that shelters young plants from cold and wind."},
+      {"term": "Daylight hours", "meaning": "The time between sunrise and sunset, which changes with the seasons and with how far north you live."}
+    ],
+    "sources": "SunriseSunset.io (Kelowna, 2027); Epic Gardening; Iowa State University Extension"
   }
 ];

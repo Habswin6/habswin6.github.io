@@ -960,5 +960,395 @@ window.MOVIES = [
     "why": "It can make you laugh and reach for a tissue in the same scene, and you lived through most of the history in it.",
     "fact": "It won six Oscars, including Best Picture and Best Actor for Hanks, who took a share of the earnings instead of a salary and made about $40 million. His younger brother, Jim, stood in for him in scenes where Forrest runs.",
     "sources": "Wikipedia"
+  },
+  {
+    "title": "Roman Holiday", "year": "1953", "director": "William Wyler", "stars": "Gregory Peck, Audrey Hepburn, Eddie Albert",
+    "clues": [
+      "1953. A romantic comedy in black and white, filmed on location in Europe.",
+      "A young woman who is tired of her very important job slips out for a day of fun, and a reporter realizes who she is.",
+      "Gregory Peck stars, with Audrey Hepburn as a runaway princess.",
+      "A wild scooter ride, a haircut, and a stone face that is said to bite the hands of liars."
+    ],
+    "story": "Princess Ann is touring the capitals of Europe, and the endless duties are wearing her out. One night she slips out of her embassy, just as the sedative her doctor gave her begins to work. An American reporter, Joe Bradley, finds her asleep on a low wall and takes her home to sleep it off. When he finds out who she is, he sees the story of a lifetime. He offers to show her the city, and neither of them admits the truth.",
+    "why": "Light as a feather, a little wistful, and the next best thing to a day in the Italian sun.",
+    "fact": "Gregory Peck's contract gave him star billing, but during filming he asked that Audrey Hepburn's name be put up beside his. She went on to win the Oscar for Best Actress. At the Mouth of Truth, Peck hid his hand up his sleeve without warning her, so her shriek is real, and Wyler had the scene in one take.",
+    "sources": "Wikipedia, TCM"
+  },
+  {
+    "title": "The Magnificent Seven", "year": "1960", "director": "John Sturges", "stars": "Yul Brynner, Eli Wallach, Steve McQueen, Charles Bronson, Robert Vaughn, James Coburn, Horst Buchholz",
+    "clues": [
+      "1960. A western, based on a famous Japanese film.",
+      "Poor farmers in Mexico, robbed again and again by bandits, cross the border to look for help.",
+      "Yul Brynner and Steve McQueen star, with Eli Wallach as the bandit chief.",
+      "A small band of hired gunmen, Charles Bronson and James Coburn among them, and a rousing Elmer Bernstein tune."
+    ],
+    "story": "Calvera and his bandits keep raiding a Mexican village for its food, and the farmers have had enough. Three of them take what little they own to a border town to buy guns. A gunslinger named Chris tells them that men are cheaper than guns, and he starts to gather a crew. The farmers have very little to offer, but one by one the men sign on. One is broke from gambling, and another is sure there must be a bigger reward that nobody is mentioning. Then they have to teach farmers how to fight.",
+    "why": "A cast full of future stars, a great villain, and music that makes you want to buy a horse.",
+    "fact": "It is a remake of Akira Kurosawa's \"Seven Samurai,\" and Kurosawa sent Sturges a sword to show he was impressed. Brynner and McQueen feuded all through the shoot. Brynner built himself a little mound of dirt to stand on so he would look taller, and McQueen kicked some of it away each time he walked by.",
+    "sources": "Wikipedia, TCM"
+  },
+  {
+    "title": "It Happened One Night", "year": "1934", "director": "Frank Capra", "stars": "Clark Gable, Claudette Colbert, Walter Connolly, Roscoe Karns, Alan Hale",
+    "clues": [
+      "1934. A black-and-white romantic comedy that takes to the road.",
+      "A runaway heiress travels from Florida to New York by bus, with a reporter who has just lost his job.",
+      "Clark Gable and Claudette Colbert star.",
+      "A blanket hung between two beds and called \"the walls of Jericho,\" and a lady's leg that stops traffic."
+    ],
+    "story": "Ellie Andrews has married a pilot her wealthy father can't stand, and he is keeping her aboard his yacht in Florida while the lawyers undo it. She gets away, swims ashore and boards a bus for New York. Beside her is Peter Warne, a newspaperman in need of a story. He offers her a deal: she gives him the exclusive, and he gets her to New York. They bicker the whole way.",
+    "why": "More than ninety years old and still quick, funny and romantic, with two stars who strike sparks.",
+    "fact": "It was the first film to win all five of the top Oscars. Colbert, who had told friends she had just finished the worst picture in the world, skipped the ceremony and was at the station for the train to New York when she won. She was fetched to the hotel in her travelling suit, accepted her Oscar from Shirley Temple, and was gone again in about six minutes.",
+    "sources": "Wikipedia, TCM"
+  },
+  {
+    "title": "La Grande Séduction", "year": "2003", "director": "Jean-François Pouliot", "stars": "Raymond Bouchard, David Boutin, Benoît Brière, Pierre Collin, Lucie Laurier",
+    "clues": [
+      "2003. A Quebec comedy, in French.",
+      "A fading fishing village with no jobs could get a factory, but only if it can find a resident doctor.",
+      "Raymond Bouchard stars as the scheming mayor, with David Boutin as the man from Montreal.",
+      "To win over the newcomer, a whole village pretends to be mad about cricket."
+    ],
+    "story": "In Sainte-Marie-la-Mauderne, on Quebec's North Shore, everybody lives on welfare cheques. A company might build a plant there, but it insists on a doctor. A young Montreal plastic surgeon, Christopher Lewis, gets into trouble at a traffic stop and is packed off to the village for a month. The mayor, Germain, has that long to make him fall in love with the place, so the villagers tap his phone to learn what he likes. In English it is called \"Seducing Doctor Lewis.\"",
+    "why": "A warm, sly comedy about a town telling one enormous fib for a good cause.",
+    "fact": "It was filmed in Harrington Harbour, on an island off Quebec's Lower North Shore. The producers thought the village looked too pretty for a place down on its luck, so they made it look worse. The film won the Audience Award at the Sundance festival and has been remade in English, French, Italian and Spanish. The English version moved to Newfoundland, with Brendan Gleeson and Gordon Pinsent.",
+    "sources": "Wikipedia, Global News"
+  },
+  {
+    "title": "The Guns of Navarone", "year": "1961", "director": "J. Lee Thompson", "stars": "Gregory Peck, David Niven, Anthony Quinn, Stanley Baker, Anthony Quayle, Irene Papas",
+    "clues": [
+      "1961. A Second World War adventure set in the Aegean Sea.",
+      "Two thousand British soldiers are trapped on an island, and a small team of saboteurs is sent to clear the way for their rescue.",
+      "Gregory Peck, David Niven and Anthony Quinn star.",
+      "Commandos dressed as Greek fishermen, a steep cliff climbed at night, and two giant cannons in a cave."
+    ],
+    "story": "In 1943, enormous German artillery on a Greek island controls the only route by which the Royal Navy can reach 2,000 stranded men. Bombing has failed. So a small team sets out by fishing boat, among them Captain Mallory, an explosives expert, and a Greek colonel who has sworn to kill Mallory once the war is over. They are shipwrecked, the climb is worse, and they can't be sure of everyone who joins them.",
+    "why": "A big, old-fashioned adventure that keeps finding new ways to make things worse for its heroes.",
+    "fact": "About 1,000 Greek soldiers were hired to play the German army. David Niven caught a serious infection while filming in the studio water tank, stopping production just before the end. He came back against his doctors' orders, finished his scenes and landed in hospital for seven weeks. The film won the Oscar for Best Special Effects.",
+    "sources": "Wikipedia, TCM"
+  },
+  {
+    "title": "Airplane!", "year": "1980", "director": "Jim Abrahams, David Zucker and Jerry Zucker", "stars": "Robert Hays, Julie Hagerty, Leslie Nielsen, Robert Stack, Lloyd Bridges, Peter Graves, Kareem Abdul-Jabbar",
+    "clues": [
+      "1980. A very silly comedy that makes fun of disaster movies.",
+      "A nervous former fighter pilot follows his old girlfriend to work, and she works a long way off the ground.",
+      "Robert Hays and Julie Hagerty star, with Leslie Nielsen as a doctor who never cracks a smile.",
+      "Steak or fish for dinner, and an inflatable automatic pilot named Otto."
+    ],
+    "story": "Ted Striker drives a taxi and has been afraid of flying since the war. When his girlfriend Elaine, a flight attendant, leaves him, he abandons his cab at the curb and buys a ticket on her flight from Los Angeles to Chicago. Then dinner is served, and the fish turns out to be a bad choice. Passengers fall ill, and so do the pilots. Somebody has to land the thing, and the best man for the job is the one who is terrified of it.",
+    "why": "If one joke misses, wait five seconds, because three more are coming.",
+    "fact": "The plot and some of the dialogue come from a perfectly serious 1957 film, \"Zero Hour!\" The filmmakers got the rights for about $2,500. They cast actors known for straight, serious parts and had them play it with a straight face. Basketball star Kareem Abdul-Jabbar was offered $30,000 to play the co-pilot, and his agent asked for $5,000 more because Kareem had his eye on an oriental rug.",
+    "sources": "Wikipedia, The A.V. Club, Mental Floss"
+  },
+  {
+    "title": "Cinema Paradiso", "year": "1988", "director": "Giuseppe Tornatore", "stars": "Philippe Noiret, Salvatore Cascio, Marco Leonardi, Jacques Perrin, Antonella Attili",
+    "clues": [
+      "1988. An Italian drama about growing up, set mostly in Sicily.",
+      "A famous director hears that an old friend has died, and remembers the village he left thirty years before.",
+      "Philippe Noiret stars as the projectionist, with young Salvatore Cascio as the boy who won't leave him alone.",
+      "A priest who has every kiss snipped out of the movies, and music by Ennio Morricone."
+    ],
+    "story": "Salvatore, known as Totò, is eight years old, the bright, mischievous son of a war widow, and he spends every free minute at the pictures. He and Alfredo, the projectionist, get off to a bad start, but in time Alfredo lets him into the booth and teaches him the trade. The audience boos whenever a love scene jumps, because the priest has had the kisses cut. Totò grows up, falls in love, and has to decide if there is a life for him beyond the village square.",
+    "why": "A love letter to going to the movies. Keep a handkerchief close by, especially at the end.",
+    "fact": "It did poorly in Italy at 155 minutes, so it was cut to 124, and the short version travelled the world and won the Oscar for Best Foreign Language Film. The movie house was only a set, built beside the main square of Palazzo Adriano, a real Sicilian village south of Palermo. The square, with its old fountain, is still there.",
+    "sources": "Wikipedia, Movie-Locations.com"
+  },
+  {
+    "title": "Fiddler on the Roof", "year": "1971", "director": "Norman Jewison", "stars": "Topol, Norma Crane, Leonard Frey, Molly Picon, Paul Mann, Rosalind Harris",
+    "clues": [
+      "1971. A musical set in a small Jewish village in Tsarist Russia.",
+      "A poor milkman tries to keep up the old traditions, but his daughters have their own ideas about marriage.",
+      "Topol stars as Tevye.",
+      "Five daughters, a matchmaker called Yente, and a nightmare made up to fool a wife."
+    ],
+    "story": "In the village of Anatevka in 1905, Tevye delivers milk, puts up with his sharp-tongued wife, Golde, and wonders what God has in mind. The matchmaker has found a well-off butcher for his eldest daughter, Tzeitel, but Tzeitel loves a poor tailor who is saving up for a sewing machine. Tevye gives way once, and soon the next daughter has a surprise for him too. Meanwhile, trouble from outside is coming closer to the village.",
+    "why": "Funny, stirring and sad, with songs that will follow you around the house for a week.",
+    "fact": "In spite of his name, director Norman Jewison of Toronto was a Methodist. The place in Yugoslavia was chosen partly for its snowy winters, but no snow came, so the crew used marble dust. Oswald Morris stretched a nylon stocking over the lens to give the film its earthy look, and he won an Oscar for it. The solos on the soundtrack are played by Isaac Stern.",
+    "sources": "Wikipedia, TCM"
+  },
+  {
+    "title": "The Lady Vanishes", "year": "1938", "director": "Alfred Hitchcock", "stars": "Margaret Lockwood, Michael Redgrave, Paul Lukas, Dame May Whitty, Basil Radford, Naunton Wayne",
+    "clues": [
+      "1938. A British mystery with plenty of comedy, in black and white.",
+      "On a train across Europe, a young woman wakes from a nap to find her new friend gone, and everyone says there was never any such person.",
+      "Margaret Lockwood and Michael Redgrave star, for Alfred Hitchcock.",
+      "The name \"Miss Froy\" on a misty window, and two Englishmen who care only about the cricket score."
+    ],
+    "story": "An avalanche has stranded a crowd of travellers at a small hotel in an imaginary European country. The next morning, Iris Henderson gets a bump on the head at the station, and a kindly English governess, Miss Froy, looks after her on the train. Iris dozes off, and when she wakes Miss Froy has disappeared. The other passengers all deny having seen her, each for a private reason. Only Gilbert, a musician who annoyed Iris at the hotel, is willing to help her look.",
+    "why": "Hitchcock before Hollywood, brisk and playful, with a puzzle that won't let you go.",
+    "fact": "The cricket fans, Charters and Caldicott, were not in the novel; they were made up for the film. Audiences took to them so well that Basil Radford and Naunton Wayne played the pair again in other films, including \"Night Train to Munich.\" The New York film critics named Hitchcock the year's best director for this one.",
+    "sources": "Wikipedia, TCM"
+  },
+  {
+    "title": "Witness", "year": "1985", "director": "Peter Weir", "stars": "Harrison Ford, Kelly McGillis, Josef Sommer, Lukas Haas, Jan Rubeš, Alexander Godunov",
+    "clues": [
+      "1985. A crime thriller and a love story, set in Pennsylvania.",
+      "An eight-year-old boy, travelling with his widowed mother, sees a murder in a railway station washroom.",
+      "Harrison Ford stars as a Philadelphia detective, with Kelly McGillis.",
+      "A wounded city policeman hiding on an Amish farm, and a whole community raising a barn."
+    ],
+    "story": "Rachel Lapp, a young Amish widow, is travelling with her son Samuel when he sees a man killed in Philadelphia. Detective John Book needs the boy's help, and what Samuel tells him points to other policemen. Wounded and with nobody to trust, Book hides on the family's farm. As he heals he takes up carpentry and starts to fit in, though turning the other cheek does not come easily. He and Rachel are drawn to each other, and her neighbours notice.",
+    "why": "The thriller is first-rate, but it is the quiet days on the farm that stay with you.",
+    "fact": "A real barn was built for the barn-raising scene, and Harrison Ford insisted that the carpentry be done right. The local Amish would not appear on camera, so many of the extras were Mennonites, some of them in false beards. The grandfather is Jan Rubeš, a Czech-born opera singer who made his career in Canada. One of the farmers is Viggo Mortensen, in his first appearance on screen.",
+    "sources": "Wikipedia, Mental Floss"
+  },
+  {
+    "title": "Arsenic and Old Lace", "year": "1944", "director": "Frank Capra", "stars": "Cary Grant, Priscilla Lane, Raymond Massey, Peter Lorre, Josephine Hull, Jean Adair, John Alexander",
+    "clues": [
+      "1944. A black comedy about a family with a secret in the cellar.",
+      "A newly married drama critic stops in to see his two sweet old aunts in Brooklyn and looks in the window seat.",
+      "Cary Grant stars, with Raymond Massey and Peter Lorre.",
+      "Homemade elderberry wine, and a brother who thinks he is Teddy Roosevelt and charges up the stairs."
+    ],
+    "story": "Mortimer Brewster is well known for running down marriage, and on Halloween he gets married anyway. Before the honeymoon he drops in to tell his aunts, Abby and Martha, who seem like the kindest ladies in Brooklyn. Then he finds a body in the window seat. The aunts are not a bit upset, since they put it there. While Mortimer is trying to cope with that, his long-lost brother turns up, with a face like Frankenstein's monster and the tipsy doctor who gave it to him.",
+    "why": "Cary Grant runs, leaps and does double takes for two hours, and the dear old aunts still steal it from him.",
+    "fact": "The film was finished long before anyone could see it. The contract said it could not be released until the Broadway play closed, and the play ran for about three and a half years. Jean Adair, who plays Aunt Martha, had nursed Grant through rheumatic fever about twenty years before, when they were touring together. Grant gave his pay from the film to wartime charity.",
+    "sources": "Wikipedia, TCM"
+  },
+  {
+    "title": "Never Cry Wolf", "year": "1983", "director": "Carroll Ballard", "stars": "Charles Martin Smith, Brian Dennehy, Zachary Ittimangnaq, Samson Jorah",
+    "clues": [
+      "1983. An adventure in the Arctic, partly filmed in the Yukon and northern British Columbia.",
+      "A green young biologist is dropped on a frozen lake to find out what is happening to the caribou.",
+      "Charles Martin Smith stars, with Brian Dennehy as a bush pilot.",
+      "From Farley Mowat's book, with a scientist who tries living on mice and plays his bassoon to the neighbours."
+    ],
+    "story": "The caribou herds are shrinking, and the government thinks it knows which animal is to blame. Tyler is sent north to prove it. His pilot climbs out on the wing to fix the engine in mid-air, then leaves him alone in the snow. With help from Ootek, an Inuk who finds him, Tyler gets through his first weeks. Then he gets to know a pair of the predators and their pups, and starts to wonder if everyone has it wrong.",
+    "why": "Beautiful country, very little talk, and a hero who is honest about being out of his depth.",
+    "fact": "The big scene with the running caribou lasts about six minutes and used up about a third of the budget. A herd of roughly 4,000 had been gathered and fenced for it, but the animals swam off in the fog and were later found scattered over 80 kilometres. The crew had to come back and try again the next year. Some of the film was shot around Atlin, British Columbia.",
+    "sources": "Wikipedia, TCM"
+  },
+  {
+    "title": "Brief Encounter", "year": "1945", "director": "David Lean", "stars": "Celia Johnson, Trevor Howard, Stanley Holloway, Joyce Carey, Cyril Raymond",
+    "clues": [
+      "1945. A British romance in black and white, very quiet and very proper.",
+      "A housewife on her weekly shopping trip gets a bit of grit in her eye, and a doctor helps her take it out.",
+      "Celia Johnson and Trevor Howard star.",
+      "Cups of tea in a railway refreshment room, steam trains, and Rachmaninoff's Second Piano Concerto."
+    ],
+    "story": "Every Thursday, Laura Jesson takes the train into Milford to shop and see a film. One week she meets Alec Harvey, a doctor, in the station refreshment room. They run into each other again, have lunch, go to the pictures, and look forward to the next Thursday. They are both married, with children, and they are both decent people. She tells us the story in her thoughts, sitting across from her kind husband and his crossword.",
+    "why": "Hardly anything happens, and it will break your heart.",
+    "fact": "The platform scenes were shot at Carnforth station in Lancashire over twelve days in February 1945, with the war still on, between ten at night and eight in the morning when there were few trains. The real refreshment room was too far from the platform, so that part was a studio set. Carnforth now has a tearoom made to look like it. Noël Coward, who wrote the original play, does the station announcements.",
+    "sources": "Wikipedia, Network Rail"
+  },
+  {
+    "title": "Das Boot", "year": "1981", "director": "Wolfgang Petersen", "stars": "Jürgen Prochnow, Herbert Grönemeyer, Klaus Wennemann, Bernd Tauber, Martin May",
+    "clues": [
+      "1981. A German war film about the Battle of the Atlantic.",
+      "A war reporter goes to sea with a hard-bitten captain in 1941 and finds out how little room a crew can live in.",
+      "Jürgen Prochnow stars as the captain.",
+      "The German submarine U-96, pushed deeper than it was ever tested to go, while destroyers drop depth charges."
+    ],
+    "story": "In the fall of 1941, Lieutenant Werner joins the German submarine U-96 at La Rochelle to write about its patrol. The captain is a bitter old hand who makes no secret of what he thinks of the Nazis. For weeks there is little but boredom, cramped quarters and storms. Then they find a convoy, and the hunters become the hunted. Everything happens inside a steel tube, and you begin to feel you are in there with them.",
+    "why": "Gripping and exhausting, and it shows the war from the side we seldom saw. Set aside a full evening.",
+    "fact": "One shot runs the whole length of the submarine without a cut. The cameraman, Jost Vacano, did it by carrying a small stabilized camera and running through the hatches, after about two months of practice. The outdoor submarine, a full-size mock-up, was lent to Steven Spielberg for \"Raiders of the Lost Ark.\" The film was nominated for six Oscars.",
+    "sources": "Wikipedia, American Cinematographer"
+  },
+  {
+    "title": "Breaking Away", "year": "1979", "director": "Peter Yates", "stars": "Dennis Christopher, Dennis Quaid, Daniel Stern, Jackie Earle Haley, Paul Dooley, Barbara Barrie",
+    "clues": [
+      "1979. A comedy about sports, friendship and growing up, set in Indiana.",
+      "Four pals from a town of stonecutters have finished high school and have no idea what comes next.",
+      "Dennis Christopher stars, with Dennis Quaid and Paul Dooley.",
+      "A boy so mad about bicycle racing that he pretends to be Italian, sings opera, and drives his father up the wall."
+    ],
+    "story": "Dave Stohler has won an Italian racing bike, and now he wants to be Italian. He serenades a pretty student in Italian and lets her think he is an exchange student. His father, a used-car dealer who once cut stone, can hardly stand it. Dave and his three friends swim in an old quarry and squabble with the university students, who look down on the locals and call them \"cutters.\" Then the university opens its big bicycle race to a team from the town.",
+    "why": "A sunny, big-hearted film, and Paul Dooley as the grumbling dad is worth it all by himself.",
+    "fact": "Steve Tesich won the Oscar for his screenplay, and he knew the ground. In 1962 he rode on the winning team in the real race, the Little 500, with a teammate, Dave Blase, who was crazy about all things Italian and did 139 of the 200 laps. Blase plays the race announcer. Director Peter Yates had already made \"Bullitt,\" with a rather faster chase.",
+    "sources": "Wikipedia, road.cc"
+  },
+  {
+    "title": "Stagecoach", "year": "1939", "director": "John Ford", "stars": "Claire Trevor, John Wayne, Thomas Mitchell, Andy Devine, John Carradine, Louise Platt, George Bancroft",
+    "clues": [
+      "1939. A black-and-white western that made people take westerns seriously.",
+      "A handful of strangers, some respectable and some not, share a cramped ride across dangerous country.",
+      "Claire Trevor stars, with John Wayne in the part that made him a star.",
+      "The Ringo Kid, the towering rocks of Monument Valley, and a team of horses galloping for Lordsburg."
+    ],
+    "story": "In 1880, driver Buck sets out across Arizona for Lordsburg, New Mexico, though Geronimo's warriors are on the move. His passengers include Dallas, a woman run out of town by the respectable ladies, a doctor who drinks, a whiskey salesman, a gambler, a banker and an officer's wife who is expecting. Along the way they pick up the Ringo Kid, who has broken out of prison to settle a score with the men who killed his father and brother. The cavalry escort goes only so far.",
+    "why": "The people inside are every bit as interesting as the chase outside, and the chase is a beauty.",
+    "fact": "John Wayne was stuck in cheap westerns, and the money men wanted big names like Gary Cooper and Marlene Dietrich. John Ford would not budge, so he got a smaller budget and Claire Trevor got top billing. The original negative was later lost or destroyed. A print that had never been shown turned up in Wayne's own garage, and a new negative was made from it in 1970.",
+    "sources": "Wikipedia, Filmsite, TCM"
+  },
+  {
+    "title": "Local Hero", "year": "1983", "director": "Bill Forsyth", "stars": "Peter Riegert, Burt Lancaster, Denis Lawson, Fulton Mackay, Peter Capaldi, Jenny Seagrove",
+    "clues": [
+      "1983. A gentle comedy set in Scotland.",
+      "A Texas oil company sends a young executive to buy an entire fishing village and its beach.",
+      "Peter Riegert stars, with Burt Lancaster as the boss who would rather look at the stars.",
+      "A red telephone box by the harbour, an old man who lives on the sand, and music by Mark Knopfler."
+    ],
+    "story": "Mac MacIntyre gets the job because his bosses in Houston think he is Scottish. He isn't. He would much rather do the whole deal by telex, but off he goes to the village of Ferness, which Knox Oil wants for a refinery. The villagers can hardly wait to be rich, and they pretend not to care so that the price will go up. Then the place starts to work on Mac. And there is old Ben, who owns the beach and doesn't see why he should sell.",
+    "why": "Quiet, funny and full of odd, lovable people. A fine film for Robbie Burns season, with or without the haggis.",
+    "fact": "The village is Pennan, on the Aberdeenshire coast, but the beach is on the other side of Scotland, near Morar. The famous phone box was a prop the crew brought along. Fans kept coming to look for it, and today a real one stands a few metres from the spot and is a protected heritage structure. Bill Forsyth won the BAFTA for Best Direction.",
+    "sources": "Wikipedia, Historic Environment Scotland"
+  },
+  {
+    "title": "Strangers on a Train", "year": "1951", "director": "Alfred Hitchcock", "stars": "Farley Granger, Robert Walker, Ruth Roman, Leo G. Carroll, Patricia Hitchcock",
+    "clues": [
+      "1951. A suspense thriller in black and white.",
+      "Two travellers get talking, and one of them suggests a very neat trade. The other thinks he is joking.",
+      "Farley Granger plays a tennis star, with Robert Walker as the charming fellow who won't go away.",
+      "A lost cigarette lighter, a murder reflected in a pair of eyeglasses, and a merry-go-round out of control."
+    ],
+    "story": "Guy Haines, a tennis player, wants to marry a senator's daughter, but his wife won't give him a divorce. On a train he falls into conversation with Bruno Antony, who hates his own father. Bruno has a theory: if two people who have never met swapped murders, neither would have a motive, and neither would be caught. Guy laughs it off and leaves, forgetting his lighter. Bruno thinks they have made a deal, and he is a man who keeps his side.",
+    "why": "Hitchcock in top form, with Robert Walker as one of the creepiest charmers in the movies.",
+    "fact": "It was Patricia Highsmith's first novel, and Hitchcock got the rights for only $7,500 by keeping his name out of the bargaining. She was annoyed when she found out. The man who crawls under the spinning carousel really did it, with the film only slightly speeded up. Hitchcock swore he would never risk anything like it again.",
+    "sources": "Wikipedia, TCM"
+  },
+  {
+    "title": "Les Vacances de Monsieur Hulot", "year": "1953", "director": "Jacques Tati", "stars": "Jacques Tati, Nathalie Pascaud, Micheline Rolla, Valentine Camax, Louis Perrault",
+    "clues": [
+      "1953. A French comedy in black and white, with hardly any dialogue.",
+      "A tall, polite, accident-prone guest arrives at a seaside hotel in a sputtering little car, and nobody's rest is safe.",
+      "Jacques Tati directs it and stars in it.",
+      "A door that lets in the gale, an unbeatable tennis serve, and a kayak that folds in half with a man inside."
+    ],
+    "story": "The summer guests are settling in at a small beach hotel, hoping for a little peace and quiet. Then Monsieur Hulot turns up in his ancient car. He means well. He helps with the luggage, joins in the games, and leaves a trail of wreckage behind him without noticing. There isn't much of a plot, and you won't miss it. In English it is called \"Monsieur Hulot's Holiday.\"",
+    "why": "A week at the beach in the middle of winter, and you can laugh at it in any language.",
+    "fact": "It was filmed at Saint-Marc-sur-Mer, on France's Atlantic coast, where a bronze Hulot now looks out over the beach. Tati could never leave the film alone. In 1977, after the success of \"Jaws,\" he went back to the same beach, more than twenty years later, and shot extra scenes in which the broken kayak looks like a shark and sends the bathers running.",
+    "sources": "Wikipedia, MUBI Notebook, Filmsite"
+  },
+  {
+    "title": "The Red Violin", "year": "1998", "director": "François Girard", "stars": "Samuel L. Jackson, Carlo Cecchi, Greta Scacchi, Jason Flemyng, Sylvia Chang, Colm Feore, Don McKellar",
+    "clues": [
+      "1998. A Canadian drama told in five languages, over three hundred years.",
+      "A beautiful object passes from hand to hand, from Italy to Vienna, Oxford, Shanghai and Montreal, and changes everyone who owns it.",
+      "Samuel L. Jackson plays the expert who has to say what it is.",
+      "Tarot cards, a Montreal auction room, and Joshua Bell playing the solos on the soundtrack."
+    ],
+    "story": "In Cremona in 1681, a master craftsman is finishing a new instrument while his wife waits for their child to be born. A servant reads the wife's fortune in the cards and sees a long life, with trouble along the way. We follow the instrument to a boy prodigy in Vienna, a famous virtuoso in England, and a Party official in Shanghai who dares not be caught with it during the Cultural Revolution. In between, we keep coming back to an auction in Montreal, where the bidding is climbing.",
+    "why": "Five good stories for the price of one, with music that carries you from each to the next.",
+    "fact": "It won eight Genie Awards, including Best Motion Picture, and the Oscar for John Corigliano's score. The young prodigy in Vienna is played by a real one, Christoph Koncz. The idea came from a real 1720 Stradivarius, the \"Red Mendelssohn.\" Its present owner, the American violinist Elizabeth Pitcairn, says on her website that it vanished soon after it was made and that nobody knows who had it for more than 200 years.",
+    "sources": "Wikipedia, TIFF Canadian Film Encyclopedia, elizabethpitcairn.com"
+  },
+  {
+    "title": "Driving Miss Daisy", "year": "1989", "director": "Bruce Beresford", "stars": "Morgan Freeman, Jessica Tandy, Dan Aykroyd, Patti LuPone, Esther Rolle",
+    "clues": [
+      "1989. A comedy-drama that covers twenty-five years in Atlanta, Georgia.",
+      "A stubborn widow in her seventies has an accident, and her son decides she needs some help she does not want.",
+      "Jessica Tandy and Morgan Freeman star, with Dan Aykroyd as the son.",
+      "A retired schoolteacher, a patient chauffeur named Hoke, and a missing can of salmon."
+    ],
+    "story": "In 1948, after she drives her car into the neighbour's yard, a retired Jewish schoolteacher is told by her son Boolie that her days at the wheel are over. He hires Hoke Colburn, a Black chauffeur, and she refuses to get into the car. Hoke is in no hurry. He finally gets her as far as the Piggly Wiggly, and the years begin to roll by. Two people who would never have met become part of each other's lives, while the South changes slowly around them.",
+    "why": "Small, funny and true, with two actors who can say more with a look than most can with a speech.",
+    "fact": "Alfred Uhry based the story on his grandmother, Lena Fox, and her driver, Will Coleman, who drove her for twenty-five years. Freeman had already played Hoke on stage in New York. The film won four Oscars, including Best Picture. Jessica Tandy won for Best Actress at 80, and she is still the oldest winner in that category.",
+    "sources": "Wikipedia, Oscars.org, Guinness World Records"
+  },
+  {
+    "title": "Lawrence of Arabia", "year": "1962", "director": "David Lean", "stars": "Peter O'Toole, Alec Guinness, Anthony Quinn, Jack Hawkins, Omar Sharif, Claude Rains",
+    "clues": [
+      "1962. A sweeping epic set during the First World War.",
+      "An odd, clever British lieutenant is sent into the desert to size up a revolt, and ends up helping to lead it.",
+      "Peter O'Toole stars, with Omar Sharif and Alec Guinness.",
+      "A British officer in Arab robes, a killing at a desert well, and a surprise attack on the port of Aqaba."
+    ],
+    "story": "Lieutenant T. E. Lawrence is a misfit in the British Army, and he is sent off to find Prince Feisal, who is fighting the Turks. Lawrence knows the Quran, says what he thinks, and has an idea that goes against his orders: cross the desert and take Aqaba by surprise. Feisal gives him fifty men. The farther he goes, the less sure he is where he belongs. Watch it on the biggest screen you can find.",
+    "why": "The desert has never looked better on film, and you can't take your eyes off O'Toole either.",
+    "fact": "It won seven Oscars, including Best Picture and Best Director, but Peter O'Toole did not win for the role. Riding camels left him so sore that he bought sponge rubber in Beirut to pad his saddle. The Bedouin riders wanted some too, and gave him the nickname \"the father of rubber.\" In the charge on Aqaba he fell off, and his camel stood over him, which kept the horses from trampling him.",
+    "sources": "Wikipedia, WGBH (O'Toole interview)"
+  },
+  {
+    "title": "My Fair Lady", "year": "1964", "director": "George Cukor", "stars": "Audrey Hepburn, Rex Harrison, Stanley Holloway, Wilfrid Hyde-White, Gladys Cooper, Jeremy Brett",
+    "clues": [
+      "1964. A lavish musical set in London.",
+      "A bad-tempered professor bets that he can teach a poor flower seller to talk like a duchess.",
+      "Audrey Hepburn and Rex Harrison star.",
+      "\"The Rain in Spain,\" and a very unladylike shout at the Ascot races."
+    ],
+    "story": "Professor Henry Higgins believes that the way people talk decides how far they get in life. In Covent Garden he hears Eliza Doolittle selling flowers in broad Cockney and boasts to Colonel Pickering that he could pass her off as a duchess at a ball. Eliza wants a job in a proper flower shop, so she turns up at his door and asks for lessons. The work is long and Higgins is a brute. Then, just as they are all ready to give up, the vowels come out right.",
+    "why": "Oscar-winning costumes, wonderful tunes, and Stanley Holloway stealing every scene he is given.",
+    "fact": "Rex Harrison refused to record his songs ahead of time, saying he never did them the same way twice. He sang them live on the set with a wireless microphone hidden in his necktie, one of the first ever used in a film. Audrey Hepburn hoped to do her own singing, but about 90 percent of it was replaced by the voice of Marni Nixon. The film won eight Oscars, including Best Picture.",
+    "sources": "Wikipedia, TCM"
+  },
+  {
+    "title": "Atanarjuat: The Fast Runner", "year": "2001", "director": "Zacharias Kunuk", "stars": "Natar Ungalaaq, Sylvia Ivalu, Peter-Henry Arnatsiaq, Lucy Tulugarjuk, Madeline Ivalu, Pakak Innuksuk",
+    "clues": [
+      "2001. A Canadian drama based on a very old legend.",
+      "Long ago in the Arctic, two brothers fall foul of the chief's jealous son.",
+      "Natar Ungalaaq stars, in the first feature film made in Inuktitut.",
+      "A man flees barefoot and naked across the spring sea ice, with his brother's killers behind him."
+    ],
+    "story": "Years ago an evil shaman came to a small Inuit camp, and the ill feeling he left has never gone away. Two brothers grow up in its shadow, the older one known for his strength and the younger for his speed. The younger one falls for Atuat, who has been promised to Oki, the leader's son. The two men settle it in the old way, by trading punches to the head. Oki loses, and he does not forgive. The film takes its time at the start, so give it half an hour to work on you.",
+    "why": "You will feel you have been somewhere no other film has taken you, and that run across the ice is unforgettable.",
+    "fact": "Eight elders told the legend as it had come down to them, and local craftspeople made the clothes and tools in the traditional way. It was the first Canadian film to win the Caméra d'Or, the Cannes prize for a first feature. In a 2015 Toronto film festival poll it was voted the best Canadian film of all time, a place that used to belong to \"Mon oncle Antoine.\"",
+    "sources": "Wikipedia, The Canadian Encyclopedia"
+  },
+  {
+    "title": "Groundhog Day", "year": "1993", "director": "Harold Ramis", "stars": "Bill Murray, Andie MacDowell, Chris Elliott, Stephen Tobolowsky, Brian Doyle-Murray",
+    "clues": [
+      "1993. A comedy with a touch of fantasy.",
+      "A sour television weatherman is sent to a small town he can't stand, and he can't seem to leave.",
+      "Bill Murray stars, with Andie MacDowell.",
+      "Every morning the clock radio plays \"I Got You Babe,\" and it is the second of February all over again."
+    ],
+    "story": "Phil Connors, a Pittsburgh weatherman with a high opinion of himself, goes to Punxsutawney, Pennsylvania, to report on a furry forecaster. He does it badly, sneers at everyone and gets caught in a blizzard he said would miss them. The next morning it is the same day again, and only Phil notices. First he panics. Then he works out that he can do anything he likes with no consequences. Then that wears thin too, and he has to think of something better.",
+    "why": "Very funny, and wiser than it lets on. It is the only film where watching it again tomorrow is the whole idea.",
+    "fact": "Punxsutawney was not used at all. The film was shot mostly in Woodstock, Illinois, and the real town's officials were so put out that they would not lend their famous animal. The stand-in, whose name was Scooter, bit Bill Murray through his glove, and more than once. Tom Hanks was offered the part of Phil first and turned it down.",
+    "sources": "Wikipedia, Mental Floss"
+  },
+  {
+    "title": "The Wizard of Oz", "year": "1939", "director": "Victor Fleming", "stars": "Judy Garland, Frank Morgan, Ray Bolger, Bert Lahr, Jack Haley, Billie Burke, Margaret Hamilton",
+    "clues": [
+      "1939. A musical fantasy that starts out in brown and bursts into colour.",
+      "A farm girl is carried off by a tornado and has to find her way home.",
+      "Judy Garland stars.",
+      "\"Over the Rainbow,\" a yellow brick road, and a little dog named Toto."
+    ],
+    "story": "Dorothy Gale lives on a farm in Kansas with her aunt and uncle, and a nasty neighbour wants to take away her dog. When a tornado hits, the whole house goes up with Dorothy in it. It comes down in a land of witches and Munchkins, right on top of somebody important. A good witch sends her off to see a great and powerful man who may be able to help. On the road she makes three friends, who are short of a brain, a heart and some courage.",
+    "why": "You have seen it, your children have seen it, and it still works its magic on whoever is next.",
+    "fact": "The studio nearly cut \"Over the Rainbow\" because it slowed down the Kansas scenes, and then it won the Oscar for Best Song. Buddy Ebsen was to play the Tin Man until the aluminum dust in his makeup put him in hospital. Dorothy's slippers were silver in the book and were changed to ruby to show off the Technicolor. One pair sold at auction in 2024 for $28 million U.S., before fees.",
+    "sources": "Wikipedia, American Cinematographer, Mental Floss"
+  },
+  {
+    "title": "A Shot in the Dark", "year": "1964", "director": "Blake Edwards", "stars": "Peter Sellers, Elke Sommer, George Sanders, Herbert Lom, Burt Kwouk, Tracy Reed",
+    "clues": [
+      "1964. A slapstick murder mystery about the French police.",
+      "A chauffeur is found dead in a millionaire's mansion with the maid holding the gun, and the detective is sure she is innocent.",
+      "Peter Sellers stars, with Elke Sommer and Herbert Lom.",
+      "Inspector Clouseau, a manservant who attacks him without warning, and an awkward visit to a nudist camp."
+    ],
+    "story": "Gunshots ring out one night in the great house of Benjamin Ballon, and the maid, Maria Gambrelli, is found with the weapon. It looks simple, until Inspector Jacques Clouseau is put on the case. Whatever the evidence says, he insists that Maria could not have done it. The bodies pile up, and each one makes her look guiltier. Clouseau will not be moved, and his boss, Commissioner Dreyfus, begins to lose his grip.",
+    "why": "Many people rate it the best of the Clouseau films. Sellers can't cross a room without breaking something.",
+    "fact": "It came from a stage play that had no Clouseau in it. Sellers did not like the first script, so Blake Edwards rewrote it with William Peter Blatty and put the inspector in the middle. It opened about three months after \"The Pink Panther.\" It gave us Dreyfus and Cato, who became regulars. Edwards and Sellers vowed never to work together again, and held out for four years.",
+    "sources": "Wikipedia, TCM"
+  },
+  {
+    "title": "Bridge of Spies", "year": "2015", "director": "Steven Spielberg", "stars": "Tom Hanks, Mark Rylance, Amy Ryan, Alan Alda, Austin Stowell",
+    "clues": [
+      "2015. A Cold War drama based on true events.",
+      "A New York insurance lawyer is handed a very unpopular client, and he insists on doing the job properly.",
+      "Tom Hanks stars, with Mark Rylance as the calm Soviet agent he defends.",
+      "The Berlin Wall going up, the captured pilot Francis Gary Powers, and a tense prisoner exchange."
+    ],
+    "story": "In 1957 Rudolf Abel is arrested in New York as a Soviet agent, and James Donovan is appointed to defend him. Donovan takes it seriously, and he and his family are harassed for it. He also talks the judge out of a death sentence, since an agent might be worth trading one day. Three years later an American U-2 pilot is shot down over the Soviet Union. Now the CIA would like Donovan to go to Berlin, quite unofficially, and make a deal.",
+    "why": "An old-fashioned story about a decent, stubborn man, told by people who know exactly how.",
+    "fact": "Spielberg told reporters that Gregory Peck tried to make this story in 1965. As Spielberg tells it, Peck was to play Donovan, with Alec Guinness as Abel, but the studio, MGM, backed away. Spielberg filmed the exchange on the real Glienicke Bridge between Berlin and Potsdam, which was closed for a weekend, and Chancellor Angela Merkel came by to watch. Mark Rylance won the Oscar for Best Supporting Actor.",
+    "sources": "Wikipedia, CinemaBlend"
+  },
+  {
+    "title": "Les Plouffe", "year": "1981", "director": "Gilles Carle", "stars": "Gabriel Arcand, Émile Genest, Juliette Huot, Pierre Curzi, Serge Dupire, Denise Filiatrault, Anne Létourneau",
+    "clues": [
+      "1981. A big Quebec family story, in French, that runs from the Depression into the Second World War.",
+      "In a working-class part of Quebec City, a mother and father watch their four grown children go out into a changing world.",
+      "Gabriel Arcand and Juliette Huot star, with Denise Filiatrault as the only daughter.",
+      "From Roger Lemelin's novel, which also became a very popular television series in the 1950s."
+    ],
+    "story": "Théophile, the father, was once a champion cyclist and now sets type for a living. Joséphine raises the family. Napoléon is out of work, Guillaume lives for baseball, and Cécile works in a shoe factory and has an old flame who married someone else and is sorry he did. The heart of the film is Ovide, who loves opera. His mother hoped he would be a priest, but he has lost his head over the flirtatious Rita Toulouse. Then the war comes, and with it the question of who will have to go. In English it is called \"The Plouffe Family.\"",
+    "why": "If you remember the family from television, here they are again, out of the kitchen and into the streets.",
+    "fact": "It was shot as a feature film and as a six-hour television series at the same time. Even the film ran more than four hours when it opened in April 1981, and 32 minutes were cut within days. It won seven Genie Awards, more than any other film that year, including Best Direction for Gilles Carle and Best Supporting Actress for Denise Filiatrault.",
+    "sources": "Wikipedia, TIFF Canadian Film Encyclopedia, The Canadian Encyclopedia"
+  },
+  {
+    "title": "Babette's Feast", "year": "1987", "director": "Gabriel Axel", "stars": "Stéphane Audran, Bodil Kjer, Birgitte Federspiel, Jarl Kulle, Jean-Philippe Lafont, Bibi Andersson",
+    "clues": [
+      "1987. A Danish film set on a bleak seacoast in the 1800s.",
+      "Two pious old sisters take in a Frenchwoman who has lost everything, and she keeps house for them for fourteen years.",
+      "Stéphane Audran stars.",
+      "Turtle soup, quail in pastry, the best French wines, and guests who have sworn not to say a word about the food."
+    ],
+    "story": "Martine and Filippa gave up their chances of marriage long ago to help their father, a pastor, and now they look after his few remaining followers, who have taken to bickering. One day a refugee from the troubles in Paris comes to their door with a letter. She stays on as their cook. Years later she comes into some money and asks a favour: she would like to make one real French dinner, for the hundredth birthday of the late pastor. When the strange supplies arrive from France, the sisters begin to fear that such a meal must be a sin.",
+    "why": "A slow, gentle film with a glorious meal in it. Eat first, or you will suffer.",
+    "fact": "It was the first Danish film to win the Oscar for Best Foreign Language Film. Karen Blixen's story takes place in Norway, but the director thought the Norwegian scenery looked too much like a tourist brochure and moved it to the flat west coast of Denmark. Catherine Deneuve was asked first and turned it down. Stéphane Audran, who took the part, is also in \"Les Plouffe,\" as Denis Boucher's mother.",
+    "sources": "Wikipedia, The Canadian Encyclopedia"
   }
 ];

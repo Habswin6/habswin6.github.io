@@ -1359,5 +1359,773 @@ window.LESSONS_ART = [
       {"term": "Powwow", "meaning": "A gathering of Indigenous people with dancing, drumming and singing."}
     ],
     "sources": "Royal Canadian Mint (article on Daphne Odjig); Canadian Museum of History; Global News (Kelowna Art Gallery exhibition); Wikipedia"
+  },
+  {
+    "day": 75,
+    "title": "Hieronymus Bosch: the garden nobody can quite explain",
+    "text": [
+      "Some paintings you look at. This one you explore, like a town you have never visited, and you may want to pack a lunch. The Garden of Earthly Delights is a triptych, three oak panels hinged together, and fully open it is nearly four metres wide. Hieronymus Bosch painted it some time between 1490 and 1510, and it now hangs in the Prado in Madrid. More than five hundred years later, scholars still argue about what on earth, or off it, he was trying to tell us.",
+      "Bosch was born around 1450 as Jheronimus van Aken and took his working name from his home town, 's-Hertogenbosch, in what is now the Netherlands. Painting ran in the family: his grandfather, his father and three uncles all did it. He lived in the same town nearly all his life, married, joined a respectable religious brotherhood and died in 1516. Only about 25 paintings are confidently given to him today. From the outside, it looks like a quiet life. Then you see what came out of his workshop.",
+      "Start with the panels closed. The outside shows the world in greys, on the third day of creation, like a landscape sealed in a glass ball, with a tiny God in the upper left corner. Then the doors open and the colour hits you. On the left is Eden, with Adam, Eve, a giraffe and an elephant. In the middle are crowds of naked people, riders circling a pool, and strawberries the size of armchairs. On the right is Hell, at night, with cities burning in the background.",
+      "Hell is where Bosch let himself go. A bird-headed monster sits on a high chair and swallows people whole. A pair of giant ears rolls along with a knife blade between them. Musical instruments have become instruments of torture, which any parent of a beginner on the violin will understand. In 1605 someone called it simply the strawberry painting. Many scholars see a stern warning about pleasure and where it leads. In 1947 one writer argued the reverse, that the middle panel shows an innocent paradise. Neither side has won.",
+      "What we do know is that people have been gaping at it for a long time. A traveller described it in a palace in Brussels in 1517. King Philip II of Spain, a very serious man, bought it in 1591 and sent it to his monastery palace two years later. Four centuries on, Surrealists such as Dalí, whom we met on day 26, took a keen interest. How to look: ignore the whole and pick one small square. Stay there a full minute. Then move along one square, and see how long it is before you laugh or wince."
+    ],
+    "painting": {
+      "title": "The Garden of Earthly Delights",
+      "artist": "Hieronymus Bosch",
+      "year": "about 1490 to 1510",
+      "where": "Museo del Prado, Madrid",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/The_Garden_of_earthly_delights.jpg/1280px-The_Garden_of_earthly_delights.jpg",
+      "credit": "Wikimedia Commons, public domain"
+    },
+    "look_for": "The enormous birds sitting among the people at the left of the middle panel, the owl peering out of the fountain in Eden, and in Hell, the pair of ears with a knife between them, with the giant harp and lute below.",
+    "words": [
+      {"term": "Triptych", "meaning": "A picture in three panels, usually hinged so the outer two fold over the middle one like doors."},
+      {"term": "Grisaille", "meaning": "Painting done entirely in shades of grey, as on the outside of Bosch's doors."}
+    ],
+    "sources": "Wikipedia (The Garden of Earthly Delights; Hieronymus Bosch)"
+  },
+  {
+    "day": 76,
+    "title": "Sofonisba Anguissola: three sisters and a game of chess",
+    "text": [
+      "In 1555 a young woman in the Italian town of Cremona set up her easel and painted her sisters playing chess in the garden. That may not sound daring. But most portraits of the time show people standing stiffly, looking important, as if waiting for a bus that carries only dukes. Sofonisba Anguissola painted girls having a good time together, one of them plainly winning. It still feels fresh, and it hangs today in the National Museum in Poznań, in Poland.",
+      "She was born around 1532, the eldest of seven children, six of them girls. Her father, Amilcare, did something unusual for a gentleman of his day: he had his daughters properly educated, and at about fourteen Sofonisba was sent to study with a professional painter. In 1554 she went to Rome and met Michelangelo, who set her a challenge: draw a weeping boy. She sent him a drawing of a small boy howling because something had just nipped his finger. The old master was impressed.",
+      "Now to the game. On the left is Lucia, who has just made her move and looks out at us, calm as you please. On the right Minerva raises a hand, as people do when they have just seen what is about to happen to their queen. Between them stands little Europa, grinning at her sister's trouble. An older woman, a family servant, looks on from the right. Along the edge of the board, in Latin, Sofonisba signed her work and noted that she had painted her three sisters and a maid from life.",
+      "Giorgio Vasari, the great gossip and biographer of Italian artists, saw the picture and wrote that the figures lacked only the power of speech. Fame followed. In the winter of 1559 to 1560 Sofonisba arrived at the court of Spain, where she served the young queen, Elisabeth of Valois, as lady-in-waiting and painting teacher. Because she was at court as a lady, her paintings there were easy to lose track of later. A portrait of King Philip II that hung for years under another painter's name is now given to her.",
+      "She married twice, the second time to a ship's captain she met on a voyage, and lived to a great age in Sicily. The young Flemish painter Anthony van Dyck called on her there in the 1620s. He sketched her in his notebook and wrote that her memory and mind were still sharp. How to look: follow the eyes. Lucia looks at us, Minerva looks at Lucia, and Europa looks at Minerva. The whole story of the game passes around the table in three glances."
+    ],
+    "painting": {
+      "title": "The Chess Game",
+      "artist": "Sofonisba Anguissola",
+      "year": "1555",
+      "where": "National Museum, Poznań, Poland",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/The_Chess_Game_%28Sofonisba_Anguissola%29_1555_%284096x3236px%29.jpg/1280px-The_Chess_Game_%28Sofonisba_Anguissola%29_1555_%284096x3236px%29.jpg",
+      "credit": "Wikimedia Commons, public domain"
+    },
+    "look_for": "Europa's cheeky grin in the middle, Minerva's raised hand on the right, the patterned carpet under the board, and the blue, misty landscape far behind the oak tree.",
+    "words": [
+      {"term": "Lady-in-waiting", "meaning": "A woman of good family who keeps a queen or princess company and helps her at court."},
+      {"term": "From life", "meaning": "Painted while looking at the real person or thing, rather than from memory or another picture."}
+    ],
+    "sources": "Wikipedia (The Chess Game (Sofonisba Anguissola); Sofonisba Anguissola)"
+  },
+  {
+    "day": 77,
+    "title": "Hans Holbein: two young men and a hidden skull",
+    "text": [
+      "Two well-dressed young men lean on a set of shelves in London in 1533. Everything about them says success. The fur is thick, the satin shines, and the floor alone must have cost a fortune. Then you notice something odd across the bottom of the picture, a long grey smear, as if somebody had dropped a baguette on the canvas. That smear is the most famous trick in the National Gallery in London, and we will come back to it.",
+      "The painter was Hans Holbein the Younger, born around 1497 in Augsburg, in Germany, and trained by his father. He made his name in the Swiss city of Basel, then went to England, where he became the King's Painter to Henry VIII. The picture most of us carry in our heads of Henry, wide as a barn door, goes back to Holbein. He also painted Anne of Cleves for Henry to look over as a possible bride. The king was disappointed when he met her, and the marriage was soon ended.",
+      "The man on the left is Jean de Dinteville, the French ambassador to Henry's court. On the right is his friend Georges de Selve, already a bishop. Both were still in their twenties. The shelves between them show off everything an educated person might care about. On top are instruments for studying the sky and telling the time. Below are a globe of the Earth, with Dinteville's own home marked on it, an arithmetic book, a hymn book, a case of flutes and a lute.",
+      "Look closely and the cheerful display has cracks in it. One of the lute's strings has snapped, an old sign of discord, and this was the time when the Christian church in Europe was breaking apart. One flute is missing from the case. Up in the top left corner, almost hidden behind the green curtain, is a small silver crucifix. And then there is the smear. Stand close to the wall at the right side of the painting, look along it, and it pulls itself together into a human skull.",
+      "Painters had long used skulls as a reminder that nobody lives forever, as we saw with Heda on day 5. Holbein's version makes you move your feet to get the message. From the front you see two men at the height of their powers. From the side, they blur, and the skull is all that is left. How to look: on a screen, tilt the picture away from you and look across it from the lower left or the right edge, with your eye close to the glass. If someone asks what you are doing, tell them it is culture."
+    ],
+    "painting": {
+      "title": "The Ambassadors",
+      "artist": "Hans Holbein the Younger",
+      "year": "1533",
+      "where": "National Gallery, London",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg/1280px-Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg",
+      "credit": "Wikimedia Commons, public domain"
+    },
+    "look_for": "The stretched skull along the floor, the broken string on the lute, the small silver crucifix in the very top left corner, and the patterned floor, based on one in Westminster Abbey.",
+    "words": [
+      {"term": "Anamorphosis", "meaning": "A picture stretched out of shape on purpose, so that it looks right only from one unusual angle."},
+      {"term": "Ambassador", "meaning": "A person sent to live in another country and speak there for his own government."}
+    ],
+    "sources": "Wikipedia (The Ambassadors (Holbein); Hans Holbein the Younger); National Gallery, London"
+  },
+  {
+    "day": 78,
+    "title": "John Singer Sargent: a birthday, and a garden at dusk",
+    "text": [
+      "John Singer Sargent was born on this day, 12 January, in 1856, in Florence, to American parents who had come to Europe and somehow never got around to going home. He learned to paint in Paris and became one of the most sought-after portrait painters of his age. For his birthday, though, let us leave the rich ladies in satin aside and go into an English garden, where two little girls are lighting paper lanterns as the day fades.",
+      "In 1884 Sargent had shown a portrait in Paris, known as Madame X, that caused a scandal. He moved to England, and in 1885 he joined a group of artist friends in the village of Broadway, in the Cotswolds. On a boating trip on the Thames he had seen Chinese lanterns hanging among trees and lilies, and he wanted to paint that. His models were Dolly and Polly Barnard, aged eleven and seven, the daughters of an illustrator. They had taken over from a five-year-old whose hair was too dark.",
+      "Then came the hard part. Sargent wanted the exact mauve light that comes just after sunset, and it lasts only a few minutes. So every evening from September to November 1885, everything was set up in advance, the girls took their places, and he painted furiously until the light was gone. As autumn went on the real flowers died, and artificial ones were brought in to replace them. He put the canvas away for the winter, started again the next summer, and finished in October 1886.",
+      "The title came from the refrain of a popular song: Carnation, Lily, Lily, Rose. When the painting was shown at the Royal Academy in 1887, the reviews were mixed. But it was bought for the nation that same year, the first of his works to go into a public museum, and you can see it today at Tate Britain in London. Sargent himself went on to about 900 oil paintings and more than 2,000 watercolours. He died in London in 1925.",
+      "Notice what he left out. There is no sky, no horizon and no house. The flowers and grass fill the canvas from edge to edge, so you feel you are standing in the garden too, up to your knees in it. How to look: find the light sources. The daylight is cool and bluish and comes from everywhere, while the lanterns glow warm and orange. See how the glow lands on Polly's face and fingers. Sargent has caught the few minutes when the two lights are evenly matched."
+    ],
+    "painting": {
+      "title": "Carnation, Lily, Lily, Rose",
+      "artist": "John Singer Sargent",
+      "year": "1885 to 1886",
+      "where": "Tate Britain, London",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/John_Singer_Sargent_-_Carnation%2C_Lily%2C_Lily%2C_Rose_-_Google_Art_Project.jpg/1280px-John_Singer_Sargent_-_Carnation%2C_Lily%2C_Lily%2C_Rose_-_Google_Art_Project.jpg",
+      "credit": "Wikimedia Commons, public domain"
+    },
+    "look_for": "The warm glow inside the paper lanterns, the tall white lilies above the girls, and the way there is no sky at all, only leaves, grass and flowers.",
+    "words": [
+      {"term": "Dusk", "meaning": "The short time after sunset when there is still some light in the sky."},
+      {"term": "Royal Academy", "meaning": "The London society of artists whose yearly show could make or break a painter's name."}
+    ],
+    "sources": "Wikipedia (Carnation, Lily, Lily, Rose; John Singer Sargent); Tate"
+  },
+  {
+    "day": 79,
+    "title": "A king from Ife: the head that changed people's minds",
+    "text": [
+      "In 1938 some men were digging the ground for a house in Ife, in what is now southwestern Nigeria, when they struck metal. By the time they were done, they had found a group of life-like human heads in brass and copper, 17 of them, along with half of a figure. They had been in the ground for centuries. One of the finest is now in the British Museum in London. He is looking straight ahead, perfectly calm, as if being dug up were a small interruption.",
+      "The head is 35 centimetres high, about three quarters of life size, and was probably made in the 1300s or early 1400s. Ife was then a powerful city, and for the Yoruba people it is the place where the world began. Nobody wrote down who the man was. The crown, with its beads, its rosette and its tall plume, now bent, suggests an Ooni, the ruler of Ife. That line of kings goes on to this day.",
+      "He was made by the lost wax method, which we met on day 64 with the plaque from Benin. The artist shapes the head in wax over a clay core, covers it in more clay, melts the wax out and pours metal in where it was. It is easy to describe and very hard to do, especially when the metal is this thin and the face this fine. Delicate lines run down the whole face, and only the lips are left smooth. Traces of red and black paint show that he was once more colourful.",
+      "Here is the uncomfortable part. When Europeans first came across art from Ife, some refused to believe that Africans had made it. A German explorer, Leo Frobenius, decided that there must once have been a lost Greek colony on the coast. The heads found in 1938 helped to put an end to such notions. This was an African tradition, the work of African artists, and it was the visitors' ideas that had to change.",
+      "The head left Nigeria with a newspaper editor and reached the British Museum in 1939. The loss of pieces like it helped bring in rules to keep such treasures in the country, and most of the others found with it are now in the museum in Ife itself. How to look: go slowly from the lips upward. The lines follow the curve of the cheek like contour lines on a map. Then notice the small holes along the lip and jaw. Something may once have been attached there, perhaps a beard or a veil of beads, but nobody can say for certain."
+    ],
+    "painting": {
+      "title": "Head of a ruler, from Ife (brass sculpture)",
+      "artist": "Unknown Yoruba artist",
+      "year": "probably 1300s to early 1400s",
+      "where": "British Museum, London",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Arte_yoruba%2C_nigeria%2C_testa_da_ife%2C_12-15mo_secolo.JPG",
+      "credit": "Wikimedia Commons, photo by Sailko, CC BY-SA 3.0"
+    },
+    "look_for": "The fine lines that run down the face and stop at the smooth lips, the beaded crown with its bent plume, and the rows of small holes around the mouth and jaw.",
+    "words": [
+      {"term": "Ooni", "meaning": "The title of the king of Ife, a sacred ruler of the Yoruba people."},
+      {"term": "Brass", "meaning": "A yellowish metal made by mixing copper with zinc. These heads are often called bronzes, but this one is really brass."}
+    ],
+    "sources": "Wikipedia (Bronze Head from Ife; Kingdom of Ife); Getty, Guidelines for the Technical Examination of Bronze Sculpture"
+  },
+  {
+    "day": 80,
+    "title": "The Terracotta Army: eight thousand men waiting underground",
+    "text": [
+      "On 29 March 1974 a few farmers near the city of Xi'an, in China, were digging a well. What came up was clearly not water. It was baked clay, in the shape of people. With their shovels they had struck one of the great finds of the century: an army of life-sized soldiers, buried for more than two thousand years to guard a dead emperor. As results go, it beats a well.",
+      "The emperor was Qin Shi Huang, the first to rule a united China. Work on his tomb began in 246 BC, when he was about thirteen and had just become king of his own state. That is early to be planning a funeral, but it gave the builders plenty of time. He was buried around 210 BC. The soldiers stand in pits about a kilometre and a half away. Experts estimate more than 8,000 men, 130 chariots and several hundred horses, and many are still in the ground.",
+      "How do you make 8,000 soldiers? With something surprisingly like a factory. Legs, arms, bodies and heads were made separately and then joined together. The faces started from a small number of moulds, at least ten, and then workers added clay by hand to give each man his own nose, moustache or frown. Each workshop had to put its name on its pieces, so that poor work could be traced. Quality control, it turns out, is a very old idea.",
+      "We think of them as brown, but they were painted in bright colours: red, green, blue, pink. When the pieces came out of the damp earth and met dry air, the paint could curl and flake off within minutes. That is one reason the archaeologists have gone slowly. The emperor's own tomb is still sealed. An ancient writer said it held rivers of flowing mercury, and tests of the soil above it have found unusually high amounts of mercury. Nobody is in a hurry to open that door.",
+      "In 1999 the diggers found something that lightens the mood: a pit of clay acrobats, dressed in little more than a loincloth, some lean and some very solid. Even in the afterlife an emperor likes a show. The site has been on the World Heritage list since 1987. How to look: first take in the rows, because the size of the thing is the point. Then choose one soldier and give him your full attention, his hair, his collar, his moustache. Somebody did the same with a lump of clay in his hands, more than 2,200 years ago."
+    ],
+    "painting": {
+      "title": "The Terracotta Army (clay sculptures), Pit 1",
+      "artist": "Unknown workshops of the Qin dynasty",
+      "year": "about 246 to 208 BC",
+      "where": "Near Xi'an, China",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/51714-Terracota-Army.jpg/1280px-51714-Terracota-Army.jpg",
+      "credit": "Wikimedia Commons, photo by xiquinhosilva, CC BY 2.0"
+    },
+    "look_for": "The soldiers standing in long earth trenches, the teams of four horses among them, and at the back, the figures still in pieces, waiting to be put together.",
+    "words": [
+      {"term": "Terracotta", "meaning": "Clay baked in a kiln without a shiny glaze, like a flowerpot. The word is Italian for baked earth."},
+      {"term": "Mould", "meaning": "A hollow form that clay is pressed into, so the same shape can be made many times."}
+    ],
+    "sources": "Wikipedia (Terracotta Army)"
+  },
+  {
+    "day": 81,
+    "title": "Yousuf Karsh: the photographer who took Churchill's cigar",
+    "text": [
+      "On 30 December 1941 Winston Churchill finished a rousing speech to Parliament in Ottawa and walked into the Speaker's Chamber. He had a cigar, as usual. Waiting for him, by arrangement with Prime Minister Mackenzie King, was a polite photographer of 33 named Yousuf Karsh, with his camera all set up. The whole session took about two minutes. What came out of it is one of the most widely printed portraits in history, and it exists because Karsh had the nerve to do something that generals would have thought twice about.",
+      "Karsh was no stranger to tight spots. He was born in 1908 in Mardin, in what is now Turkey, into an Armenian family, and lived through the years of the genocide against his people. At fifteen he sailed alone to Canada, landing in Halifax on the last day of 1923. An uncle in Sherbrooke, Quebec, who was a photographer, took him in. The boy learned the trade there and in Boston, and in 1932 he opened his own studio in Ottawa.",
+      "Back to the Speaker's Chamber. Karsh asked Churchill to put down the cigar, because the smoke would spoil the picture. The cigar stayed where it was. So Karsh stepped up, said, \"Forgive me, sir,\" and plucked the cigar from the great man's mouth. By the time he got back to his camera, Churchill was glaring at him like a bear whose lunch has been stolen. Karsh pressed the shutter. To the world, that scowl meant Britain would never give in. In truth it seems to have meant: give me back my cigar.",
+      "Afterwards Churchill told Karsh that he could even make a roaring lion stand still. That gave the picture its name, The Roaring Lion. In May 1945, as the war in Europe ended, it was on the cover of Life magazine, and in 2016 it appeared on the Bank of England's five-pound note. Karsh became the man to be photographed by. When a list was drawn up of the hundred most notable people of the century, he had photographed 51 of them. He died in 2002, aged 93, and is buried in Ottawa.",
+      "The story has a sequel worthy of a detective novel. A signed print of the lion hung in the Château Laurier. In 2022 a staff member noticed that something was off about the frame. The real print had been stolen months before, around New Year, and a fake hung in its place. Police traced it to a buyer in Genoa, Italy, who had no idea, and in November 2024 the lion was back on its wall. It is best to look the picture up, since the rights are protected. How to look: cover the lower half of the face with your hand, then the upper half, and see which one does the scowling."
+    ],
+    "painting": {
+      "title": "The Roaring Lion (photograph of Winston Churchill)",
+      "artist": "Yousuf Karsh",
+      "year": "1941",
+      "where": "Taken in Ottawa; a signed print hangs in the Château Laurier",
+      "image": "",
+      "credit": "",
+      "link": "https://www.google.com/search?tbm=isch&q=Yousuf+Karsh+Churchill+Roaring+Lion+1941",
+      "link_text": "See pictures of the photograph (Google Images)"
+    },
+    "look_for": "When you look it up, look for the scowl, the light on the face against the dark room, and the pages of his speech poking out of his left jacket pocket.",
+    "words": [
+      {"term": "Shutter", "meaning": "The part of a camera that opens for an instant to let the light in."},
+      {"term": "Print", "meaning": "A photograph on paper made from a negative. One negative can give many prints."}
+    ],
+    "sources": "Wikipedia (The Roaring Lion; Yousuf Karsh)"
+  },
+  {
+    "day": 82,
+    "title": "Giuseppe Arcimboldo: the emperor as a fruit salad",
+    "text": [
+      "Suppose you are the most powerful ruler in central Europe and you ask for news of your portrait. It arrives, and your nose is a pear. Your cheeks are apples, your eyelids are pea pods and your lips are a pair of cherries. Most emperors would call the guards. Rudolf II, by all accounts a man of unusual tastes, had employed this painter for years and knew exactly what he was getting. The picture was painted in 1591, and it is called Vertumnus.",
+      "Giuseppe Arcimboldo was born in Milan in 1527 and began by designing stained glass with his father. In 1562 he became court portrait painter to the Habsburg emperors, first in Vienna and later in Prague, and served three of them in a row. In 1563 he painted a set of the Four Seasons as human heads, each made of things that grow at that time of year. Another head, the Librarian, is built entirely of books. The court loved a clever puzzle, and he kept them coming.",
+      "He went home to Milan in 1587, but this gift was sent back to Prague, along with a poem by a friend to explain the joke. It was more than a joke. Vertumnus was the Roman god of the seasons and of change, who could take any shape he liked. By building Rudolf out of fruits and flowers from every season at once, Arcimboldo was telling him that he ruled over the whole year. It must be the only flattery ever delivered in the form of squash.",
+      "The painting had a rough journey. In 1648, near the end of the Thirty Years' War, Swedish soldiers looted the castle in Prague, and the emperor went north with the baggage, listed simply as a face of fruit. He ended up in Skokloster Castle, near Stockholm, where he was recognized again in 1845. For a long time people thought such pictures merely odd. Then the Surrealists came along in the 20th century, saw a kindred spirit, and Arcimboldo was back in fashion.",
+      "What makes it work is that the vegetables are painted honestly. Each pod and grape is as careful as in a proper still life, and nothing is bent out of shape to help the face along. How to look: stand well back, or make the picture very small, and you see a stout, rather pleased gentleman. Now come close, and he falls apart into a market stall. See how many plants you can name. The ear is a corn cob, and corn was an import from the Americas, so even his ear was showing off."
+    ],
+    "painting": {
+      "title": "Vertumnus",
+      "artist": "Giuseppe Arcimboldo",
+      "year": "1591",
+      "where": "Skokloster Castle, Sweden",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Vertumnus_%C3%A5rstidernas_gud_m%C3%A5lad_av_Giuseppe_Arcimboldo_1591_-_Skoklosters_slott_-_91503.jpg/1280px-Vertumnus_%C3%A5rstidernas_gud_m%C3%A5lad_av_Giuseppe_Arcimboldo_1591_-_Skoklosters_slott_-_91503.jpg",
+      "credit": "Wikimedia Commons, public domain"
+    },
+    "look_for": "The pear nose, the cherry lips, the prickly chestnut husks of the beard, the fig hanging as an earring, and the sash of flowers across the pumpkin chest.",
+    "words": [
+      {"term": "Vertumnus", "meaning": "The Roman god of the seasons, gardens and change."},
+      {"term": "Court painter", "meaning": "An artist paid by a king or emperor to work for the palace, on portraits, parties and whatever else was wanted."}
+    ],
+    "sources": "Wikipedia (Vertumnus (Arcimboldo); Giuseppe Arcimboldo); Skokloster Castle"
+  },
+  {
+    "day": 83,
+    "title": "Judith Leyster: the painter who vanished for two centuries",
+    "text": [
+      "She has turned in her chair as if we had just walked in. Her elbow is on the chair back, her lips are a little open, and in a moment she is going to say something. On the easel is a laughing fiddler, not quite finished. This is Judith Leyster of Haarlem, in the Netherlands, who painted herself around 1630, when she was barely past twenty. For about two hundred years after her death, almost nobody knew her name.",
+      "She was born in 1609. Her father was a cloth maker who turned to brewing, and the brewery was called the Leistar, the lodestar, the star that sailors steer by. The family took its name from it, and Judith signed her paintings with a neat little pun: her initials, JL, with a star attached. In 1633 she was admitted to the painters' guild in Haarlem, which was rare for a woman. That meant that she could run her own workshop and take pupils.",
+      "She also knew how to stand up for herself. When one of her pupils left for the workshop of Frans Hals, one of the biggest names in town, without the guild's leave, Leyster took him to task over it. The pupil's mother had to pay her four guilders, half of what she had asked. Hals paid a fine of three guilders and kept the pupil. Then Leyster herself was fined, for not having registered the pupil in the first place. Everybody ended up a little out of pocket, which is how you can tell it was a proper legal settlement.",
+      "In 1636 she married another painter, Jan Miense Molenaer. They had five children, of whom two lived to grow up, and far fewer pictures of hers are known from the years after. She died in 1660, and her work was sold under the names of Hals or her husband. Then, in 1893, a painting said to be by Hals was found to have her initials and star hiding under a false signature. An art historian named Hofstede de Groot wrote about her, and Judith Leyster came back to life.",
+      "The self-portrait now hangs in the National Gallery of Art in Washington. It is partly an advertisement. She wears her best clothes, and a lace collar the size of a serving platter, which no sensible person would wear near wet oil paint. X-rays show that the picture on the easel was first a girl's face. She changed it to the merry fiddler, the kind of picture she was selling. How to look: count the brushes. She is holding about eighteen of them, and it reads like a boast: I can do this all day."
+    ],
+    "painting": {
+      "title": "Self-Portrait",
+      "artist": "Judith Leyster",
+      "year": "about 1630",
+      "where": "National Gallery of Art, Washington",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Self-portrait_by_Judith_Leyster.jpg/1280px-Self-portrait_by_Judith_Leyster.jpg",
+      "credit": "Wikimedia Commons, public domain"
+    },
+    "look_for": "The half-open lips, the enormous lace collar, the bunch of brushes in her left hand, and the blue fiddler on the easel, who looks as cheerful as she does.",
+    "words": [
+      {"term": "Guild", "meaning": "A society of craftspeople in a town that set the rules for who could work, sell and teach."},
+      {"term": "Monogram", "meaning": "Initials joined together into one small design, used as a signature."}
+    ],
+    "sources": "Wikipedia (Self-Portrait by Judith Leyster; Judith Leyster)"
+  },
+  {
+    "day": 84,
+    "title": "Edward Hopper: four people in an all-night diner",
+    "text": [
+      "It is late, and the street is empty. The only light comes from a diner on the corner, where a man in a white cap is working behind the counter. A man and a woman sit side by side, not talking. Another man sits by himself with his back to us. That is all that happens in Nighthawks, and it may be the most famous American painting of its century. Edward Hopper finished it on 21 January 1942, eighty-five years ago this week.",
+      "Hopper was born in 1882 in Nyack, New York, and success took its time. He earned his living for years by drawing for magazines and advertisements, which he disliked. He sold his first painting at the age of 31, and then waited about ten more years for his career to get going. He was a quiet man who painted slowly and hated explaining himself. The whole answer, he once said, was there on the canvas. Interviewers must have dreaded him.",
+      "His wife made up for some of the silence. Josephine Nivison, known as Jo, was a painter too. They were married in 1924, and she managed his business, kept careful notes about his pictures and posed for nearly all the women in them. For Nighthawks she was the woman at the counter, and Hopper used mirrors to pose for the men himself. So the lonely crowd in the diner is really just the two of them, at home, working for about six weeks.",
+      "People have hunted through New York for the real diner ever since, and nobody has found it. Hopper said it was suggested by a restaurant on Greenwich Avenue, and that he had simplified the scene a great deal and made the restaurant bigger. Within months the Art Institute of Chicago had bought the painting for 3,000 US dollars, and it hangs there still. Hopper later said that, without meaning to, he was probably painting the loneliness of a large city.",
+      "It has been copied and joked about ever since. One well-known version puts film stars on the stools, and even Banksy has had a go. The film Blade Runner borrowed its mood. It is still under copyright, so please look it up. How to look: try to find the way in. There is no street door to be seen, only that great curve of glass, with a door at the back that seems to lead to the kitchen. We can look in, but we cannot join them. Then notice how the light from inside spills out and turns the empty sidewalk green."
+    ],
+    "painting": {
+      "title": "Nighthawks",
+      "artist": "Edward Hopper",
+      "year": "1942",
+      "where": "Art Institute of Chicago",
+      "image": "",
+      "credit": "",
+      "link": "https://www.google.com/search?tbm=isch&q=Edward+Hopper+Nighthawks+1942",
+      "link_text": "See pictures of the painting (Google Images)"
+    },
+    "look_for": "When you look it up, look for the big curved window with no street door, the two metal coffee urns, the hands of the couple that almost touch, and the dark, empty shops across the street.",
+    "words": [
+      {"term": "Nighthawk", "meaning": "A bird that hunts in the evening, and also a name for a person who stays up late."},
+      {"term": "Realism", "meaning": "Art that shows ordinary people and places much as they are."}
+    ],
+    "sources": "Wikipedia (Nighthawks (Hopper); Edward Hopper)"
+  },
+  {
+    "day": 85,
+    "title": "Sesshū: winter in a few strokes of black ink",
+    "text": [
+      "If you like your winters cold, silent and drawn by a genius, this is your day. The picture is small, less than fifty centimetres high, and there is no colour in it except a red seal. A tiny man in a wide hat plods up a path toward some temple roofs. Around him are rocks, bare trees and snow, all done with a brush and black ink. The artist was a Japanese monk named Sesshū, who painted it in the 1470s or so.",
+      "He was born in 1420 and sent as a boy to a Zen temple. A favourite story says that he neglected his prayers to draw, so he was tied to a post as a punishment. After a few hours there was a mouse on the floor beside him, which he had drawn with his own tears for ink. It was so lifelike, the story goes, that it got up and chewed through the ropes. We can file that one under legend, and enjoy it all the same.",
+      "He went on to a large temple in Kyoto, where one of the best ink painters of the day is said to have taught him. Then, in 1467, he got the chance of a lifetime and travelled to China with a trading mission. He stayed two or three years, looked at famous paintings and, more important to him, at the real mountains. When he came home he had a style of his own: strong, angular and a little rough, as if the brush had been in a hurry and still got everything right.",
+      "Now look at the top of Winter Landscape. A thick black line drops straight down through the middle of the picture, cracks like lightning, and then simply stops in empty air. It is the edge of a great cliff, and the rest of the cliff is not there. Mist, perhaps, or snow. Sesshū gives you one line and lets you build the mountain yourself. Many people have remarked how modern it looks, and it was done before Columbus set sail.",
+      "Japan ranks its greatest works of art as National Treasures. Sesshū has six of them, more than any other artist, and this is one. It belongs to the Tokyo National Museum, along with its partner, an autumn scene. In his late sixties he painted a scroll of the four seasons that is about sixteen metres long, so do not let anybody tell you that good work stops at sixty-five. How to look: start with the little traveller near the bottom and walk with him. The path bends, the rocks crowd in, and only then do you look up and meet the cliff."
+    ],
+    "painting": {
+      "title": "Winter Landscape",
+      "artist": "Sesshū Tōyō",
+      "year": "about the 1470s",
+      "where": "Tokyo National Museum",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/SesshuShuutouTou.jpg/960px-SesshuShuutouTou.jpg",
+      "credit": "Wikimedia Commons, public domain"
+    },
+    "look_for": "The bold black line of the cliff that breaks off in empty air, the temple roofs at the left, the tiny traveller in a hat on the path below, and the boat at the lower right.",
+    "words": [
+      {"term": "Ink painting", "meaning": "Painting with black ink and water on paper or silk, where one brush gives everything from deep black to pale grey."},
+      {"term": "National Treasure", "meaning": "The highest rank Japan gives to a work of art or a building, protected by law."}
+    ],
+    "sources": "Wikipedia (Sesshū Tōyō); Nippon.com; The History of Art"
+  },
+  {
+    "day": 86,
+    "title": "Rosa Bonheur: the horse fair, and permission to wear trousers",
+    "text": [
+      "Twice a week for more than a year, a small figure in men's clothes stood in the mud at the Paris horse market, sketching. The dealers paid no attention, which was the idea. Under the disguise was Rosa Bonheur, a painter of about thirty, and in her papers was a permit from the police. A woman in Paris at that time needed official permission to go about in men's clothing. She said that it was simply practical, and that it kept the men from bothering her.",
+      "She was born in Bordeaux in 1822. Her father was a painter who belonged to a group that believed in educating women the same as men, and he taught her himself. She loved animals above all else. To learn how they were made, she studied them at farms and markets, and went to the veterinary school to take them apart, which is a level of homework few of us would volunteer for. By her late twenties she was already well known.",
+      "The Horse Fair made her famous. It is about two and a half metres high and five metres wide, so the horses are close to life size, and there is a great deal of horse. Most are Percherons, the heavy breed that did the hauling before trucks. When the picture was shown at the Paris Salon of 1853 it caused a sensation. A dealer bought it for 40,000 francs and took it on tour in Britain, where Queen Victoria asked for a private look.",
+      "In 1887 Cornelius Vanderbilt II bought it for 53,000 US dollars and gave it to the Metropolitan Museum in New York. With her earnings Bonheur had bought a château near the forest of Fontainebleau. She lived there with Nathalie Micas, her companion of more than forty years. In 1865 the Empress Eugénie gave her the Legion of Honour, and she was the first woman artist to receive it. When Buffalo Bill brought his show to Paris in 1889, she went to sketch the animals and painted the man himself on horseback. She died in 1899.",
+      "In the picture the grooms are trotting the horses out for the buyers, and things are slightly out of hand. The dome in the distance at the left belongs to a hospital, the Salpêtrière. How to look: follow the parade from left to right. It swings around in a curve toward you and then away again. In the middle a black horse and a white one rear up side by side. Look at the arms of the men holding on, and then at the necks of the horses, and decide who is really in charge."
+    ],
+    "painting": {
+      "title": "The Horse Fair",
+      "artist": "Rosa Bonheur",
+      "year": "1852 to 1855",
+      "where": "Metropolitan Museum of Art, New York",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Rosa_Bonheur%2C_The_Horse_Fair%2C_1852%E2%80%9355.jpg/1280px-Rosa_Bonheur%2C_The_Horse_Fair%2C_1852%E2%80%9355.jpg",
+      "credit": "Wikimedia Commons, public domain"
+    },
+    "look_for": "The black and the white horse rearing in the middle, the big dappled greys, the dust under the hooves, and the pale dome among the trees at the left.",
+    "words": [
+      {"term": "Percheron", "meaning": "A strong breed of draft horse from the Perche region in France, often grey or black."},
+      {"term": "Legion of Honour", "meaning": "France's highest award, founded by Napoleon."}
+    ],
+    "sources": "Wikipedia (The Horse Fair; Rosa Bonheur; Percheron); National Gallery, London"
+  },
+  {
+    "day": 87,
+    "title": "Maud Lewis: the smallest gallery in Nova Scotia",
+    "text": [
+      "If you drove the highway near Digby, Nova Scotia, in the 1950s, you might have passed a tiny house with a sign outside that offered paintings for sale. It had no running water and no electricity. It did have flowers, leaves and bright colours painted on nearly everything that held still: the door, the walls, the stairs, the bread box, the stove. The woman who lived there was Maud Lewis, and for a few dollars you could take home a picture that would be worth a small fortune today.",
+      "She was born near Yarmouth, most likely in 1903. She came into the world with physical differences, and as she grew, arthritis twisted her hands and made it hard to move. As a girl she painted Christmas cards with her mother, and they sold them for a few cents each. In 1938 she married Everett Lewis, who sold fish from door to door, and moved into his little house at Marshalltown. Housework was hard for her, so Everett did much of it, and Maud painted.",
+      "She worked with what there was. Her surfaces were wallboard, Masonite and even cookie sheets, and Everett bought her first set of oil paints. She used the colour straight from the tube, hardly mixing at all, which is why her pictures ring like bells. Her subjects were the things she knew: oxen in harness, cats, deer, sleighs and fishing boats, over and over. She was not fussy about facts. In a Lewis picture there may be snow on the ground and red autumn leaves on the trees, and nobody complains.",
+      "In the late 1940s her paintings went for two or three dollars. In the mid-1960s a magazine article and a CBC television program made her known across Canada, and even the White House ordered two. The attention brought more orders than her hands could manage. She died in 1970. Then the prices began to climb. In 1973 her painting of a black truck was traded for a grilled cheese sandwich. In 2022 the same painting sold for 350,000 dollars, which would buy a very large number of sandwiches, even at today's prices.",
+      "After Everett died in 1979 the little house began to fall apart. People in the Digby area worked to save it, the province bought it in 1984, and after careful repairs the whole house was put on display inside the Art Gallery of Nova Scotia in Halifax. It is a house you visit indoors. Her work is still under copyright, so please look it up. How to look: try to find anything gloomy in one of her pictures. It is hard work. Think of the room where it was made, and then look at the colours again."
+    ],
+    "painting": {
+      "title": "The Painted House",
+      "artist": "Maud Lewis",
+      "year": "1938 to 1970",
+      "where": "Art Gallery of Nova Scotia, Halifax",
+      "image": "",
+      "credit": "",
+      "link": "https://www.google.com/search?tbm=isch&q=Maud+Lewis+painted+house+Art+Gallery+of+Nova+Scotia",
+      "link_text": "See pictures of the painted house (Google Images)"
+    },
+    "look_for": "When you look it up, look for the front door covered in painted decoration, the stove and stairs inside, and then a few of her cats and oxen, with their big, soft eyes.",
+    "words": [
+      {"term": "Folk art", "meaning": "Art by people who taught themselves, usually about the everyday life around them."},
+      {"term": "Masonite", "meaning": "A brand of thin, hard board made from pressed wood fibres."}
+    ],
+    "sources": "Wikipedia (Maud Lewis); The Canadian Encyclopedia; Art Gallery of Nova Scotia"
+  },
+  {
+    "day": 88,
+    "title": "Charles and Isabella Edenshaw: she wove it, he painted it",
+    "text": [
+      "On the islands of Haida Gwaii, off our own north coast, rain is a way of life, and a good hat matters. The one in today's picture is woven, very finely, from the roots of the spruce tree. It is also a work of art made by two people. Isabella Edenshaw wove it, and her husband Charles painted it. It dates from the late 1800s and is now in the Seattle Art Museum.",
+      "Charles Edenshaw was born around 1839 at Skidegate and grew up to be a chief of the Eagle people. He is said to have begun carving at about fourteen, and he worked in wood, silver, gold and argillite, the soft black stone found on Haida Gwaii. Isabella, of the Raven side, had lost her parents to smallpox, the disease that killed a terrible number of the Haida in those years. The two were married around 1873.",
+      "Everything about their work was a partnership. Isabella travelled up the beach with her daughter to gather the spruce roots, a job to be done before the weaving could even start, and every summer the family moved to the mainland, where she worked in a cannery. When a hat was woven, Charles painted an animal design around it, here in black with touches of red. They sold their work to visitors and collectors, and through a store at the mouth of the Skeena River. In 1902 one collector called him the best carver still living.",
+      "These were hard times for the Haida. The population had collapsed, and the government had outlawed the potlatch, the great ceremony at which chiefs took their names and gave away their wealth. Charles and Isabella kept the art alive by going on making it. Charles died in 1920 and Isabella in 1926. In 1927 his work was shown as fine art at the National Gallery in Ottawa, in the same exhibition as the paintings of Emily Carr, whom we met on day 25.",
+      "And it carried on. Their daughter Florence Davidson became a well-known artist in her own right. Their great-grandson Robert Davidson is one of the leading Haida artists. Bill Reid, from day 73, was a relation too, and found inspiration in Charles's work all his life. How to look: start with the eye, a large black oval, and find the jaw with its sharp teeth. The animal is wrapped right around the hat, so no single photo shows all of him. Then look at the rim, where the pattern is woven in with no paint at all. That part is Isabella's alone."
+    ],
+    "painting": {
+      "title": "Painted hat of woven spruce root",
+      "artist": "Isabella Edenshaw (weaver) and Charles Edenshaw (painter), Haida",
+      "year": "late 1800s",
+      "where": "Seattle Art Museum",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Haida_hat_c._1895_01.jpg/1280px-Haida_hat_c._1895_01.jpg",
+      "credit": "Wikimedia Commons, photo by Joe Mabel, CC BY-SA 3.0"
+    },
+    "look_for": "The big black eye, the jaw with its row of pointed teeth, the small touches of red, and the zigzag and diamond pattern woven into the brim.",
+    "words": [
+      {"term": "Argillite", "meaning": "A soft black stone from Haida Gwaii that Haida artists carve and polish."},
+      {"term": "Crest", "meaning": "An animal or being that belongs to a family and shows who its members are."}
+    ],
+    "sources": "Dictionary of Canadian Biography (Charles Edenshaw); Wikipedia (Charles Edenshaw; Isabella Edenshaw); Wikimedia Commons"
+  },
+  {
+    "day": 89,
+    "title": "The moai of Easter Island: fifteen giants in a row",
+    "text": [
+      "Easter Island is one of the loneliest inhabited places in the world, a speck in the Pacific more than three thousand kilometres from the coast of Chile, the country it belongs to. The people who settled it call it Rapa Nui. On this small island, with no machines of any kind, they carved hundreds of enormous stone figures. More than 900 of these moai are known, and nearly half never left the quarry. Somebody was thinking big.",
+      "Most were carved between about 1250 and 1500, out of the soft volcanic rock of an old crater called Rano Raraku. The average moai stands about four metres tall and weighs around twelve and a half tonnes. They are thought to show honoured ancestors, and once in place, they stood on stone platforms. Most of them face inland, toward the villages, with their backs to the sea. They were there to watch over the living, and it cannot have been easy to misbehave.",
+      "How were they moved? Island tradition says that they walked, and two researchers took the idea seriously. They found that a team with ropes can rock an upright statue from side to side so that it shuffles forward, much as you would walk a refrigerator across a kitchen floor. Others think that the statues lay on wooden sledges. Then, in 1979, came another surprise: the empty eye sockets had once held eyes of white coral. With their eyes in, the moai would have stared.",
+      "By 1868 every standing statue on the island had been toppled, and trouble had come from outside as well. In the 1860s slave raiders from Peru carried off about half of the population. At Ahu Tongariki, the largest platform, worse was to come. In 1960 an enormous earthquake in Chile sent a tsunami across the ocean, and the wave washed the fallen statues inland like driftwood, although one of them weighs 86 tonnes.",
+      "In the 1990s the archaeologists Claudio Cristino and Patricia Vargas put all fifteen of them back on their platform. A Japanese crane maker provided the crane, and the job took five years. Easter Island's park has been a World Heritage Site since 1995. How to look: at first they seem alike, and then they do not. Compare their heights, their chins and the length of their ears. Only one is wearing a topknot of red stone, second from the right, and he has the air of the one guest who read the invitation."
+    ],
+    "painting": {
+      "title": "Moai at Ahu Tongariki (stone sculptures)",
+      "artist": "Unknown Rapa Nui carvers",
+      "year": "about 1250 to 1500",
+      "where": "Easter Island (Rapa Nui), Chile",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Guardianes_de_Ahu_Tongariki.jpg/1280px-Guardianes_de_Ahu_Tongariki.jpg",
+      "credit": "Wikimedia Commons, photo by Rodrigo Toledo, CC BY-SA 3.0"
+    },
+    "look_for": "The red stone topknot on the second statue from the right, the tallest one, fifth from the right, and the long ears and deep, empty eye sockets.",
+    "words": [
+      {"term": "Moai", "meaning": "The Rapa Nui name for the great stone figures. It is the same for one or for many."},
+      {"term": "Ahu", "meaning": "The stone platform on which the statues stand."}
+    ],
+    "sources": "Wikipedia (Moai; Ahu Tongariki)"
+  },
+  {
+    "day": 90,
+    "title": "El Greco: a funeral with two very important guests",
+    "text": [
+      "In the Spanish city of Toledo there is a small church called Santo Tomé, and in it hangs a painting nearly five metres high that people cross oceans to see. It has hung in that church ever since it was painted, which is rare for a picture so famous. It shows a funeral. In the lower half, solemn gentlemen in black stand around a dead knight. In the upper half, heaven has opened up like a theatre curtain, and it is much busier up there.",
+      "The painter was born on the Greek island of Crete in 1541, and his name was Doménikos Theotokópoulos. You can see why the Spaniards settled for El Greco, the Greek. He began as a painter of icons, moved to Venice and then to Rome. There he is said to have remarked that Michelangelo was a good man who did not know how to paint, which was not the way to make friends in Rome. By 1577 he was in Toledo. King Philip II did not care for his work, but the city did, and he stayed for life.",
+      "The story in the picture was already old. In 1323 a generous local lord, Gonzalo Ruiz, died and was to be buried in Santo Tomé. According to the legend, two saints came down from heaven, the young Saint Stephen and the old, bearded Saint Augustine, and laid him in the tomb with their own hands. In 1586 the parish priest hired El Greco to paint the scene. When the time came to pay, there was a long quarrel about the price, and the painter ended up with the lower figure.",
+      "The mourners are the gentlemen of Toledo as they looked in 1586, more than 250 years after the funeral, so everybody could play the game of spotting the neighbours. The boy at the front, pointing, is the painter's own son, Jorge Manuel. The handkerchief in his pocket carries El Greco's signature and the boy's year of birth. The man looking straight out at us from the back row is thought to be El Greco himself. Even King Philip has a place in heaven, although he was very much alive at the time.",
+      "After El Greco died in 1614 he was largely forgotten, and for a long time his stretched figures were thought peculiar. Artists around 1900 looked again and found him thrilling, Picasso among them. How to look: compare the two halves. Below, everything is solid, and you can almost feel the weight of the gold cloth and see a face reflected in the armour. Above, bodies stretch like flames and nothing weighs anything at all. In the middle an angel carries up something small and misty. It is the count's soul, and it looks like a newborn baby."
+    ],
+    "painting": {
+      "title": "The Burial of the Count of Orgaz",
+      "artist": "El Greco (Doménikos Theotokópoulos)",
+      "year": "1586 to 1588",
+      "where": "Church of Santo Tomé, Toledo, Spain",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/El_Greco_-_The_Burial_of_the_Count_of_Orgaz.JPG/960px-El_Greco_-_The_Burial_of_the_Count_of_Orgaz.JPG",
+      "credit": "Wikimedia Commons, public domain"
+    },
+    "look_for": "The two saints in gold robes lowering the knight, the boy at the lower left who points at the scene, the row of white ruffs, and the angel in the middle carrying the soul upward.",
+    "words": [
+      {"term": "Icon", "meaning": "A holy picture made for prayer, especially in the Eastern Orthodox church."},
+      {"term": "Ruff", "meaning": "A stiff, pleated collar worn all around the neck in the 1500s and early 1600s."}
+    ],
+    "sources": "Wikipedia (The Burial of the Count of Orgaz; El Greco)"
+  },
+  {
+    "day": 91,
+    "title": "Henry Raeburn: the minister on ice",
+    "text": [
+      "Tonight is Burns Night, when Scots and their friends everywhere sit down to haggis in honour of the poet Robert Burns, born on 25 January 1759. So we should have a Scottish picture, and there is only one choice. A minister of the church, dressed in black from hat to stockings, glides across a frozen loch on one foot with his arms folded. He could be thinking about Sunday's sermon. He is also plainly having a wonderful time, although nobody will ever get him to admit it.",
+      "He is the Reverend Robert Walker, minister of the Canongate church in Edinburgh. He was a keen member of the Edinburgh Skating Club, which met on Duddingston Loch, just outside the city. When he was a boy his father had been minister of the Scots church in Rotterdam, so he most likely learned to skate on the canals of Holland, the same kind of ice we saw with Avercamp on day 56. He also belonged to the royal archers. This was a clergyman with hobbies.",
+      "The painting dates from about 1795 and is given to Henry Raeburn, who was born in Edinburgh in 1756, lost his parents young and was apprenticed to a goldsmith at fifteen. He taught himself to paint and became Scotland's leading portrait painter, and in 1822 King George IV made him a knight. Sir Walter Scott sat for him. His usual pictures are big, bold and dark. The skater is small, neat and light, only 76 centimetres high.",
+      "That difference has caused some trouble. In 2005 a museum curator suggested that the real painter was a Frenchman, Henri-Pierre Danloux, who was in Edinburgh in the 1790s. Scottish feelings ran high. Today the gallery and most others still give it to Raeburn. Odder still is how long it took anybody to notice the picture at all. The family sold it in 1926 for 700 pounds. The National Gallery of Scotland bought it in 1949 for just 525. Now it is on mugs, scarves and postcards, and may be the best-known painting in the country.",
+      "How to look: start with the outline. One black shape against pink and grey mist, and you know exactly how fast he is going. Then get close to the ice, where fine scratches show the curves he and others have cut. Look at the pink ribbons that tie on his skates, the only frivolous thing about him. And study the edge of his hat. You can just make out the ghost of an earlier hat, where the painter changed his mind. Two hundred years later, the first try is coming through."
+    ],
+    "painting": {
+      "title": "The Reverend Robert Walker Skating on Duddingston Loch (The Skating Minister)",
+      "artist": "Henry Raeburn",
+      "year": "about 1795",
+      "where": "National Gallery of Scotland, Edinburgh",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Reverend_Robert_Walker_%281755_-_1808%29_Skating_on_Duddingston_Loch.jpg/960px-Reverend_Robert_Walker_%281755_-_1808%29_Skating_on_Duddingston_Loch.jpg",
+      "credit": "Wikimedia Commons, public domain"
+    },
+    "look_for": "The folded arms, the pink ribbons on the skates, the fine scratches in the ice, and the faint ghost of an earlier hat around the brim.",
+    "words": [
+      {"term": "Loch", "meaning": "The Scottish word for a lake."},
+      {"term": "Attribution", "meaning": "The experts' best judgment about who made a work of art when there is no signature or paper to prove it."}
+    ],
+    "sources": "Wikipedia (The Skating Minister; Robert Walker (minister); Henry Raeburn; Burns supper); The Arts Desk"
+  },
+  {
+    "day": 92,
+    "title": "Frida Kahlo: two of her, holding hands",
+    "text": [
+      "Two women sit on a bench under a stormy sky, holding hands. They have the same face, the same famous eyebrows and the same steady stare. One wears a white European dress with a high lace collar. The other wears the bright clothes of the Tehuana women of southern Mexico. Both are Frida Kahlo, who painted this in 1939, and both have their hearts showing on the outside. It is a strong picture. She never did believe in small talk.",
+      "She was born in 1907 in Coyoacán, now part of Mexico City. Her father was German and her mother was Mexican. At six she had polio. At eighteen she was riding a bus that was hit by a streetcar, and her injuries were terrible. She had planned to be a doctor. Instead she spent months in bed, and her family had an easel made that she could use lying down. She painted what was in front of her, and very often that was herself.",
+      "In 1929 she married Diego Rivera, the most famous painter in Mexico. It was a stormy business. They divorced in 1939, the year of this painting, and married each other again a year later. The Frida in Mexican dress holds a tiny portrait of Diego, and her heart is whole. The heart of the other Frida has been cut open. A long blood vessel joins the two hearts, and the Frida in white is trying to stop the bleeding with a pair of surgical clamps. She does not entirely succeed.",
+      "Many people see the two halves of her family in the picture, or the wife that Diego loved and the one he left. Frida herself linked it to a childhood memory, an imaginary friend. In 1939 the Louvre bought one of her pictures, its first by a Mexican artist of the 20th century. At her first big solo show in Mexico, in 1953, her doctors had told her to stay in bed. So she sent the bed ahead, arrived by ambulance, and enjoyed the party lying down.",
+      "She died the next year, aged only 47. Her family home, the Blue House, is now a museum, and The Two Fridas is in the Museum of Modern Art in Mexico City. It is far bigger than most of her work, about 1.7 metres each way. It is still under copyright, so please look it up. How to look: begin with the hands. Everything else in the picture is hurt or stormy, but the two hold on to each other quite firmly. Then follow the thin red line from the little portrait all the way to the clamps."
+    ],
+    "painting": {
+      "title": "The Two Fridas",
+      "artist": "Frida Kahlo",
+      "year": "1939",
+      "where": "Museo de Arte Moderno, Mexico City",
+      "image": "",
+      "credit": "",
+      "link": "https://www.google.com/search?tbm=isch&q=Frida+Kahlo+The+Two+Fridas+1939",
+      "link_text": "See pictures of the painting (Google Images)"
+    },
+    "look_for": "When you look it up, look for the joined hands, the tiny portrait of Diego Rivera, the blood vessel that runs from one heart to the other, and the restless grey clouds behind.",
+    "words": [
+      {"term": "Tehuana", "meaning": "A woman of the Tehuantepec region in southern Mexico, known for its embroidered blouses and long, full skirts."},
+      {"term": "Self-portrait", "meaning": "A picture an artist makes of herself or himself."}
+    ],
+    "sources": "Wikipedia (The Two Fridas; Frida Kahlo)"
+  },
+  {
+    "day": 93,
+    "title": "Charlotte Salomon: a whole life in 769 pictures",
+    "text": [
+      "On 27 January 1945 the camp at Auschwitz was freed, and the world keeps this date as International Holocaust Remembrance Day. So today we meet a young painter who did not live to see it. Her name was Charlotte Salomon. In about two years, as a refugee in the south of France, she painted her life story in hundreds of sheets of gouache, with words and even suggested music. She called it Life? or Theatre?",
+      "She was born in Berlin in 1917. Her father was a doctor, and her stepmother was a well-known singer. She lost her mother at eight, and the family told her that it had been the flu. As a Jewish girl she was bullied out of high school when the Nazis came to power. She did get into the art academy, one of very few Jewish students there, but had to leave in 1938. The next year her parents sent her to her grandparents, near Nice, where she was supposed to be safe.",
+      "There she learned what the family had kept from her: her mother had taken her own life, and so had others in the family. Charlotte felt that she had to choose between the same end and doing something wildly, extravagantly unusual. She chose to paint. She made well over a thousand sheets, and picked and numbered 769 of them. Some tell the story almost like a comic strip, some like scenes from a film, and about two hundred came with a see-through sheet to lay over them that carried the words.",
+      "When it was done, she gave the whole lot to a village doctor she trusted, and told him, \"It's my whole life.\" In 1943 she married Alexander Nagler, another refugee. That autumn the two were arrested and sent to Auschwitz. She was 26, and expecting a baby, and was most likely killed on the day she arrived. After the war the paintings reached her father and stepmother, who had survived in hiding in the Netherlands. In 1971 they gave them to the Jewish Museum in Amsterdam, which looks after them now.",
+      "Please look up the last picture of the story. A young woman in a green bathing suit kneels by the blue sea, with a brush in her hand, and starts to paint. Across her back are the words Leben oder Theater, Life or Theatre. How to look: see how fast it is. The brush strokes run like handwriting, and white paper shows through at the edges. It is the end of the book, and what it shows is the moment when she begins it."
+    ],
+    "painting": {
+      "title": "Life? or Theatre?, the final page",
+      "artist": "Charlotte Salomon",
+      "year": "about 1940 to 1942",
+      "where": "Jewish Museum, Amsterdam",
+      "image": "",
+      "credit": "",
+      "link": "https://www.google.com/search?tbm=isch&q=Charlotte+Salomon+Leben+oder+Theater+final+page",
+      "link_text": "See pictures of the painting (Google Images)"
+    },
+    "look_for": "When you look it up, look for the title written across her back, the thick dark outlines, the quick strokes of blue sea with bare paper showing, and the drawing board on her knee with nothing on it yet.",
+    "words": [
+      {"term": "Gouache", "meaning": "Water-based paint that covers solidly, so light colours can go over dark ones. It is the grown-up cousin of poster paint."},
+      {"term": "Refugee", "meaning": "A person who has had to flee from home to another country to be safe."}
+    ],
+    "sources": "Jewish Museum, Amsterdam (Meet Charlotte Salomon); Wikipedia (Charlotte Salomon; International Holocaust Remembrance Day); Wikimedia Commons"
+  },
+  {
+    "day": 94,
+    "title": "Norval Morrisseau: a gift to the people of Canada",
+    "text": [
+      "Imagine painting something nearly four metres high and six metres wide, bright enough to stop traffic, and then giving it away to the whole country. That is what Norval Morrisseau did in 1983. The painting is called Androgyny, and he wrote to the Prime Minister to say that it was for the people of Canada. For years it hung in a government building, where one hopes it did something for the mood of the staff. We heard his name on day 74, with Daphne Odjig, and now he gets a day to himself.",
+      "Morrisseau was Anishinaabe, born in 1932, and he grew up near Beardmore in northern Ontario with his grandparents. His grandfather, a medicine man, taught him the old stories. When he was nineteen and seriously ill, a medicine woman gave him a new and powerful name, Copper Thunderbird. He recovered, and from then on he signed his paintings with that name, written in Cree syllabics. If you see a few neat, angular signs on one of his pictures, that is who is speaking.",
+      "At first some in his own community criticized him, because his pictures showed spiritual knowledge that was not usually shared. He kept on. In 1962 a Toronto dealer named Jack Pollock, who should not be confused with the Pollock who dripped, met him while teaching a painting workshop in Beardmore, and gave him a show that same year. Morrisseau had found a way of painting all his own: heavy black outlines, blazing colours, and bodies divided up into bright segments, a little like stained glass. Many artists followed him, and together they are known as the Woodland School.",
+      "Androgyny holds four worlds in one: earth, water, sky and the world below. Birds, fish, turtles, frogs, butterflies and people are all joined together, and a great Thunderbird presides in the middle. The title means male and female in one, and the idea is balance. In 2006 the National Gallery of Canada gave Morrisseau a big solo show, its first ever for a First Nations artist. Two years later Androgyny was hung in the ballroom at Rideau Hall, the home of the Governor General.",
+      "At the end of his life he lived in Nanaimo, on Vancouver Island, and he died in 2007. Since then the police have had to deal with a huge fraud: more than a thousand fake Morrisseaus were seized, and eight people were charged in 2023. It is a sad sort of compliment. The real ones are under copyright, so please look this one up. How to look: follow one black line with your eye and see where it takes you. It goes from bird to fish to person and never seems to stop, and that is the message."
+    ],
+    "painting": {
+      "title": "Androgyny",
+      "artist": "Norval Morrisseau (Copper Thunderbird)",
+      "year": "1983",
+      "where": "Owned by the Government of Canada",
+      "image": "",
+      "credit": "",
+      "link": "https://www.google.com/search?tbm=isch&q=Norval+Morrisseau+Androgyny+1983",
+      "link_text": "See pictures of the painting (Google Images)"
+    },
+    "look_for": "When you look it up, look for the great Thunderbird in the middle, the thick black outlines, and how many birds, fish, frogs, turtles and butterflies you can count.",
+    "words": [
+      {"term": "Syllabics", "meaning": "A way of writing used for Cree, Ojibwe and other languages, in which each sign stands for a syllable."},
+      {"term": "Thunderbird", "meaning": "A powerful spirit being of the sky in the stories of many First Nations."}
+    ],
+    "sources": "Winnipeg Art Gallery; Wikipedia (Norval Morrisseau)"
+  },
+  {
+    "day": 95,
+    "title": "The Olmec heads: 25 tonnes of somebody important",
+    "text": [
+      "Picture a stone head taller than most ceilings, with a broad face, a tight-fitting helmet and an expression that suggests you are late for your appointment. It weighs about 25 tonnes. It was carved in Mexico around three thousand years ago, long before there were any Aztecs. The people who made it are called the Olmec, and they left behind seventeen of these heads that we know of. No two are the same.",
+      "The Olmec lived in the hot, wet lowlands near the Gulf of Mexico. Their first great centre, San Lorenzo, flourished from about 1400 to 900 BC and may have been the largest town in the region. It had big earthworks and even a system of stone drains. Ten of the heads come from there. They most likely show rulers, because each has his own face and his own headgear. Think of it as a portrait gallery that nobody could steal.",
+      "The stone is basalt, and there is none at San Lorenzo. It had to come from the Tuxtla Mountains, by a journey of up to 150 kilometres. The Olmec had no horses, no oxen and no carts. How they did it we do not know for certain. The best guess is large crews with ropes, and rafts on the rivers. The artists shaped it with stone tools. Some of the heads seem to have been recarved from older stone thrones, so even three thousand years ago people were recycling.",
+      "The first of the heads to be reported had been found by accident, at another site, in the middle of the 1800s, and a traveller wrote about it after seeing it in 1862. For a long time few people paid attention. Today's head turned up in 1945. The American archaeologist Matthew Stirling found it half buried at the edge of a gully, lying on its back and looking at the sky. It is known officially as Head 1 and less officially as El Rey, the King. It now stands in the museum of anthropology in Xalapa, in the state of Veracruz.",
+      "It is nearly three metres high, and traces of red paint found on one of the San Lorenzo heads suggest that they were once brightly coloured. How to look: forget the size for a moment and look at him as a portrait. See the heavy eyelids, the full cheeks and the slight downward turn at the corners of the mouth. The rest is kept very plain. The carver has told you a great deal about one man with very few lines."
+    ],
+    "painting": {
+      "title": "Colossal Head 1 from San Lorenzo (basalt sculpture)",
+      "artist": "Unknown Olmec artist",
+      "year": "about 1200 to 900 BC",
+      "where": "Museum of Anthropology, Xalapa, Mexico",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Cabeza_Colosal_n%C2%BA1_del_Museo_Xalapa.jpg",
+      "credit": "Wikimedia Commons, photo by Utilisateur:Olmec, CC BY-SA 3.0"
+    },
+    "look_for": "The band and earflaps of the helmet, the broad nose, the mouth turned slightly down at the corners, and the small pits left in the stone by time and tools.",
+    "words": [
+      {"term": "Basalt", "meaning": "A hard, dark stone formed when lava cools."},
+      {"term": "Colossal", "meaning": "Far larger than life. It comes from the Greek word for a giant statue."}
+    ],
+    "sources": "Wikipedia (Olmec colossal heads; San Lorenzo Tenochtitlán); Wikimedia Commons"
+  },
+  {
+    "day": 96,
+    "title": "Amrita Sher-Gil: three girls and a birthday",
+    "text": [
+      "Three young women sit close together against a bare wall. One wears pale green, one orange and one deep red. They are together, but they do not look at one another, and they do not look at us. Nothing happens, and yet it is hard to turn away. It was painted in India in 1935 by Amrita Sher-Gil, who was only twenty-two. Today is her birthday. She was born on 30 January 1913, and India counts her among its greatest modern painters.",
+      "She came from two worlds. Her father was a Sikh nobleman and scholar, and her mother was a Hungarian opera singer. Amrita was born in Budapest and spent her childhood partly there and partly in the hills of northern India. At sixteen she sailed to Europe to study art in Paris, and she soaked it all up. A painting called Young Girls won her a gold medal, and in 1933 she was made an associate of the Grand Salon, the youngest ever and the only Asian.",
+      "A comfortable career in Paris was hers for the taking. She went home. India, she decided, was where she had to work. Europe belonged to Picasso, Matisse and the others, she wrote to a friend, and she could only paint in India. She arrived back at the end of 1934, and this picture came soon after. The three girls were sisters. The flat areas of warm colour owe something to Gauguin, but the quiet mood is her own.",
+      "Selling it was another matter. A wealthy collector in Hyderabad asked to see it, and then sent it back, saying that he had no use for such pictures. In 1937 it won a gold medal in Bombay, which must have been satisfying. She admired the ancient cave paintings at Ajanta, and she went on looking for a way to join the old art of India to what she had learned in Paris. In 1938 she married her cousin Viktor Egan, a doctor. Then, in December 1941, she died suddenly in Lahore. She was only 28.",
+      "The Indian government has declared her work a national art treasure. In 2023 one of her paintings sold for the equivalent of more than seven million US dollars, at the time a record for an Indian artist. The three girls are in the National Gallery of Modern Art in New Delhi. How to look: at first the colours do all the talking. Then look at the hands. One lies open and empty in a lap, as if waiting for something. Sher-Gil gives no explanation, so you are free to sit down beside them and wonder."
+    ],
+    "painting": {
+      "title": "Group of Three Girls",
+      "artist": "Amrita Sher-Gil",
+      "year": "1935",
+      "where": "National Gallery of Modern Art, New Delhi",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Group_of_Three_Girls_1935.jpg/960px-Group_of_Three_Girls_1935.jpg",
+      "credit": "Wikimedia Commons, public domain"
+    },
+    "look_for": "The three colours side by side, pale green, orange and deep red, the lowered eyes that never meet, the open hand, and the empty wall behind.",
+    "words": [
+      {"term": "Salon", "meaning": "A large official art exhibition in Paris, where painters made their names."},
+      {"term": "Ajanta", "meaning": "A group of rock-cut caves in western India, famous for very old Buddhist wall paintings."}
+    ],
+    "sources": "Wikipedia (Amrita Sher-Gil; Three Girls (painting))"
+  },
+  {
+    "day": 97,
+    "title": "Edgar Degas: a little dancer in a real skirt",
+    "text": [
+      "In 1881 visitors to an exhibition in Paris came upon a glass case with a girl inside. She was made of wax and stood nearly a metre tall, with her chin up, her hands behind her back and her eyes half closed. And she was dressed. She had a real cloth bodice, a real skirt, real dancing shoes and a wig of real hair tied with a ribbon. People had never seen anything like it, and a good many of them wished they still had not.",
+      "The artist was Edgar Degas, known for his paintings of the ballet. The girl was Marie van Goethem, born in Paris in 1865. Her father was a tailor from Belgium and her mother did laundry. She entered the dance school of the Paris Opera in 1878. For a poor family it was a chance at a wage and a better life, but the work was hard and the rules were strict. Marie did not last. She was dismissed in 1882, and after that the trail goes cold. Her face has been in museums ever since.",
+      "The critics were not kind. Sculpture was supposed to be noble, white and made of marble, and here was a skinny working girl in dance clothes. One of them compared her to a monkey. But the writer Joris-Karl Huysmans said that she was the first truly modern attempt at sculpture he knew. Degas never sold her. He went on making small figures in wax, mostly for himself, and dozens of them were found to have survived when he was gone.",
+      "After he died in 1917, his heirs had bronze copies made of the dancer, and about 28 of them are now scattered through the museums of the world. If you have seen her in a big city, it was most likely one of those. The original wax figure belonged to the collector Paul Mellon, who gave her to the National Gallery of Art in Washington. Under the wax is a home-made skeleton. Degas used what was lying about, and along with the metal and the rope there are old paintbrushes.",
+      "How to look: stand the way she does, if your knees allow it. Weight on the back leg, front foot turned well out, hands clasped behind you, chin up. It is supposed to be a dancer's position at rest, and your calves will have an opinion on that. Then look at the face again. Is she proud, bored or simply tired? She may be a bit of each. She is fourteen, after all."
+    ],
+    "painting": {
+      "title": "Little Dancer Aged Fourteen (wax sculpture)",
+      "artist": "Edgar Degas",
+      "year": "1878 to 1881",
+      "where": "National Gallery of Art, Washington",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Bailarina_Degas_Washington.jpg/960px-Bailarina_Degas_Washington.jpg",
+      "credit": "Wikimedia Commons, photo by Miguel Hermoso Cuesta, CC BY-SA 4.0"
+    },
+    "look_for": "The lifted chin and half-closed eyes, the small buttons down the bodice, the real ribbon on her braid, and the arms stretched straight behind her back.",
+    "words": [
+      {"term": "Armature", "meaning": "The inner skeleton, often of wire or wood, that holds up a figure of wax or clay."},
+      {"term": "Cast", "meaning": "A copy of a sculpture made by pouring metal or plaster into a mould."}
+    ],
+    "sources": "Wikipedia (Little Dancer of Fourteen Years; Marie van Goethem)"
+  },
+  {
+    "day": 98,
+    "title": "Hilma af Klint: the paintings that had to wait",
+    "text": [
+      "Suppose that you had made the boldest paintings of your time, and you packed them up and left word that nobody was to see them until you had been dead for twenty years. That is what Hilma af Klint did. She lived in Sweden, painted pleasant landscapes and portraits for a living, and kept quiet about the rest. When the boxes were finally opened, in the late 1960s, people found a whole world of large, bright, abstract pictures. The history of modern art had to shuffle over and make room.",
+      "She was born in 1862 into a family of naval officers, and studied for five years at the Royal Academy in Stockholm, where she finished with honours. She was trained, skilled and perfectly able to paint a tree that looked like a tree. She was also deeply interested in the spirit world, as many educated people were in those years. With four women friends she held regular meetings, where they sat with paper and pencil and drew what they believed the spirits were telling them.",
+      "In 1906, at the age of 44, she began to paint pictures with no objects in them at all. That is several years before Kandinsky, whom we met on day 8 and who is often called the first abstract painter. In 1907 came the group known as The Ten Largest. There are ten of them, each more than three metres high. They follow a human life from start to finish: two for childhood, two for youth, four for adulthood and two for old age. She did all ten in about forty working days.",
+      "Each age has its own colour. Childhood is blue, youth is orange, adulthood is lilac and old age is pink. Across them float spirals, petals, loops, eggs and mysterious letters, as if a botanist had fallen asleep over her notes and had a wonderful dream. She left more than 1,200 paintings to her nephew. In 1970 the family offered them to a big museum in Stockholm, and the museum said no thank you. One imagines that they have brought it up since.",
+      "In 1944 she died after a traffic accident, a few days short of 82. When the Guggenheim Museum in New York gave her a show in 2018, more than 600,000 people came. Pictures of the ten are easy to find, so please look them up, and try to see all of them side by side. How to look: do not try to decode anything on the first round. Walk from the blue to the pink and notice where it gets crowded and where it goes quiet. Most of us will find that the middle years are the busy ones."
+    ],
+    "painting": {
+      "title": "The Ten Largest",
+      "artist": "Hilma af Klint",
+      "year": "1907",
+      "where": "Hilma af Klint Foundation, Sweden",
+      "image": "",
+      "credit": "",
+      "link": "https://www.google.com/search?tbm=isch&q=Hilma+af+Klint+The+Ten+Largest+1907",
+      "link_text": "See pictures of the paintings (Google Images)"
+    },
+    "look_for": "When you look them up, look for the change of colour from blue to orange to lilac to pink, the big spirals and flower shapes, and a photo with a visitor in it, to see how tall they are.",
+    "words": [
+      {"term": "Abstract art", "meaning": "Art made of shapes, lines and colours, without showing people or things as we see them."},
+      {"term": "Tempera", "meaning": "Paint made by mixing colour with something sticky that dissolves in water, such as egg."}
+    ],
+    "sources": "Wikipedia (Hilma af Klint); Moderna Museet, Stockholm; The History of Art"
+  },
+  {
+    "day": 99,
+    "title": "Dorothea Lange: the photograph she almost drove past",
+    "text": [
+      "In March 1936 Dorothea Lange was driving home through the rain in California after a month of work. She passed a roadside sign for a camp of pea pickers and kept going. The job was done, and she wanted to get home. For about twenty miles, some 32 kilometres, she told herself that she had enough pictures already. Then she turned the car around. What she brought back is one of the best-known photographs ever made, and most people know it as Migrant Mother.",
+      "Lange was born in New Jersey in 1895. Polio at the age of seven left her with a limp for life. She set up a studio in San Francisco and did well with portraits of the comfortable classes. Then came the Depression, and one day she took her camera down to the street, where men were standing in line for bread. She found that this was what she wanted to do. By 1936 she was working for a government agency, photographing farm families who had lost everything.",
+      "At the camp in Nipomo the pea crop had frozen, and there was no work and no pay. Lange walked up to a woman sitting under a scrap of tent with her children. She took a handful of pictures, moving closer each time. The woman told her that she was 32, and that they had been living on frozen vegetables from the fields and birds that the children caught. It took about ten minutes. Lange did not ask her name.",
+      "The name came out only in 1978. She was Florence Owens Thompson, a Cherokee woman from Oklahoma. For more than forty years the whole country had known her face, and hardly anybody had known who she was. When she fell ill in 1983 her children told the newspapers, and an appeal raised some 30,000 US dollars toward her care. She died that September. Lange had made the picture as a government employee, so it belongs to the public. Anybody may use it, and that is why we can show it here.",
+      "Lange died in 1965, a few months before a big show of her life's work opened in New York. How to look: see how she built it. The two children have turned their faces away, so there is only one face to look at. A sleeping baby is almost hidden in the mother's lap. Then look at the hand that touches her cheek, and the frayed sleeve. In the foreground there was once a thumb as well. Lange thought that it spoiled the picture and had it retouched. If you hear people grumble that photographs can no longer be trusted, you may tell them about the thumb."
+    ],
+    "painting": {
+      "title": "Migrant Mother (photograph)",
+      "artist": "Dorothea Lange",
+      "year": "1936",
+      "where": "Library of Congress, Washington",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Lange-MigrantMother02.jpg/960px-Lange-MigrantMother02.jpg",
+      "credit": "Wikimedia Commons, public domain"
+    },
+    "look_for": "The mother's eyes, which look past us, the hand at her cheek, the two children with their faces hidden, and the worn, frayed cloth of the sleeves.",
+    "words": [
+      {"term": "Migrant worker", "meaning": "A person who moves from place to place to find work, often following the harvest."},
+      {"term": "Retouch", "meaning": "To change small things in a photograph after it is taken. It was done by hand long before computers."}
+    ],
+    "sources": "Library of Congress; Wikipedia (Migrant Mother; Dorothea Lange); Wikimedia Commons"
+  },
+  {
+    "day": 100,
+    "title": "Antoni Gaudí: a church that grew like a forest",
+    "text": [
+      "This is day 100, so let us have something large. The church of the Sagrada Família in Barcelona was started in 1882, and it is still not quite finished. When people grumbled about the pace, its architect, Antoni Gaudí, is said to have answered that his client was not in a hurry. He meant God. Anybody who has waited for a contractor will wish that they had thought of that line, or be glad that the contractor did not.",
+      "Gaudí was born in 1852, the son of a coppersmith. When he graduated, the head of the architecture school is supposed to have said that they had given a diploma to either a fool or a genius, and time would tell. In 1883 he took over the church, which was already begun, and threw out most of the plan. He worked on it for the rest of his life. In June 1926, on his way to prayers, he was hit by a tram. He was so shabbily dressed that people took him for a beggar. He died three days later.",
+      "Less than a quarter of the church was built by then. Ten years later, at the start of the Spanish Civil War, his workshop was burned and many drawings and models were lost. Others pieced together what they could and carried on, paid for by gifts and, more and more, by the tickets of visitors. In 2019 the builders at last received a proper building permit from the city, about 136 years late. There cannot be many cases where the inspector was so patient.",
+      "And then, last year, came the great moment. In February 2026 the central tower was topped out at 172.5 metres, which makes the Sagrada Família the tallest church in the world. On 10 June 2026, one hundred years to the day after Gaudí died, Pope Leo came to bless it. Fourteen of the eighteen planned towers now stand. The main front, with the last four, is still to be done, so there is no need to rush your travel plans.",
+      "Our picture shows the ceiling. Gaudí thought that nature was the best builder, and that nothing holds itself up better than a tree. So his columns rise like trunks, and high up they divide into branches to carry the roof. It works as engineering as well as poetry, because the branches spread the load. How to look: imagine that you are lying on your back on the floor of a forest. Find one trunk, follow it up to the place where it splits, and then look at the bursts of light among the leaves. Outside it is stone. In here it is a grove of trees."
+    ],
+    "painting": {
+      "title": "Sagrada Família, the ceiling of the nave (architecture)",
+      "artist": "Antoni Gaudí and later builders",
+      "year": "begun 1882",
+      "where": "Barcelona, Spain",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Sagrada_Familia_nave_roof_detail.jpg/1280px-Sagrada_Familia_nave_roof_detail.jpg",
+      "credit": "Wikimedia Commons, photo by SBA73, CC BY-SA 2.0"
+    },
+    "look_for": "The columns that split into branches, the star-shaped openings between them, the four glowing medallions, and the coloured window light, warm at one side and cool at the other.",
+    "words": [
+      {"term": "Nave", "meaning": "The long main hall of a church, where the people sit or stand."},
+      {"term": "Facade", "meaning": "The face of a building, usually the grand front. The Sagrada Família will have three."}
+    ],
+    "sources": "Wikipedia (Sagrada Família; Antoni Gaudí)"
+  },
+  {
+    "day": 101,
+    "title": "Louise Bourgeois: a giant spider called Mother",
+    "text": [
+      "Outside the National Gallery of Canada in Ottawa stands a spider more than nine metres tall. You can walk right underneath it, between its thin bronze legs, and look up at a wire sac that holds marble eggs. Small children run in without a thought. Grown-ups tend to stop and check the sky. The spider is called Maman, which is simply French for Mummy, and the woman who made it meant every word of that.",
+      "Louise Bourgeois was born in Paris on Christmas Day in 1911. Her parents repaired old tapestries, like the ones we saw on day 57, and as a girl she was put to work drawing in the missing parts so that the weavers could fill them. Her mother, who ran the repair work, died when Louise was twenty. Louise had been studying mathematics, and after that she gave it up for art. She married an American art historian, and in 1938 they settled in New York.",
+      "Then came a very long wait. She worked for decades with little fanfare while others got the headlines. In 1982, when she was 70, the Museum of Modern Art in New York gave her a full exhibition, and suddenly everybody wanted to know her. She was 87 when she designed the giant spider, in 1999, for the opening of the Tate Modern gallery in London the next year. If you have been putting something off, there may still be time.",
+      "And why a spider? To Bourgeois it was the highest praise. She said that the spider was a tribute to her mother, who was her best friend. Her mother had been a weaver, like a spider, and spent her days repairing what was torn. Seen that way, the long legs look less like a threat and more like a shelter. The first Maman was made of steel, and six more were cast in bronze. Ottawa bought one for 3.2 million dollars, about a third of the gallery's budget for the year. That is a lot of money for something most of us chase out with a broom.",
+      "Bourgeois kept working until close to the end, and died in 2010 at the age of 98. The spider is still under copyright, so please look it up, or go and stand under it if you are ever in Ottawa. How to look: notice how your feeling changes with where you stand. From across the square she is a monster. Up close, you see the eight legs come down on tiny points, set down as if with great care. And from underneath, looking up at the eggs, you realize that you are standing in the safest spot on the square."
+    ],
+    "painting": {
+      "title": "Maman (sculpture)",
+      "artist": "Louise Bourgeois",
+      "year": "1999",
+      "where": "Outside the National Gallery of Canada, Ottawa (one of several)",
+      "image": "",
+      "credit": "",
+      "link": "https://www.google.com/search?tbm=isch&q=Louise+Bourgeois+Maman+National+Gallery+of+Canada+Ottawa",
+      "link_text": "See pictures of the sculpture (Google Images)"
+    },
+    "look_for": "When you look it up, look for the marble eggs in the sac under the body, the knotted, rope-like legs, the fine points they stand on, and the people below, to give you the size.",
+    "words": [
+      {"term": "Retrospective", "meaning": "An exhibition that looks back over an artist's whole life of work."},
+      {"term": "Edition", "meaning": "The agreed number of copies made of a sculpture or print. After that, no more are made."}
+    ],
+    "sources": "Wikipedia (Maman (sculpture); Louise Bourgeois)"
+  },
+  {
+    "day": 102,
+    "title": "The Korean moon jar: beautiful because it is a bit crooked",
+    "text": [
+      "After a spider nine metres high, here is a plain white pot. It has no pattern, no picture, no handle and no signature. It is about 47 centimetres tall, almost as wide, and it leans a little, like a friend who has had a good dinner. It was made in Korea some time in the 1600s or 1700s and is now in the British Museum. People who love pots speak about it in the kind of voice others keep for great cathedrals.",
+      "Jars like this were made for the royal household and the well-to-do in the time of the Joseon kings. The rulers of Korea followed the teachings of Confucius, who prized modesty and plain living, and white porcelain suited them perfectly. The colour stood for purity. Other courts covered their china with dragons and gold. The Koreans took everything away and stopped when there was nothing left but the shape. That takes more nerve than you might think.",
+      "The jar is so big and round that it could not easily be made in one go. The soft clay would have sagged. So the potter threw two big bowls, turned one upside down on top of the other and joined them at the rims. If you look at the widest part, you can often see the seam. The two halves never match perfectly, and in the kiln the whole thing shifts a bit more. So each jar has its own wobble, and that wobble is what people have come to love.",
+      "The name moon jar is quite recent. It came into use in the 1950s, when Korean artists and writers looked at them with fresh eyes. This one was bought in an antique shop in Seoul in 1935 by the English potter Bernard Leach, who said that it was like carrying away a piece of happiness. During the war he lent it to a fellow potter in London, Lucie Rie. It stayed in her studio for the rest of her long life, and later came to the museum.",
+      "Only about twenty of the large old ones are known to survive, and in 2023 one was sold for around four and a half million US dollars. Not bad for something with no decoration. How to look: do it slowly, the way you would watch the real moon come up. Follow the outline down one side, then down the other, and see where they disagree. Look for the soft shadow of the seam and the small specks in the glaze. If it were perfect, you would look once and move on."
+    ],
+    "painting": {
+      "title": "Moon jar (white porcelain)",
+      "artist": "Unknown Korean potter",
+      "year": "1600s to 1700s",
+      "where": "British Museum, London",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Moon_jar._18thC.Joseon_Dynasty.British_Museum.jpg/960px-Moon_jar._18thC.Joseon_Dynasty.British_Museum.jpg",
+      "credit": "Wikimedia Commons, photo by Ismoon, CC BY-SA 4.0"
+    },
+    "look_for": "The faint seam around the middle, the side that bulges more than the other, the small dark specks in the glaze, and the narrow foot that holds it all up.",
+    "words": [
+      {"term": "Porcelain", "meaning": "A fine, hard, white pottery made from special clay and fired at very high heat."},
+      {"term": "Throwing", "meaning": "Shaping wet clay by hand on a spinning wheel. Nothing is actually thrown, except on bad days."}
+    ],
+    "sources": "Wikipedia (Moon jar); British Museum, on Google Arts & Culture; Fitzwilliam Museum, Cambridge"
+  },
+  {
+    "day": 103,
+    "title": "Zhao Mengfu: a sheep and a goat for the New Year",
+    "text": [
+      "Today is the Lunar New Year, and the horse makes way for the Year of the Goat. Or is it the Sheep? In Chinese one word, yang, covers both animals, and people have been arguing happily about the English name ever since. A painter named Zhao Mengfu solved the problem some seven hundred years ago, by putting one of each on the same piece of paper. It is a small ink drawing, only 25 centimetres high, and it belongs to the national museum of Asian art in Washington.",
+      "Zhao was born in 1254, a descendant of the Song emperors who ruled China. When he was a young man the Mongols conquered the country and his family's dynasty was gone. In 1286 he was called to serve at the court of Kublai Khan. It cannot have been a simple choice for a man with his family tree, but he went. He became one of the most admired painters and calligraphers of his time, and a later emperor thought the world of him. His wife, Guan Daosheng, was a poet, painter and calligrapher too, so there was no shortage of ink in the house.",
+      "He was celebrated for his horses. On this scroll he tells us, in his own handwriting at the left, how it came about. He had often painted horses but never sheep or goats, and a friend asked him for some, so he drew these from life, for fun. He adds modestly that he cannot get close to the old masters, but that he has managed to catch something of the animals' spirit. It is the sort of modesty that knows perfectly well how good it is.",
+      "And he is good. The sheep on the left is round as a barrel, and Zhao makes the wool with soft, wet blots of ink, so that it looks spongy. It stands on thin legs with its nose in the air, like a duchess who has been spoken to by the gardener. The goat has its head down, and its long, silky hair is drawn with hundreds of fine, dry strokes, one beside the other. It is the same brush and the same ink, and yet you could tell the two coats apart in the dark.",
+      "Around them are red stamps, a whole crowd of them. Those are the seals of collectors, emperors among them, who owned or enjoyed the scroll through the centuries and left their mark, rather like guests signing a visitors' book, only right on the picture. How to look: cover the bodies with your hand and look only at the two heads. The sheep looks up and away, the goat looks down and out at you. Then decide which one you would rather sit beside at the New Year's dinner."
+    ],
+    "painting": {
+      "title": "Sheep and Goat",
+      "artist": "Zhao Mengfu",
+      "year": "about 1300",
+      "where": "National Museum of Asian Art (Freer Gallery), Washington",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Zhao_Mengfu%2C_Sheep_and_Goat.jpg",
+      "credit": "Wikimedia Commons, public domain"
+    },
+    "look_for": "The blotted, woolly coat of the sheep on the left, the long combed hair of the goat on the right, the artist's writing at the far left, and all the red seals.",
+    "words": [
+      {"term": "Handscroll", "meaning": "A long painting that is rolled up for storage and opened a bit at a time, from right to left."},
+      {"term": "Seal", "meaning": "A carved stamp pressed in red paste, used in China as a signature or a mark of ownership."}
+    ],
+    "sources": "Wikipedia (Zhao Mengfu; Goat (zodiac)); Smithsonian Institution"
+  },
+  {
+    "day": 104,
+    "title": "E. J. Hughes: our own lake, in full sun",
+    "text": [
+      "Sometimes art comes right up to your own front door. In 1960 a shy painter from Vancouver Island finished a view of Okanagan Lake, from the benchlands near Penticton. It is only 60 centimetres high and 90 wide, but it holds the light and heat of a summer day in the valley, which is a good thing to have in early February. It is called Above Okanagan Lake, and it belongs to the Royal BC Museum in Victoria.",
+      "Edward John Hughes was born in North Vancouver in 1913. He went to art school in Vancouver, where one of his teachers was Fred Varley, of the Group of Seven, whom we met on day 24. Then came the Depression, when hardly anyone was buying pictures. During the Second World War he served as an official war artist and made well over a thousand works. After the war he and his wife, Fern, settled on Vancouver Island, where he painted ferries, fishing boats and wet green hills, slowly and very carefully.",
+      "In 1951 his luck turned. Max Stern, a gallery owner from Montreal, tracked him down and bought everything he had, for 500 dollars. From then on Stern bought all that he painted, and Hughes could simply work. He was not one for parties or speeches. For years he had no car, and in May 1956 he went sketching in the Interior by train and bus, on a budget of 200 dollars. He drew at Kalamalka Lake, near Vernon, and carried on until the money ran out in Kamloops.",
+      "The world caught up with him in the end. A small picture of his called Lake Okanagan was once picked up at a yard sale for 200 dollars, and in 2007 it sold for more than 400,000. In November 2025 his Entrance to Howe Sound brought 4.8 million at auction, and in 2026 another went for even more. Hughes received the Order of Canada in 2001, and he died in Duncan in 2007, aged 93. It might be worth having another look in the garage.",
+      "The museum says that a dry Interior scene like this is unusual for him, since he is known for the coast. It is under copyright, so please look it up. How to look: Hughes took months over a painting and worked from careful drawings, so do him the honour of going slowly. Start at the bottom, walk up through the picture to the lake, and see where the heat is coming from. Then, on the next bright day, go up to one of the benches yourself, look down at the real lake, and see what he kept and what he left out. We are lucky. Most people have to travel to stand inside a painting."
+    ],
+    "painting": {
+      "title": "Above Okanagan Lake",
+      "artist": "E. J. Hughes",
+      "year": "1960",
+      "where": "Royal BC Museum, Victoria",
+      "image": "",
+      "credit": "",
+      "link": "https://www.google.com/search?tbm=isch&q=E.J.+Hughes+Above+Okanagan+Lake+1960",
+      "link_text": "See pictures of the painting (Google Images)"
+    },
+    "look_for": "When you look it up, look for the strong light and heat, the benchland above the lake, and anything you recognize from a summer drive near Penticton.",
+    "words": [
+      {"term": "Benchland", "meaning": "A flat step of land above a lake or river, with a slope above it and another below."},
+      {"term": "War artist", "meaning": "An artist sent by the government to record a war in drawings and paintings."}
+    ],
+    "sources": "Royal BC Museum; Wikipedia (E. J. Hughes); The Canadian Encyclopedia; Montecristo Magazine; The Tyee"
   }
 ];

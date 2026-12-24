@@ -1346,5 +1346,545 @@ window.LESSONS_MUSIC = [
       {"term": "Unresolved chord", "meaning": "A chord that sounds as if it still wants to move on to another one."}
     ],
     "sources": "Wikipedia"
+  },
+  {
+    "day": 75,
+    "title": "Haydn and the trumpet with keys",
+    "text": [
+      "Any trumpet player will tell you what those three valves are for: without them, a lot of notes are simply missing. In Haydn's day there were no valves. The ordinary trumpet was a plain metal tube, and the player had only his lips to work with. Down low the notes he could get were far apart, like a ladder with most of the rungs gone. Only up high were they close enough together to make a tune.",
+      "Anton Weidinger, a court trumpeter in Vienna, was determined to do something about it. In the 1790s he worked on a trumpet with holes in the tube, covered by keys rather like those on a flute. Now it could play every note of the scale, high or low. His friend Joseph Haydn, whom we met on day thirteen, was fascinated, and in 1796, at the age of 64, he wrote a concerto to show off what the thing could do. Weidinger took his time. He did not play it in public until 28 March 1800.",
+      "Alas, the keyed trumpet had a weakness. All those holes robbed it of its power and shine, and when valves came along in the 1800s it was forgotten. The concerto went to sleep with it. It was not printed until 1931. Then an English trumpeter, George Eskdale, recorded two of the movements, people pricked up their ears, and by the 1950s it was a favourite. Today nearly every serious trumpet player learns it.",
+      "Haydn has some fun with his audience along the way. In the slow movement he gives the trumpet a gentle, singing tune, down in the very place where no trumpet had been able to sing before. We are so used to it that we hardly notice. In 1800 it must have been like hearing a bugle recite poetry."
+    ],
+    "listen": {"piece": "Trumpet Concerto in E-flat major, third movement", "composer": "Joseph Haydn", "year": "1796", "search": "Haydn Trumpet Concerto third movement"},
+    "listen_for": "The finale is a rondo, so the bouncy main tune keeps coming home again after each adventure. Count its returns. Then try the slow second movement: the violins and a flute play the melody first, and the trumpet takes it over from them.",
+    "words": [
+      {"term": "Natural trumpet", "meaning": "An old trumpet with no valves or keys, which can play only certain notes."},
+      {"term": "Valve", "meaning": "A device on brass instruments that changes the length of the tube, so that every note can be played."},
+      {"term": "Rondo", "meaning": "A piece in which the main tune keeps returning, with different music in between."}
+    ],
+    "sources": "Cleveland Orchestra; MusicWeb International; Wikipedia"
+  },
+  {
+    "day": 76,
+    "title": "Spring on the Inland Sea",
+    "text": [
+      "In Japan, the New Year has its own sound. In shops and shopping streets during the holiday you will hear the same calm piece for two instruments. It is called Haru no Umi, The Sea in Spring, and it does for the Japanese New Year what Auld Lang Syne does for ours.",
+      "Its composer, Michio Miyagi, was born in Kobe in 1894 and lost his sight as a child. At eight he began to study the koto, a long wooden instrument that lies flat, with strings plucked by the player. It was his whole life from then on. He finished his first piece at 14, and at about 18 he had already reached the highest rank a koto player could hold. In 1925 he played in one of the first radio broadcasts in Japan.",
+      "He wrote Haru no Umi in 1929, for a poetry contest held by the Imperial court, where the theme was a rocky shore. Miyagi remembered one. Before he went blind, he had seen the sea at Tomonoura, a harbour on the Inland Sea with its many islands, and he put into the music what he still carried with him: quiet waves, the stroke of oars, the cries of birds. The second instrument is the shakuhachi, a bamboo flute with five holes, blown at the end.",
+      "At first the record sold modestly. Then in 1932 a French violinist, Renée Chemet, came to Japan on tour, fell for the piece, and arranged the flute part for her violin. She and Miyagi recorded it together, and it travelled around the world. He never stopped tinkering, either. He wrote more than 500 pieces, and he built new instruments, including a bass koto with 17 strings that players still use, and a giant with 80. He died in 1956, after a fall from a train while he was on tour."
+    ],
+    "listen": {"piece": "Haru no Umi (The Sea in Spring)", "composer": "Michio Miyagi", "year": "1929", "search": "Haru no Umi Miyagi koto shakuhachi"},
+    "listen_for": "The koto begins with gentle waves on the shore, and the bamboo flute floats in above it. In the middle the pace picks up for a cheerful song of the sea. Then the calm water of the beginning returns.",
+    "words": [
+      {"term": "Koto", "meaning": "A long Japanese string instrument, laid flat and plucked."},
+      {"term": "Shakuhachi", "meaning": "A Japanese bamboo flute with five holes, blown at the end."},
+      {"term": "ABA form", "meaning": "A piece in three parts, in which the first part comes back after a contrasting middle."}
+    ],
+    "sources": "National Diet Library of Japan; komuso.com; Wikipedia"
+  },
+  {
+    "day": 77,
+    "title": "Louise Farrenc asks for a raise",
+    "text": [
+      "In 1842 the Paris Conservatoire gave a permanent post as professor of piano to a woman, Louise Farrenc. She kept it for thirty years, and in that whole century no other woman held the same rank there. There was only one catch. She was paid less than the men.",
+      "Farrenc was born in Paris in 1804, into a family of artists who had worked for the royal court. She was an excellent pianist, and at 15 she began to study composition. Women were not admitted to the regular composition classes, so she had to take private lessons with the professor, Anton Reicha. At 17 she married a flute player, Aristide Farrenc. He soon tired of concert life and set up a music publishing house with her help, and it did very well for nearly forty years.",
+      "She wrote three symphonies, and the famous concert society of the Conservatoire played the last of them. Then came her Nonet, a piece for nine players. It was tried out in a private drawing room just before Christmas in 1849, and on 19 March 1850 it had its public premiere. The violinist was a teenager named Joseph Joachim, who would become one of the greatest of the century. We met him on day thirty-five, playing Clara Schumann's Romances for a king. The Nonet was a triumph. The story usually told is that Farrenc, after nearly ten years of smaller pay packets, then asked for the same salary as her male colleagues, and got it.",
+      "Her daughter Victorine, also a gifted pianist, died in 1859 at only 32. Afterwards Farrenc gave much of her time to editing early keyboard music, so that it would not be lost. Her own music was, for a long while. She died in 1875, and only in our time have orchestras and chamber groups discovered what Paris was clapping about."
+    ],
+    "listen": {"piece": "Nonet in E-flat major, Op. 38: third movement (Scherzo)", "composer": "Louise Farrenc", "year": "1849", "search": "Louise Farrenc Nonet Scherzo"},
+    "listen_for": "Four string players and five wind players share the stage. The strings pluck, and the rhythm skips along with the accents in unexpected spots. If you like it, go back to the second movement, where the violin plays a simple theme and four variations follow, each for a different mix of instruments.",
+    "words": [
+      {"term": "Nonet", "meaning": "A piece for nine players."},
+      {"term": "Scherzo", "meaning": "Italian for joke; a quick, playful movement."},
+      {"term": "Wind quintet", "meaning": "Flute, oboe, clarinet, horn and bassoon."}
+    ],
+    "sources": "Wikipedia (Louise Farrenc; Nonet)"
+  },
+  {
+    "day": 78,
+    "title": "The tune that opened Gilmour's Albums",
+    "text": [
+      "If you listened to CBC Radio on a weekend any time between 1956 and 1997, you know today's piece, even if you never knew its name. It is the lively string tune that opened Gilmour's Albums, just before Clyde Gilmour said \"Hello!\" and began to play records from his own enormous collection. Born in Calgary and raised in Medicine Hat, he did it for more than forty years, and he left his records to the CBC when he died.",
+      "The tune is called Akinla, and it comes from Nigeria. The composer, Fela Sowande, was born near Lagos in 1905. His father was a priest and a pioneer of church music there. The boy sang in the cathedral choir, learned Bach on the organ, and led a band that played jazz and highlife, the dance music of West Africa.",
+      "In 1934 he went to London to study, and he seems to have done everything at once. He was the solo pianist in Rhapsody in Blue. He played piano duos with the great Fats Waller. He was a theatre organist for the BBC, a choirmaster, and the organist on a record with Vera Lynn. In between, he became a Fellow of the Royal College of Organists, and won its prizes too.",
+      "During the war he provided music for educational films and gave talks on the BBC's African service, and in 1944 came his African Suite, for strings and harp. Some of the melodies are traditional ones from Nigeria, and two are by a composer from Ghana, Ephraim Amu. The last of its five movements is Akinla, a highlife tune in its Sunday suit. Sowande later went home to run the music at the Nigerian Broadcasting Service, and he was one of the judges who chose the country's national anthem in 1960. He died in Ohio in 1987, after years of teaching in America. In Canada his little finale was still on the radio every weekend."
+    ],
+    "listen": {"piece": "African Suite: fifth movement, Akinla", "composer": "Fela Sowande", "year": "1944", "search": "Fela Sowande African Suite Akinla"},
+    "listen_for": "See whether you recognize it from the first bars. It is string orchestra music with a dance band inside. Try to keep your shoulders still. Then play the fourth movement, the Lullaby, where a single violin sings over a trembling, restless accompaniment.",
+    "words": [
+      {"term": "Highlife", "meaning": "A popular dance music from West Africa that mixes African, Caribbean and European styles."},
+      {"term": "String orchestra", "meaning": "An orchestra of violins, violas, cellos and basses, without winds or brass."},
+      {"term": "Theme music", "meaning": "The tune that introduces a radio or television program."}
+    ],
+    "sources": "Runyan Program Notes; Wikipedia (Fela Sowande; Gilmour's Albums; Clyde Gilmour)"
+  },
+  {
+    "day": 79,
+    "title": "The broom that would not stop",
+    "text": [
+      "For most of us, this piece will always have mouse ears. In Walt Disney's Fantasia, from 1940, Mickey plays a sorcerer's apprentice who is tired of carrying water. While his master is away he borrows some magic and orders a broom to do the work. It does. It goes on doing it. He doesn't know the word that makes it stop.",
+      "The story is a hundred years older than the music. It comes from a poem that the German writer Goethe wrote in 1797. The Frenchman Paul Dukas set it for orchestra in 1897, and he followed it so closely that the poem was often printed along with the score. When the frantic apprentice takes an axe and chops the broom in two, it only makes things worse. Both halves pick themselves up and start fetching water, twice as fast.",
+      "Dukas (1865 to 1935) was one of the fussiest composers who ever lived. He destroyed a great many of his own works because they did not satisfy him, among them a symphony, a violin sonata and a ballet, and only a small number are left. He earned his living as a critic and a teacher. In 1927 he took over the composition class at the Paris Conservatoire from Charles-Marie Widor, whose organ Toccata we heard on day sixty-two.",
+      "He was a good teacher, and he told a student that music should be written from the heart and not from the head. One of his pupils was Joaquín Rodrigo, who wrote the guitar concerto we heard on day fifty. Another was a young organist named Olivier Messiaen, and we will hear his extraordinary story on Friday. So the man who threw away his own music left a good deal behind him after all."
+    ],
+    "listen": {"piece": "The Sorcerer's Apprentice", "composer": "Paul Dukas", "year": "1897", "search": "Dukas Sorcerer's Apprentice orchestra"},
+    "listen_for": "After a hushed, mysterious opening there is a thump on the timpani and a long silence. Then the bassoon wakes up: that is the broom. After the axe falls, a bassoon and a bass clarinet set off again as the two halves. At the end listen for a sad little viola, and four quick chords that sound like a smack on the bottom.",
+    "words": [
+      {"term": "Bassoon", "meaning": "A low woodwind instrument with a long folded tube, good at both sad and comical tunes."},
+      {"term": "Ballad", "meaning": "A poem or song that tells a story."},
+      {"term": "Bass clarinet", "meaning": "A larger, deeper member of the clarinet family."}
+    ],
+    "sources": "Boston Symphony Orchestra; Hollywood Bowl (Los Angeles Philharmonic); Wikipedia"
+  },
+  {
+    "day": 80,
+    "title": "Tosca's nervous first night",
+    "text": [
+      "On this day, 14 January, in 1900, the conductor Leopoldo Mugnone walked out to begin a new opera at the Teatro Costanzi in Rome. He had a special instruction from the police. If a bomb went off, he was to play the royal march. It was a tense time in the city, the opening had already been put off by a day because of unrest, and important people were expected, the Queen and the prime minister among them.",
+      "He had hardly started when there was a commotion in the audience, and people shouted for the curtain. Mugnone stopped the orchestra. There was no bomb. It was only latecomers, making a disturbance. He began again, and the rest of the evening passed quietly. The opera was Giacomo Puccini's Tosca. The critics were lukewarm. The public was not, and twenty sold-out performances followed.",
+      "Rome was the right place for it, because the city itself is on the stage. The three acts take place in a church, a palace and a castle that you can still visit. Tosca is a famous singer, and the painter Cavaradossi is the man she loves. Scarpia, the chief of police, wants her, and he has the painter tortured to get his way. Puccini was a stickler for detail. He found out the pitch of the great bell of St. Peter's, and he climbed up to the castle, the Castel Sant'Angelo, to hear how the morning bells sounded from there.",
+      "In the second act Tosca has to choose between her honour and her lover's life, and she stops and prays. Why, she asks, after a life given to art and love, is this happening to me? Puccini is said to have come to think the song was a mistake, because it held up the action. Later a soprano, Maria Jeritza, fell to the floor during the struggle with Scarpia, and sang it lying there. The audience adored it, and she did it that way ever after."
+    ],
+    "listen": {"piece": "\"Vissi d'arte\" from Tosca", "composer": "Giacomo Puccini", "year": "1900", "search": "Puccini Tosca Vissi d'arte Maria Callas"},
+    "listen_for": "In the middle of a brutal scene, everything stands still for one woman's prayer. Do you agree with Puccini that it holds up the story? Then look up the very beginning of the opera. There is no overture, only three tremendous chords. They belong to Scarpia, before we have even seen him.",
+    "words": [
+      {"term": "Act", "meaning": "One of the main parts of a play or opera, often with an intermission after it."},
+      {"term": "Motif", "meaning": "A short musical idea, sometimes tied to a character."},
+      {"term": "Prelude", "meaning": "Orchestral music that leads into an opera; Tosca does without one."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 81,
+    "title": "A quartet behind barbed wire",
+    "text": [
+      "Today is the anniversary of one of the strangest concerts ever given. On 15 January 1941, in the middle of winter, about 400 prisoners of war and their guards sat down together in a camp called Stalag VIII-A, at Görlitz, on what was then Germany's eastern side. Four French prisoners came out with a violin, a clarinet, a cello and a piano. They played a new work that lasted most of an hour.",
+      "The composer was at the piano. Olivier Messiaen, a church organist and a devout Catholic, had been captured the summer before, at the age of 31. Among the other prisoners were a violinist, a clarinettist and a cellist, which is why the piece has such an odd mixture of instruments. The cello was bought with money collected in the camp. A German guard, Carl-Albert Brüll, found Messiaen paper and a pencil, and firewood, and a quiet place to work. Not long after the concert he helped the musicians to get home, with papers that he had forged. The stamp on them was made from a potato.",
+      "Messiaen called it Quartet for the End of Time, after an angel in the Book of Revelation who announces that time shall be no more. He tells us in his notes what he was thinking of: birds, rainbows, trumpets, and an endless peace. He was a real expert on birds. In the first movement the clarinet is a blackbird and the violin a nightingale.",
+      "On day forty-nine we heard how Ernest MacMillan kept music alive in a German camp in the First World War. Here it happened again, in the Second. In later years Messiaen said that thousands had been listening. It was fewer than that. It doesn't matter. Prisoners and guards sat in the same place, in the middle of a war, and listened to the same music."
+    ],
+    "listen": {"piece": "Quartet for the End of Time: fifth movement, Louange à l'Éternité de Jésus", "composer": "Olivier Messiaen", "year": "1941", "search": "Messiaen Louange à l'Éternité de Jésus cello piano"},
+    "listen_for": "This movement is for cello and piano only, and Messiaen marked it \"infinitely slow\". Don't wait for a beat; just follow the one long cello line. The last movement is its twin, for violin and piano. There the violin climbs very gradually, higher and higher, until it almost disappears.",
+    "words": [
+      {"term": "Quartet", "meaning": "Four players, or a piece written for them."},
+      {"term": "Tempo marking", "meaning": "The composer's written instruction about how fast or slow to play."},
+      {"term": "Book of Revelation", "meaning": "The last book of the Bible, with its visions of the end of the world."}
+    ],
+    "sources": "Chris Darwin programme notes (University of Sussex); Columbia University music pages; Wikipedia"
+  },
+  {
+    "day": 82,
+    "title": "Holst writes for the band",
+    "text": [
+      "Everyone who has ever sat in a school or town band, please stand up. This one is for you. We met Gustav Holst on day fifty-six with The Planets and learned that he had earned his living as a trombone player. He knew what the view is like from the back row.",
+      "In 1909 he finished a Suite in E-flat for military band, which meant woodwinds, brass and percussion, with no violins. Nobody knows why he wrote it, or whether anyone had asked him to. It had its official first performance in 1920, at the Royal Military School of Music. The parts were printed the next year, and bands have been playing it ever since. It has even been arranged for brass bands, who use it as a test piece in their contests.",
+      "What makes musicians shake their heads in admiration is how it is built. Holst takes one plain tune, eight bars long. In the first movement, called Chaconne, the tune comes around sixteen times, mostly in the bass or passed from section to section, while everything around it changes. That is the ground bass idea we met with Purcell on day seven. At one point Holst even turns the tune upside down. Then he makes the other two movements out of bits of the same melody, so the whole suite grows from a single seed.",
+      "The last movement is a march, and it opens with something that bass drum players wait for all their lives: a solo. The brass get a jaunty tune, and then the woodwinds have a broad, singing one, the kind you might hum on the way home. At the end Holst puts the two on top of each other, and they fit like a hand in a glove. He had planned it that way from the start."
+    ],
+    "listen": {"piece": "First Suite in E-flat for Military Band", "composer": "Gustav Holst", "year": "1909", "search": "Holst First Suite in E flat military band"},
+    "listen_for": "At the beginning the low brass play the eight-bar tune with nothing to hide it. Learn it, then count as it comes round again and again. In the March, wait for the big finish: the brass take over the woodwinds' singing tune while the woodwinds play the brass band's jaunty one.",
+    "words": [
+      {"term": "Chaconne", "meaning": "A piece built over a short tune or bass line that repeats from beginning to end."},
+      {"term": "Military band", "meaning": "A band of woodwinds, brass and percussion; also called a concert band."},
+      {"term": "Euphonium", "meaning": "A brass instrument like a small tuba, with a warm, mellow voice."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 83,
+    "title": "The most famous piece Albinoni never wrote",
+    "text": [
+      "Tomaso Albinoni died in Venice on this day, 17 January, in 1751. He would be astonished to learn what he is famous for. The Adagio in G minor has been used in one film after another, from Gallipoli to Flashdance, and its real author was born in 1910.",
+      "The true Albinoni was a fortunate man. His father's business in Venice made paper goods and playing cards, and the son had enough money never to need a post at a church or a court. He wrote many operas, most of them now lost, and he was the first Italian to publish concertos with the oboe as soloist. Johann Sebastian Bach thought well enough of him to borrow his themes for fugues, and used his bass lines to train his own pupils.",
+      "Then came the 20th century, and an Italian scholar named Remo Giazotto. He wrote Albinoni's biography and catalogued his music. In 1958 he published the Adagio, and he explained where it came from. After the Second World War, he said, the library in Dresden, which had been bombed, had sent him a scrap of an unknown Albinoni sonata. It had a bass line and about six bars of violin melody, and he had built the rest himself.",
+      "No one else ever saw the scrap, and the library had no record of it. Toward the end of his life Giazotto said that he had made up the whole thing. Scholars still argue about how much of the tale to believe, but they agree that nearly all the music is his. We have met this kind of trick before, on day sixty-one, when Berlioz invented an ancient composer and then owned up with a laugh. Giazotto's case is sadder. He wrote one of the best-loved melodies of his century, and he let a man who had been dead for two hundred years take the bow."
+    ],
+    "listen": {"piece": "Adagio in G minor for strings and organ (\"Albinoni's Adagio\")", "composer": "Remo Giazotto", "year": "1958", "search": "Albinoni Adagio in G minor strings organ"},
+    "listen_for": "Follow the bass line under the strings first, slow and steady. That is the part Giazotto said was genuine. Then listen to the melody on top and ask yourself whether it sounds like the Baroque checklist from day twelve, or like a film score. Afterwards, play one of Albinoni's real oboe concertos, such as Op. 9 No. 2, and compare.",
+    "words": [
+      {"term": "Musicologist", "meaning": "A scholar who studies music and its history."},
+      {"term": "Attribution", "meaning": "Deciding who really made a work of art or music."},
+      {"term": "Neo-baroque", "meaning": "Modern music written in the manner of the Baroque."}
+    ],
+    "sources": "Classic FM; San Bernardino Symphony; Wikipedia"
+  },
+  {
+    "day": 84,
+    "title": "A Montrealer in Bali",
+    "text": [
+      "Colin McPhee was born in Montreal in 1900. He studied piano in Toronto in the early 1920s, and in 1924 the city's new symphony orchestra performed his second piano concerto. He seemed to be on his way to a normal career. Then he came across the music of Bali, and it changed everything.",
+      "In 1931 he went out to Indonesia with his wife, the anthropologist Jane Belo, and he spent much of the 1930s there. On day twenty-five we heard how the gamelan, the Indonesian orchestra of gongs and metal chimes, had enchanted Claude Debussy at a world's fair. McPhee went to live with it. He studied it, filmed it, and wrote it all down. His big book, Music in Bali, which came out after his death, was the first thorough study of that music in English. He also wrote a charming memoir for the rest of us, A House in Bali.",
+      "In 1936, on a visit to Mexico, he wrote Tabuh-Tabuhan, for a large orchestra. In the middle of it sits what he called a nuclear gamelan, made of instruments you can find in the West: two pianos, a celesta, a xylophone, a marimba and a glockenspiel. Each player has a simple repeating pattern. Fitted together, the patterns turn into something dazzling. The title is a Balinese word for all kinds of drumming and striking.",
+      "Carlos Chávez conducted it in Mexico City that same year, and people were enthusiastic. After that it was hardly heard for a long time, and McPhee grew discouraged and drank too much. In 1953 Leopold Stokowski conducted it at Carnegie Hall, and the next year it won a prize. McPhee ended up as a professor in Los Angeles, where he died in 1964. He had also shown some gamelan music to a friend in New York during the war, a young Englishman named Benjamin Britten, and it can be heard in Britten's late works."
+    ],
+    "listen": {"piece": "Tabuh-Tabuhan: first movement, Ostinatos", "composer": "Colin McPhee", "year": "1936", "search": "Colin McPhee Tabuh-Tabuhan"},
+    "listen_for": "Choose one pattern at the start and hang on to it while the others pile up around it. A flute keeps the melody moving, and the chiming group of pianos and mallets hardly rests. If you have played in a band, you know the feeling when everyone's small part suddenly locks into a groove.",
+    "words": [
+      {"term": "Marimba", "meaning": "A large, mellow relative of the xylophone, with wooden bars."},
+      {"term": "Glockenspiel", "meaning": "A set of small metal bars struck with hard mallets, bright as bells."},
+      {"term": "Interlocking patterns", "meaning": "Separate rhythms that fit into each other's gaps to make one whole."}
+    ],
+    "sources": "The Canadian Encyclopedia; classicalexburns.com; Wikipedia"
+  },
+  {
+    "day": 85,
+    "title": "Barbara Strozzi, singing for herself",
+    "text": [
+      "Venice in the 1630s had a club that met in the house of a poet, Giulio Strozzi. Educated gentlemen came to talk and to hear music. The poet had founded it, and it gave a stage to one young singer, Barbara, whom he called his adopted daughter. She was very probably his own.",
+      "Barbara Strozzi was born in 1619. She did more than sing. She composed, and she had her music printed under her own name, eight volumes of it during her lifetime. It has been said that nobody else in that age had more non-church music in print. She managed it without a steady patron. She dedicated her books to grand people, an emperor among them, and she raised three or four children whose father was a Venetian nobleman she never married.",
+      "Most of her pieces are for one soprano and a few accompanying instruments, the basso continuo that we met on day six. She was a singer, and it shows. She knew precisely what a voice can do when it sighs, breaks off or trembles.",
+      "Lagrime mie, meaning My tears, was published in 1659. A man is in love with Lidia, whose stern father has locked her away. His grief is so great that he cannot even cry, and he asks his own tears what they are waiting for. In one place Strozzi puts a gap into the middle of the word for breath, so that the singer has to gasp. The Italians had a name for this kind of song, a lament, and we have already heard a very great one, from Purcell's Dido on day seven. Strozzi wrote hers about thirty years earlier. She died in Padua in 1677, and then was forgotten for a very long time."
+    ],
+    "listen": {"piece": "Lagrime mie (My tears)", "composer": "Barbara Strozzi", "year": "1659", "search": "Barbara Strozzi Lagrime mie"},
+    "listen_for": "It opens with a wail that slides down from high to low while the bass hardly moves, one of the most striking beginnings of its century. The same words come back in the course of the song and once more at the very end. Notice how little there is to help the singer: a bass line and a few chords.",
+    "words": [
+      {"term": "Melisma", "meaning": "Many notes sung on one syllable."},
+      {"term": "Academy", "meaning": "In old Italy, a club where educated people met to talk and hear music."},
+      {"term": "Dedication", "meaning": "A note in a book or score offering it to someone, often in hope of a reward."}
+    ],
+    "sources": "Oxford Song; Research Catalogue (Ai Horton, Laments for a Modern World); NYFOS; Wikipedia"
+  },
+  {
+    "day": 86,
+    "title": "Saint-Saëns hides his zoo",
+    "text": [
+      "In February 1886 Camille Saint-Saëns, whose dancing skeletons we met on day twenty, was hiding in a small village in Austria after a miserable concert tour. He was supposed to be working on a grand symphony. He wrote to his publisher that he was doing something else, and that it was such fun.",
+      "The something else was The Carnival of the Animals, fourteen little pieces for two pianos and a handful of other instruments. It was meant for his friends, and it was played for them that March. At one private performance Franz Liszt was in the audience. Sometimes the players wore masks of their animals. But Saint-Saëns was a serious man with a serious reputation, and he forbade anyone to publish it as long as he lived. The public could have it when he was dead.",
+      "He left it to them in his will, and it was printed in 1922, a few months after he died. By then he had written operas, concertos and symphonies for more than half a century. What do children all over the world know him for? The zoo. It is full of jokes. The tortoises dance the can-can, but at the speed of a tortoise. The elephant is a double bass, lumbering through tunes that other composers had written for fairies. There are also donkeys with long ears, who may well be music critics. And there is a strange species called Pianists, who practise their scales, clumsily, on purpose.",
+      "He made one exception to his ban. The Swan was allowed out in 1887, because it was beautiful and not at all silly. A cello glides along the surface while the two pianos ripple beneath it like water. The choreographer Michel Fokine turned it into a famous solo, The Dying Swan, for the ballerina Anna Pavlova."
+    ],
+    "listen": {"piece": "The Carnival of the Animals: The Swan", "composer": "Camille Saint-Saëns", "year": "1886", "search": "Saint-Saens The Swan cello Carnival of the Animals"},
+    "listen_for": "One piano plays running ripples, the other plays soft rolled chords, and the cello never seems to paddle. When you have had your moment of beauty, look up Tortoises from the same suite, and see how long it takes you to recognize the can-can.",
+    "words": [
+      {"term": "Parody", "meaning": "A joking imitation of someone else's style or tune."},
+      {"term": "Rolled chord", "meaning": "A chord whose notes are played quickly one after another, like a harp."},
+      {"term": "Choreographer", "meaning": "The person who invents the steps of a dance."}
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 87,
+    "title": "Piazzolla sets the tango free",
+    "text": [
+      "Harmonica players, here is your cousin. The bandoneon is a square box with buttons at both ends and a bellows between them. Inside are metal reeds, and each button gives one note when you push and another when you pull, much as a harp gives one note when you blow and another when you draw. It was named after a German dealer, Heinrich Band, and one of its first jobs was to accompany the singing in small churches that had no organ. Emigrants and sailors seem to have carried it to Argentina around 1870. There it fell into bad company, and became the voice of the tango.",
+      "Astor Piazzolla was born in Argentina in 1921 and spent most of his childhood in New York, where his father found a bandoneon in a pawn shop. At 13 he was invited to go on tour by Carlos Gardel, the most famous tango singer alive. His father said he was too young. Gardel and his band were killed in a plane crash on that very tour.",
+      "Back home Piazzolla played tango at night and studied classical music by day. He won a prize and went to Paris to learn from Nadia Boulanger, who had also taught Aaron Copland (day forty-three). He had hoped to keep his tangos a secret from her. When she finally heard one, she told him that this was the road to follow.",
+      "So he mixed it all together, the tango, the jazz he had heard in New York, and the counterpoint and spicy harmony of classical music. Many old tango lovers in Argentina wanted nothing to do with it. It became known as new tango, and in 1974 he recorded Libertango in Milan. The title joins the Spanish word for liberty to tango. Canadians know another of his tunes from the skating rink. Jeffrey Buttle won the world championship in 2008 with a short program to Adiós Nonino, which Piazzolla wrote when his father died."
+    ],
+    "listen": {"piece": "Libertango", "composer": "Astor Piazzolla", "year": "1974", "search": "Piazzolla Libertango bandoneon"},
+    "listen_for": "A short, driving pattern starts up and simply will not let go. Over the top comes a long, soaring melody in no hurry at all. The tension between those two is the whole secret. If you like it, the cellist Yo-Yo Ma has a well-known version too.",
+    "words": [
+      {"term": "Bandoneon", "meaning": "A square relative of the concertina, with buttons, bellows and metal reeds; the soul of the tango."},
+      {"term": "Tango nuevo", "meaning": "Spanish for new tango: tango mixed with jazz and classical music."},
+      {"term": "Reed", "meaning": "A thin strip that vibrates in moving air to make a sound; metal in a harmonica or a bandoneon."}
+    ],
+    "sources": "Princeton Symphony Orchestra; Runyan Program Notes; Wikipedia"
+  },
+  {
+    "day": 88,
+    "title": "Ethel Smyth conducts with a toothbrush",
+    "text": [
+      "In 1912 the conductor Thomas Beecham went to visit a friend in Holloway Prison in London. He found the women prisoners marching around the yard, singing with all their might. At an upstairs window stood the composer of the song, leaning out and beating time with a toothbrush.",
+      "This was Ethel Smyth, in her fifties by then, doing two months for breaking a window. Her father, a major general, had fought hard to keep his daughter out of music. She fought harder, and in the 1870s she went off to study in Leipzig, where she met Grieg, Dvořák and Tchaikovsky. She wrote chamber music and operas. In 1903 her opera Der Wald, The Forest, was staged at the Metropolitan in New York. The next opera by a woman to be seen there came in 2016, one hundred and thirteen years later.",
+      "In 1910 she joined the suffragettes, who were campaigning for women's right to vote, and gave them two years of her life. She is said to have taught their leader, Emmeline Pankhurst, how to throw a stone. She also gave them a song. The March of the Women, with words by Cicely Hamilton, was first sung on 21 January 1911, so yesterday was its birthday. The occasion was a celebration in London for women who had just come out of prison. Smyth had taken the tune from a folk song she once heard in Italy.",
+      "In 1922 she became Dame Ethel, the first woman composer to be given that honour. She played golf with passion. She also lost her hearing, little by little, and when a great festival was held for her seventy-fifth birthday, she could not hear a note of the music or the applause. She died in 1944, aged 86. Her opera The Wreckers, first seen in 1906, came back to the stage at Glyndebourne in England in 2022."
+    ],
+    "listen": {"piece": "The March of the Women", "composer": "Ethel Smyth", "year": "1910", "search": "Ethel Smyth March of the Women choir"},
+    "listen_for": "Everyone sings the same tune together, with no harmony to learn. That was the point: a crowd could pick it up in the street and march to it. Imagine it in a prison yard, with a toothbrush keeping the beat.",
+    "words": [
+      {"term": "Suffragette", "meaning": "A woman who campaigned, sometimes by breaking the law, for the right to vote."},
+      {"term": "Unison song", "meaning": "A song in which everybody sings the same melody."},
+      {"term": "Dame", "meaning": "The title for a woman who receives the honour equal to a knighthood."}
+    ],
+    "sources": "Wikipedia (Ethel Smyth; The March of the Women)"
+  },
+  {
+    "day": 89,
+    "title": "Stereo in Venice, 1597",
+    "text": [
+      "St. Mark's Basilica in Venice is a huge church with a number of galleries inside it. If you put a group of musicians in one gallery and a second group in another, and let them answer each other, the sound comes at you from both directions. Venetian composers had discovered stereo, some 350 years before the record companies did.",
+      "The greatest of them was Giovanni Gabrieli, who was born in the 1550s and became the principal organist and composer at St. Mark's after his uncle Andrea. In 1597 he published a collection that includes the Sonata pian' e forte. The title just means a piece to be played, soft and loud. It doesn't sound like much. But hardly any composer before him had written down when to play softly and when to play loudly, or had said precisely which instruments he wanted. Gabrieli did both, on the same page. Every \"p\" and \"f\" in your band music goes back to that idea.",
+      "The instruments would have looked odd to us. One group was led by a cornett, a wooden tube with finger holes and a tiny trumpet mouthpiece. The other had a kind of viola at the top. The rest were sackbuts, as early trombones were called. They were gentler than ours, so gentle that they were often used to help out a choir.",
+      "Modern brass players love Gabrieli, and few have done more for him than five Canadians. The Canadian Brass got together in Toronto in 1970, with Chuck Daellenbach on tuba and Gene Watts on trombone. They wear formal black suits with white running shoes, and they crack jokes between the pieces. In 1977 they were sent to China on a cultural exchange, among the first Western musicians to play there after the Cultural Revolution. They have recorded whole albums of Gabrieli, and Daellenbach is still in the band."
+    ],
+    "listen": {"piece": "Sonata pian' e forte", "composer": "Giovanni Gabrieli", "year": "1597", "search": "Gabrieli Sonata pian e forte brass"},
+    "listen_for": "Use both speakers, or headphones. The first group plays alone, quietly and at some length, and then the second group answers. At last they come together, suddenly loud. After that the exchanges get shorter and shorter, like a good conversation warming up, until all eight finish together.",
+    "words": [
+      {"term": "Cornett", "meaning": "An old wind instrument of wood with finger holes and a trumpet-like mouthpiece; no relation to the modern cornet."},
+      {"term": "Sackbut", "meaning": "The early trombone, with a softer sound."},
+      {"term": "Piano and forte", "meaning": "Italian for soft and loud, written p and f in music."}
+    ],
+    "sources": "Pearson Edexcel music teaching notes; Wikipedia (Giovanni Gabrieli; Canadian Brass)"
+  },
+  {
+    "day": 90,
+    "title": "The king who played the flute",
+    "text": [
+      "Frederick the Great of Prussia was born in Berlin on this day, 24 January, in 1712. History remembers him for his wars. He would have liked us to remember his flute as well.",
+      "As a boy he loved music, books and everything French. His father, a soldier king, thought all this unmanly, and beat and humiliated him for it. At 18 Frederick tried to run away with a friend, a young officer named Katte. They were caught, and the king had Katte put to death and made his son watch. Through it all the prince kept up his flute lessons, which he had begun in 1728 with a star player from Dresden, Johann Joachim Quantz. When Frederick became king himself in 1740, one of the first things he did was to hire his old teacher for good. Quantz wrote about 300 concertos for flute, most of them for his pupil. Frederick wrote four of his own, along with some 120 sonatas, and played in his private evening concerts for decades. An English visitor who heard him in 1772 said he was better than most professionals.",
+      "In May 1747 another guest came to the palace in Potsdam, Johann Sebastian Bach, 62 years old by then. The king played him a twisting, awkward theme and asked him to make up a fugue on it, on the spot. Bach did. Everyone was amazed, and Bach thought the tune deserved better still. He went home and worked on it, and that September he published a whole collection built on the king's theme: The Musical Offering. It has two great fugues, a sonata with a fine part for the flute, and ten canons.",
+      "Some of the canons are riddles. Bach wrote out one short line of music, with a hint in Latin, and left it to the players to work out how the other voices should fit in. It was a gift, and also a sly examination for a clever king."
+    ],
+    "listen": {"piece": "The Musical Offering, BWV 1079: Canon per tonos (the \"endlessly rising\" canon)", "composer": "Johann Sebastian Bach", "year": "1747", "search": "Bach Musical Offering Canon per tonos endlessly rising"},
+    "listen_for": "This little canon plays a trick on your ear. Each time it comes round, it has slipped into a slightly higher key, and there is no proper ending, so it could go on climbing forever. Afterwards, look for the trio sonata from the same collection, and imagine the king on the flute.",
+    "words": [
+      {"term": "Improvise", "meaning": "To make up music on the spot."},
+      {"term": "Trio sonata", "meaning": "A Baroque piece with two melody instruments over a bass and chords; it usually takes four players."},
+      {"term": "Transverse flute", "meaning": "A flute held sideways, like the modern one."}
+    ],
+    "sources": "RNZ Concert; Robert Greenberg Music; German History in Documents and Images; Wikipedia"
+  },
+  {
+    "day": 91,
+    "title": "Bagpipes at sunrise",
+    "text": [
+      "It is Burns Night, the birthday of the poet whose Auld Lang Syne we sang on day sixty-six. All over the world people will stand up while a piper leads in the haggis. So let us have some bagpipes, in a place where you hardly ever meet them, the symphony orchestra.",
+      "Peter Maxwell Davies was born in the north of England in 1934, and he had a name for difficult, modern music. In 1971 he moved to Hoy, one of the Orkney Islands off the northern tip of Scotland, and he lived in Orkney for the rest of his life. He started a music festival there, wrote a protest piece when someone wanted to mine for uranium, and in 2004 was appointed Master of the Queen's Music. In 2005 the police came to his house over a dead swan. Swans like that are protected, but he said that he had found it under the power lines.",
+      "When the Boston Pops Orchestra asked him for a piece, he gave them a wedding he had been to on Hoy. An Orkney Wedding, with Sunrise was first played in Boston in May 1985, with John Williams, the Star Wars composer, conducting. Davies called it a picture postcard, and it tells a true story. The guests arrive in dreadful weather. The bride and groom hand each of them a glass of whisky. The band tunes up, the dancing starts, and the whisky does its work, until the fiddler can hardly hold the players together. Anyone who has played at a wedding will know exactly where we are.",
+      "At last the guests go out into the cold night and walk home across the island, with the tunes still ringing in their heads. And then the sun comes up over Caithness, on the Scottish mainland. For that, Davies saved his great surprise: a piper in full Highland dress, who walks in from the back of the hall."
+    ],
+    "listen": {"piece": "An Orkney Wedding, with Sunrise", "composer": "Peter Maxwell Davies", "year": "1985", "search": "Maxwell Davies Orkney Wedding with Sunrise bagpipes orchestra"},
+    "listen_for": "It lasts about twelve minutes, so settle in. Follow the story: bad weather first, then the procession, then the band tuning up. As the dancing gets wilder, listen for the solo violin, the fiddler, trying to keep everyone together. Watch a video if you can, because the entrance of the piper at the end is something to see.",
+    "words": [
+      {"term": "Bagpipes", "meaning": "A wind instrument in which a bag of air feeds a melody pipe and one or more drones."},
+      {"term": "Fiddle", "meaning": "Another name for the violin, used for folk and dance music."},
+      {"term": "Master of the Queen's Music", "meaning": "An honorary royal post, a little like Poet Laureate, for a leading British composer."}
+    ],
+    "sources": "Broadway Bach Ensemble; Wikipedia"
+  },
+  {
+    "day": 92,
+    "title": "Extra trains for the Rosenkavalier",
+    "text": [
+      "On this day, 26 January, in 1911, a new opera opened in Dresden. It was such a sensation that the railways had to put on extra trains to bring in people from out of town. It was Der Rosenkavalier, The Knight of the Rose, by Richard Strauss.",
+      "He was no relation to the waltz family in Vienna, whom we met on days thirty-six and sixty-seven, and he must have grown tired of telling people so. This Strauss (1864 to 1949) was from Munich, the son of a horn player. We have met him already, as the young conductor of Hansel and Gretel on day fifty-eight. For this opera he borrowed the other family's specialty and filled the score with waltzes. The story takes place in Vienna in the 1740s, long before the waltz was the fashion. He did it anyway, and it is delicious.",
+      "The Marschallin, a great lady no longer quite young, has a lover, Octavian, who is a good deal younger. She knows it can't last. A boorish baron plans to marry a rich girl named Sophie, and Octavian is sent to deliver a silver rose, the token of the engagement. He and Sophie take one look at each other, and that is that. At the end the Marschallin steps aside and lets him go. All three sing together, each with separate thoughts, in one of the most beautiful trios in opera. Octavian is sung by a woman, so it is three female voices, winding around each other.",
+      "When Strauss died in 1949, that trio was performed at his funeral in Munich. The conductor, a young man named Georg Solti, remembered it for the rest of his life. One after another the three singers broke down in tears and dropped out. Then one after another they found their voices again, and they finished together."
+    ],
+    "listen": {"piece": "Der Rosenkavalier: Presentation of the Rose, Act 2", "composer": "Richard Strauss", "year": "1911", "search": "Strauss Rosenkavalier Presentation of the Rose"},
+    "listen_for": "When the silver rose appears, listen for a chain of glittering, icy chords from flutes, harps, celesta and solo violins. That is moonlight on metal, made of sound. Then two high voices rise above it, as two people fall in love in front of a room full of guests. If you have time, go on to the final trio.",
+    "words": [
+      {"term": "Trio", "meaning": "Three players or singers, or a piece for them."},
+      {"term": "Score", "meaning": "The written-out music, showing every part for every player."},
+      {"term": "Marschallin", "meaning": "German for the wife of a field marshal."}
+    ],
+    "sources": "YourClassical; The Ford (Los Angeles Philharmonic); IRCAM; Wikipedia (Der Rosenkavalier; Richard Strauss)"
+  },
+  {
+    "day": 93,
+    "title": "Happy birthday, Mozart",
+    "text": [
+      "Mozart was born in Salzburg on this day, 27 January, in 1756, which makes him 271. At his christening he was given a name as long as a train: Joannes Chrysostomus Wolfgangus Theophilus. For his birthday we will play something from the very end of his life.",
+      "In the autumn of 1791 he was in Prague and Vienna, working at a furious pace. That year he produced The Magic Flute, a last piano concerto, the little Ave verum corpus and a Requiem that he did not live to finish. In October, a few weeks before his death, he completed a concerto for his friend Anton Stadler, a wonderful clarinet player and a bit of a rascal. Mozart called him by a made-up nonsense name, Notschibinitschibi. Stadler spent money he didn't have, and Mozart's family did not trust him an inch.",
+      "Stadler played a special instrument, now called the basset clarinet. It went several notes lower than the ordinary kind, down into a dark, velvety cellar. Mozart loved that sound and wrote for it. Then the manuscript disappeared. Mozart's widow thought that Stadler might have lost it, or pawned it, or had it stolen from him. When the concerto was printed after Mozart's death, the publishers had moved the lowest notes up, so that ordinary clarinets could manage. In our own time, builders have made new basset clarinets, and you can hear the piece much as Stadler played it.",
+      "There are only flutes, bassoons and horns in the orchestra with the strings, no trumpets and no drums, so the colours stay soft. The slow movement turned up in the film Out of Africa, and many people met it there. There is not one hard thing about it to understand. It is a man of 35, with only weeks to live, writing a tune that seems completely at peace."
+    ],
+    "listen": {"piece": "Clarinet Concerto in A major, K. 622, second movement (Adagio)", "composer": "Wolfgang Amadeus Mozart", "year": "1791", "search": "Mozart Clarinet Concerto Adagio basset clarinet"},
+    "listen_for": "There is no introduction to speak of: the clarinet itself brings in the melody, simple and unhurried. In the middle section the soloist dips down into the low, woody notes. On a basset clarinet they go lower still.",
+    "words": [
+      {"term": "Basset clarinet", "meaning": "A clarinet with a longer tube that reaches a few notes lower than usual."},
+      {"term": "Requiem", "meaning": "A Catholic Mass for the dead, set to music."},
+      {"term": "Register", "meaning": "One part of an instrument's range, such as the low register or the high one."}
+    ],
+    "sources": "Wikipedia (Clarinet Concerto; Anton Stadler; Wolfgang Amadeus Mozart)"
+  },
+  {
+    "day": 94,
+    "title": "Jean Coulthard of Vancouver",
+    "text": [
+      "Here is a composer from our own province. Jean Coulthard was born in Vancouver in 1908. Her father was a doctor, and her mother was a singer, pianist and teacher who was already playing Debussy in Vancouver when he was brand new. Jean began to compose when she was eight.",
+      "At 20 she won a scholarship and went to London, where one of her teachers was Ralph Vaughan Williams, our friend with the harmonica piece on day twenty-seven. That was only the start. Over the years she took her music to some of the most famous composers of the century, one after another, to hear what they thought: Schoenberg, Bartók, Milhaud, Nadia Boulanger. She learned from them all, and by the middle of the 1940s she had a style of her own, lyrical, deeply felt and honest.",
+      "In 1947 she joined the brand-new music department at the University of British Columbia, and taught there for 26 years. She wrote more than 350 works. Many of them have this coast in them. One is based on the journals of the painter Emily Carr. Another uses the songs of real birds recorded on Vancouver Island. For Maureen Forrester, whom we met on day sixty-nine, she wrote a set of songs called Spring Rhapsody. And in 1972 she helped to start the Okanagan Music Festival for Composers, right here in the valley.",
+      "The Bird of Dawning, from 1949, was first written for violin and piano, and later she gave the violin a setting of harp and strings. If you know Vaughan Williams's The Lark Ascending, you will feel at home, although this bird has a voice of its own, more wistful and searching. Coulthard went on composing for nearly thirty years after she retired, and she died in 2000, at 92."
+    ],
+    "listen": {"piece": "The Bird of Dawning, for violin, harp and strings", "composer": "Jean Coulthard", "year": "1949", "search": "Jean Coulthard The Bird of Dawning violin"},
+    "listen_for": "Listen to the solo violin as a single voice in a wide, quiet landscape. The music doesn't hurry, and there is spring in it, with a touch of longing. If you find the version with piano as well, compare the two: the harp and strings give the same tune a different light.",
+    "words": [
+      {"term": "Rhapsodic", "meaning": "Free and flowing, as if made up in the moment."},
+      {"term": "Pastoral", "meaning": "Suggesting the countryside and a peaceful outdoor scene."},
+      {"term": "Lyrical", "meaning": "Songlike, with a melody that flows."}
+    ],
+    "sources": "The Canadian Encyclopedia; Vancouver Classical Music; Wikipedia"
+  },
+  {
+    "day": 95,
+    "title": "Huapango, and three tunes from Veracruz",
+    "text": [
+      "It is the end of January. We need sunshine and a trumpet. In 1941 the conductor Carlos Chávez, who had given the first performance of McPhee's gamelan piece (day eighty-four), was planning a concert of traditional Mexican music. He sent a young man from his percussion section, José Pablo Moncayo, down to the coast of Veracruz to find something good.",
+      "Moncayo went with a friend, the composer Blas Galindo, to the town of Alvarado, and they spent several days with the local musicians. Their music is the huapango, played on violin, harp and guitars of different sizes, for dancers with very quick feet. Moncayo got out his pencil and ran into trouble. The singers never sang the same tune twice in the same way! Any of us who have tried to write down a blues solo will feel for him.",
+      "He asked an older composer for advice, and was told to put the tunes down as he had first heard them, and after that to develop them in his own way. So he took three huapangos and dressed them for a full orchestra. The violins, the harp and the trumpet keep their old jobs from the village band. The rhythm keeps switching between groups of two and groups of three, which gives the music its gallop.",
+      "Chávez conducted the first performance in the Palace of Fine Arts in Mexico City on 15 August 1941. Moncayo was 29. He became a respected conductor, but he died in 1958, just before he would have turned 46, and he never had a bigger success than this. One cellist who plays it calls it one of the happiest pieces he knows. It lasts about nine minutes, and it is a good deal cheaper than a flight."
+    ],
+    "listen": {"piece": "Huapango", "composer": "José Pablo Moncayo", "year": "1941", "search": "Moncayo Huapango orchestra"},
+    "listen_for": "Within the first minute or so the trumpets bring in a swinging tune, and the strings and woodwinds copy it. The middle part is slower and gentler, with the woodwinds leading. Then the pace picks up again, and toward the end a trumpet and a trombone fight a duel, throwing phrases at each other.",
+    "words": [
+      {"term": "Huapango", "meaning": "A lively Mexican folk dance and song style with shifting rhythms."},
+      {"term": "Hemiola", "meaning": "A rhythm trick in which groups of two and groups of three trade places."},
+      {"term": "Transcribe", "meaning": "To write down music by listening to it."}
+    ],
+    "sources": "Hollywood Bowl (Los Angeles Philharmonic); The Orchestra Now (Bard College); Runyan Program Notes; New Bedford Symphony; Wikipedia"
+  },
+  {
+    "day": 96,
+    "title": "Lili Boulanger's spring morning",
+    "text": [
+      "The name Nadia Boulanger keeps turning up in these lessons. She taught Copland, and Piazzolla, and she looked at Jean Coulthard's music too. Today we meet her little sister, who was the composer in the family.",
+      "Lili Boulanger was born in Paris in 1893. Pneumonia when she was two left her in poor health for the rest of her life, and illness kept interrupting her studies. But she was astonishingly gifted. The great prize for young French composers was the Prix de Rome, which Bizet had once won (day thirty-eight). Nadia tried for it four times and never won the first prize. Lili entered in 1912 and collapsed from illness. She came back the following year and won, at 19, the first woman ever to do so.",
+      "The prize meant a stay in a villa in Rome, but her health and the First World War cut it short. She and Nadia threw themselves into helping the music students who had been sent to the front. They wrote to them, mailed parcels, and put together a newsletter so that the young men could keep in touch with one another.",
+      "By 1917 Lili's health was failing. That spring she began a pair of pieces built from the same theme. One is called D'un soir triste, Of a Sad Evening. The other is D'un matin de printemps, Of a Spring Morning. She finished them in January 1918, among the last music she could write down with her own hand. After that she dictated to Nadia. She died that March, at 24. Nadia went on to teach half the composers in these lessons, or so it seems, and was buried at last in the same grave. You would never guess any of this from the Spring Morning. It is five minutes of quick, sparkling light."
+    ],
+    "listen": {"piece": "D'un matin de printemps (Of a Spring Morning)", "composer": "Lili Boulanger", "year": "1918", "search": "Lili Boulanger D'un matin de printemps orchestra"},
+    "listen_for": "Light, quick strings set the pace, and a flute steps in with the tune. From time to time the brightness fades, and the music turns dreamy, with violins and the bell-like celesta we met in The Nutcracker. At the end everything rushes back, and a harp sweeps us out the door.",
+    "words": [
+      {"term": "Prix de Rome", "meaning": "A French prize that sent young artists and composers to live and work in Rome."},
+      {"term": "Companion pieces", "meaning": "Two works written to go together."},
+      {"term": "Glissando", "meaning": "A fast slide over many notes, such as a sweep across the strings of a harp."}
+    ],
+    "sources": "Boston Symphony Orchestra; Wikipedia"
+  },
+  {
+    "day": 97,
+    "title": "Philip Glass, born 90 years ago today",
+    "text": [
+      "Philip Glass was born in Baltimore on 31 January 1937, ninety years ago today. His father owned a record store. The records that nobody bought came home, and since the ones that nobody bought were often modern classical music, the boy grew up on it.",
+      "He went to Paris to study, and yes, his teacher was Nadia Boulanger. While he was there he worked on a film score with the Indian sitar master Ravi Shankar and the drummer Alla Rakha, and it opened his ears. Indian rhythm, as he understood it, was built by adding small units together, like beads on a string. Western music mostly chops a long bar into smaller pieces.",
+      "Back in New York he began to write with beads. Short patterns repeat, and every so often something small is added or taken away. We met this idea on day twenty-nine, under the name of minimalism. It did not pay the rent. He ran a moving company with his cousin, worked as a plumber, and drove a taxi. In 1976 his opera Einstein on the Beach played at the Metropolitan Opera, and he still went on driving a cab for a while after that.",
+      "In the end the world came around to him. He has written some fifteen symphonies, many operas, and music for films such as The Hours and The Truman Show. The newest symphony, about Abraham Lincoln, was first played last July by the Boston Symphony. In 1982 he made an album called Glassworks, with short pieces meant to win over ordinary listeners. There was even a special mix of it for that new gadget, the Walkman. It begins with a quiet piano piece that is simply called Opening."
+    ],
+    "listen": {"piece": "Opening, from Glassworks", "composer": "Philip Glass", "year": "1981", "search": "Philip Glass Glassworks Opening piano"},
+    "listen_for": "One hand plays three notes in the time that the other plays two, so the rhythm seems to shimmer. If you want to feel it, tap three with your right hand against two with your left. It's harder than it sounds. Only a few chords change, slowly, and at the very end a horn quietly enters.",
+    "words": [
+      {"term": "Sitar", "meaning": "A long-necked Indian string instrument, plucked, with extra strings that ring along."},
+      {"term": "Three against two", "meaning": "Playing three even notes in one part while another part plays two in the same time."},
+      {"term": "Additive rhythm", "meaning": "Rhythm built by adding short groups of beats together."}
+    ],
+    "sources": "Wise Music Classical; Wikipedia (Philip Glass; Glassworks)"
+  },
+  {
+    "day": 98,
+    "title": "The Trout",
+    "text": [
+      "Yesterday was also the birthday of Franz Schubert, born in Vienna on 31 January 1797. He stood about five feet tall, and his friends called him Schwammerl, Little Mushroom. We met him on day eighteen with a horror story, The Erl-King. Today he is on his summer holidays.",
+      "In the summer of 1819 he was 22 and visiting the pretty town of Steyr, in Upper Austria. A rich local music lover, Sylvester Paumgartner, played the cello and liked to have friends in to make music. He had a favourite among Schubert's songs, The Trout, about a lively fish in a clear brook and the fisherman who tricks it. Would Schubert write something for the house, and could the trout be in it?",
+      "Schubert obliged with a quintet, a piece for five players. A piano quintet normally has two violins, a viola and a cello along with the piano. Paumgartner's friends had just been playing a piece by Hummel with a double bass in it, so Schubert dropped the second violin and wrote for a bass. That was a stroke of luck. With the bass looking after the bottom, the piano is set free to splash about at the top, and that is why the whole piece sounds so sunny and wet.",
+      "It has five movements, and the fourth is the famous one. The song tune is played, and then come variations in which everybody gets a turn, the same plan as a jazz or blues tune with solos. It was not published until 1829, the year after his death. He was 31 when he died, and he left all of us an open window onto a summer morning. It will do nicely for the first of February."
+    ],
+    "listen": {"piece": "Piano Quintet in A major, D. 667, \"The Trout\", fourth movement", "composer": "Franz Schubert", "year": "1819", "search": "Schubert Trout Quintet fourth movement variations"},
+    "listen_for": "First comes the song tune, plain and serene. Then follow it from player to player. In the third variation the cello and the bass growl the tune while the piano dashes about high above them. In the last one you will hear the piano's quick, leaping figure from the original song: that is the fish.",
+    "words": [
+      {"term": "Quintet", "meaning": "Five players, or a piece written for them."},
+      {"term": "D. number", "meaning": "The catalogue number of a Schubert work, named after the scholar Otto Erich Deutsch."},
+      {"term": "Arpeggio", "meaning": "The notes of a chord played one after another instead of together."}
+    ],
+    "sources": "Chris Darwin programme notes (University of Sussex); Wikipedia (Trout Quintet; Franz Schubert)"
+  },
+  {
+    "day": 99,
+    "title": "Palestrina, who saved church music (or didn't)",
+    "text": [
+      "Giovanni Pierluigi died in Rome on this day, 2 February, in 1594. We call him by the name of the small town he came from, Palestrina. He was so admired that his funeral was held in St. Peter's, and the plate on his coffin called him the Prince of Music. He was buried under the floor there, and nobody has ever found the spot.",
+      "He started as a choirboy, and he directed the music in one after another of the great churches of Rome, St. Peter's among them. The years between 1572 and 1580 were terrible for him. The plague carried off his brother, two of his sons and his wife. He married again, to a wealthy widow, and at last had enough money to compose in peace. He left more than a hundred Masses and hundreds of shorter pieces.",
+      "Around one of the Masses there is a famous legend. In the 1560s the leaders of the Church were meeting at the Council of Trent, and some of them complained that in the fancy music of the day, with every voice singing something different, no one could make out the holy words. They were about to ban it, the story goes, and to go back to plain chant. Then Palestrina stepped forward with a Mass in six voices, so clear and so lovely that the cardinals gave in, and music was saved. In the 20th century a German composer even wrote an opera about it.",
+      "It makes a wonderful story, but there is no evidence for it. The Council never did decide to ban such music, and the Mass had probably been written already. But listen to it, and you will see why people believed the tale. The Mass is named for Pope Marcellus, who had been on the throne for only three weeks in 1555. He has been remembered for more than four and a half centuries because of a piece of music."
+    ],
+    "listen": {"piece": "Missa Papae Marcelli (Pope Marcellus Mass): Gloria", "composer": "Giovanni Pierluigi da Palestrina", "year": "about 1562", "search": "Palestrina Missa Papae Marcelli Gloria"},
+    "listen_for": "Most of the time the voices move together in chords, so the words come through clearly. Follow along with the Latin if you can find it. Notice, too, that all six voices are seldom singing at once. Palestrina keeps changing the grouping, high against low, and saves the full choir for the important words.",
+    "words": [
+      {"term": "Gloria", "meaning": "The second sung part of the Mass, a hymn of praise."},
+      {"term": "Council of Trent", "meaning": "A long series of Church meetings in the 1500s that answered the Protestant Reformation."},
+      {"term": "Homophony", "meaning": "Voices moving together in chords, the opposite of the woven style of polyphony."}
+    ],
+    "sources": "Wikipedia (Missa Papae Marcelli; Giovanni Pierluigi da Palestrina)"
+  },
+  {
+    "day": 100,
+    "title": "Whose sonata is it, anyway?",
+    "text": [
+      "One hundred lessons! To mark the day, a detective story. Felix Mendelssohn was born on 3 February 1809, so it is his birthday. The present, however, goes to his big sister Fanny.",
+      "In 1970 an old handwritten piano sonata turned up in France. It was called Easter Sonata, and on it was the name F. Mendelssohn. A French pianist recorded it two years later, as a newly discovered work by Felix. It is a big, serious piece, and people were impressed. A few scholars wondered. In letters and in a diary from 1829, Fanny had mentioned an Easter Sonata of her own. But the manuscript was in private hands, nobody could show whose writing was on it, and the doubters were not taken very seriously.",
+      "Then, in 2010, Angela Mace, a music student at Duke University in North Carolina, was allowed to see it for about three quarters of an hour. She knew Fanny's handwriting very well. This was it. Even better, a bound book of Fanny's music had some pages missing, and these pages fitted the gap exactly. They had been cut out. The date was 1828, when Fanny was 22. On 7 September 2012 the sonata was at last played in public under its real composer's name.",
+      "We heard on day thirty-five how her family kept her from publishing. She wrote more than 450 pieces, and ran a series of Sunday concerts in the family's house in Berlin. In 1846, at the age of 40, she finally published a book of songs as her Opus 1, and she did it without asking her brother. The next May she had a stroke while rehearsing one of his cantatas, and it killed her. Felix was dead within six months. It would be nice to think that he would have laughed at the mix-up, and set the record straight himself."
+    ],
+    "listen": {"piece": "Easter Sonata (Ostersonate) in A major", "composer": "Fanny Hensel, born Mendelssohn", "year": "1828", "search": "Fanny Mendelssohn Hensel Easter Sonata piano"},
+    "listen_for": "It begins in a gentle, singing mood. The slow second movement contains a fugue like one of Bach's, with the voices entering one after another. The finale is stormy: it pictures the moment of Christ's death. Wait for the ending, when the storm gives way to an old Lutheran hymn, quiet and full of light.",
+    "words": [
+      {"term": "Autograph", "meaning": "A manuscript in the composer's own handwriting."},
+      {"term": "Chorale", "meaning": "A Lutheran hymn tune."},
+      {"term": "Opus 1", "meaning": "The first work a composer publishes with a number."}
+    ],
+    "sources": "Duke University (Duke Today); HenselPushers; Wikipedia (Easter Sonata; Fanny Mendelssohn; Felix Mendelssohn)"
+  },
+  {
+    "day": 101,
+    "title": "Ann Southam's glass houses",
+    "text": [
+      "Philip Glass turned ninety on Sunday. Four days after him, on 4 February 1937, exactly ninety years ago today, a girl was born in Winnipeg who would write music out of small repeating patterns too. Ann Southam belonged to a wealthy newspaper family. They moved to Toronto when she was three, and at 15, after a summer at the music camp in Banff, she began to compose.",
+      "She started out with electronic music, on machines and tape, and for many years she wrote for modern dancers. She made about thirty scores for what became the Toronto Dance Theatre, and she helped to keep it going with her own money, without making a fuss about it. In 1981 she and a friend, Mary Gardiner, founded the Association of Canadian Women Composers, and she was its first president.",
+      "Then she bought a house with a grand piano in it. She turned back to real strings and hammers, and out came Rivers, and in 1981 Glass Houses, a set of fifteen pieces. They look simple on paper. They are not. The pianist who knows them best, Christina Petrowska Quilico, compares them to the hardest studies of Franz Liszt. In her last years Southam went the other way, and wrote music that is very slow and very still.",
+      "She was named to the Order of Canada in 2010, but she was too ill to go to the ceremony, and she died that November. Then came the surprise. She had left some 14 million dollars to the Canadian Women's Foundation, to help women and girls. At that time it was the largest private gift ever made to a women's organization in Canada. She had spent her life writing music out of tiny pieces that add up to something big, and she left the world in the same way."
+    ],
+    "listen": {"piece": "Glass Houses No. 5", "composer": "Ann Southam", "year": "1981", "search": "Ann Southam Glass Houses 5 Christina Petrowska Quilico"},
+    "listen_for": "Quick little scraps of melody go round and round, and as they overlap, longer tunes seem to float up out of them. It is like watching a wheel spin until you see a picture in it. Compare it with the Glass piece from Sunday. Southam is faster and more tuneful, and you may find your head nodding.",
+    "words": [
+      {"term": "Electronic music", "meaning": "Music made or changed with electronic equipment."},
+      {"term": "Composer-in-residence", "meaning": "A composer who works with one company or orchestra for a time."},
+      {"term": "Motif", "meaning": "A short musical idea that a piece is built from."}
+    ],
+    "sources": "MusicWeb International; Wikipedia"
+  },
+  {
+    "day": 102,
+    "title": "Verdi and the chocolate project",
+    "text": [
+      "After Aida, in 1871, Giuseppe Verdi announced that he was finished with opera. He was rich and famous, and he wanted to be left alone. His publisher, Giulio Ricordi, had other ideas, and it took him most of ten years.",
+      "One evening in 1879, over dinner, Ricordi steered the talk to Shakespeare, and then to Othello, the general who is poisoned by jealousy. The writer Arrigo Boito made a script out of it. Verdi would promise nothing. Among themselves they nicknamed it chocolate, and for three Christmases in a row Ricordi sent him a chocolate cake, with a little figure of the Moor on top, as a gentle hint.",
+      "It worked. Otello opened at La Scala in Milan on this day, 5 February, in 1887, one hundred and forty years ago. Verdi was 73. He had kept everything secret, and he insisted on the right to cancel it at the last minute. He needn't have worried. He was called out in front of the curtain twenty times. Down in the orchestra, among the cellos, sat a 19-year-old named Arturo Toscanini, who grew up to be one of the great conductors of the opera.",
+      "In his youth Verdi had written operas as a chain of songs with applause in between. This one hardly stops for breath. It has no overture. The curtain goes up in the middle of a storm at sea, with a crowd on the shore watching a ship fight for its life. And deep under it all the organ holds down three notes that clash horribly with one another, on and on. You may not notice them, only that something is wrong. When the storm dies down, they stop, and you suddenly find that you can breathe."
+    ],
+    "listen": {"piece": "Otello: opening storm scene, Act 1", "composer": "Giuseppe Verdi", "year": "1887", "search": "Verdi Otello opening storm scene Una vela"},
+    "listen_for": "Woodwinds shoot up and down like spray, and brass and drums make the thunder. Use good speakers and hunt for that low, sour rumble from the organ. It is held right through the storm. When it finally lets go, notice how the air seems to clear.",
+    "words": [
+      {"term": "Libretto", "meaning": "The words of an opera; Boito wrote this one."},
+      {"term": "La Scala", "meaning": "The famous opera house in Milan."},
+      {"term": "Curtain call", "meaning": "When performers, or the composer, come back out to bow to the applause."}
+    ],
+    "sources": "Opera Australia; YourClassical; The Listeners' Club; Wikipedia"
+  },
+  {
+    "day": 103,
+    "title": "Music for the Year of the Goat",
+    "text": [
+      "Happy New Year, again! Today, Saturday 6 February, is the first day of the Chinese calendar, and the Year of the Goat begins. In China the holiday is called the Spring Festival, and it has its own music, which turns up there on special occasions as faithfully as Jingle Bells does here.",
+      "The Spring Festival Overture was written in 1955 and 1956 by Li Huanzhi, who was born in Hong Kong in 1919 and died in Beijing in 2000. As a young man in the 1930s and 1940s he lived in the north of Shaanxi province, in northwest China, and studied at an arts college there. His teacher, Xian Xinghai, had been to Paris and had studied with Paul Dukas, the man with the runaway broom on day seventy-nine. Xian's great idea was to let Chinese folk music speak through a Western orchestra.",
+      "Li took him at his word. The tunes in the overture are folk tunes from that region. The orchestra is the ordinary one, with trumpets, trombones and all, but Chinese drum and cymbals sit in the percussion. If you think it sounds a bit like Dvořák, you are not alone. Orchestras' own program notes make the same comparison.",
+      "The overture is the first part of a longer suite, but it soon began a life of its own, and it is played for every kind of celebration. In 2007 it even left the Earth. China sent its first probe to the moon, and a recording of the overture was on board, so that it could be broadcast back from space. Not bad for a handful of country tunes."
+    ],
+    "listen": {"piece": "Spring Festival Overture", "composer": "Li Huanzhi", "year": "1955 to 1956", "search": "Li Huanzhi Spring Festival Overture orchestra"},
+    "listen_for": "It bursts in like a street party, with the drums and cymbals driving it along. After a while the noise dies down, and an oboe sings a graceful, simple song, a kind of wish for luck and peace. Then the party comes back. The whole thing takes about five minutes.",
+    "words": [
+      {"term": "Spring Festival", "meaning": "The Chinese New Year, which falls on a different date each year between late January and late February."},
+      {"term": "Folk tune", "meaning": "A traditional melody passed on by ear, usually by an unknown composer."},
+      {"term": "Percussion section", "meaning": "The players of drums, cymbals, bells and everything else that is struck or shaken."}
+    ],
+    "sources": "St. Louis Symphony Orchestra; Hollywood Bowl (Los Angeles Philharmonic); Hong Kong Observatory; Wikipedia"
+  },
+  {
+    "day": 104,
+    "title": "Healey Willan calls the spring",
+    "text": [
+      "Healey Willan used to describe himself like this: \"English by birth; Canadian by adoption; Irish by extraction; Scotch by absorption.\" We heard his name on day twenty-eight. On this Sunday morning, let us go to his church.",
+      "He was born in London in 1880, and came to Toronto in 1913 to teach at the Conservatory. In 1921 he left his post at St. Paul's on Bloor Street and moved to another church, St. Mary Magdalene. He stayed there until he died, in 1968, at the age of 87. That's a run of nearly 47 years, and since our Monsieur Widor managed 64 in Paris on day sixty-two, you begin to think that organ lofts are good for the health.",
+      "Willan loved the old chant of the Church, which we met on day two, and the Renaissance choirs of day four. His building helped him. The sound rings on in there, so that a melody can rise and hang in the air. He wrote more than 800 works, including two symphonies and several operas, but the ones that last are the short pieces that he made for his own choir, for ordinary Sundays. In 1953 he was asked for an anthem for the coronation of Queen Elizabeth, the first composer living outside Britain to have that honour. In 1967 he was named to the brand-new Order of Canada, and later he was put on a stamp.",
+      "Rise Up, My Love, My Fair One, from 1929, is perhaps the best loved of all. The words are from the Song of Solomon in the Bible, an ancient love poem. Someone is standing outside and calling: the winter is over, the rain has stopped, the flowers are coming, and it's time to go out. It lasts about two minutes. In early February in Canada, that is a promise more than a weather report, but it is good to hear it from a choir."
+    ],
+    "listen": {"piece": "Rise Up, My Love, My Fair One", "composer": "Healey Willan", "year": "1929", "search": "Healey Willan Rise Up My Love My Fair One choir Elora"},
+    "listen_for": "There are no instruments, only a choir in four parts, and nothing is done to show off. Listen to how closely the music follows the words, as if it were being spoken. It is so short that you can play it three times: once for the tune, once for the low voices, and once with your eyes closed.",
+    "words": [
+      {"term": "Motet", "meaning": "A short sacred piece for choir, usually unaccompanied."},
+      {"term": "Song of Solomon", "meaning": "A book of love poetry in the Bible, also called the Song of Songs."},
+      {"term": "Precentor", "meaning": "The person in charge of the singing in a church."}
+    ],
+    "sources": "The Canadian Encyclopedia; MusicWeb International; Classics Today; Wikipedia"
   }
 ];

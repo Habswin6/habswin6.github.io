@@ -1285,5 +1285,853 @@ window.LESSONS_ROCK = [
       {"term": "Gospel quartet", "meaning": "Four singers in close harmony, the style the Jordanaires brought to Elvis's records."}
     ],
     "sources": "ScottyMoore.net; The Canadian Encyclopedia; CTV News; Wikipedia"
+  },
+  {
+    "day": 75,
+    "title": "Jimmy Page and the guitar nobody claimed",
+    "text": [
+      "Happy birthday to Jimmy Page, who found his first guitar in a house where nobody could say whose it was. The guitarist of Led Zeppelin was born on January 9, 1944, in Heston, in the west of London. In 1952, his family moved to a house on Miles Road in Epsom, Surrey. There he found his first guitar, a Spanish guitar, and nobody seemed to know who had left it there. He began to play the guitar at about age 12 and learned mostly by listening to records. In 1957, at age 13, he played on a BBC television talent program in a skiffle group.",
+      "Jimmy Page worked as a studio guitarist in London in the early 1960s, playing on other people's records. His first session for Decca Records was \"Diamonds\" by Jet Harris and Tony Meehan, which went to No. 1 in Britain in early 1963. He played rhythm guitar at the sessions for \"I Can't Explain,\" the Who's first single, and he also did session work on Petula Clark's \"Downtown\" and Shirley Bassey's \"Goldfinger.\" Sometimes he played his electric guitar with a cello bow, an idea he said he got from another session musician, David McCallum Sr.",
+      "Jimmy Page turned down Eric Clapton's place in the Yardbirds and suggested his friend Jeff Beck for the job. Then Jimmy Page joined the Yardbirds himself in 1966, first on bass and then on lead guitar beside Jeff Beck. When he was putting his next band together, Jimmy Page wanted Terry Reid as the singer, but Terry Reid said no and suggested Robert Plant instead. Led Zeppelin's four members first played together in August 1968, in a room below a record store on Gerrard Street in London. The band's manager, Peter Grant, suggested dropping the letter \"a\" from the word \"lead\" in the name. Led Zeppelin's first album was recorded and mixed in nine days, and Jimmy Page paid the costs.",
+      "Then there is that song. \"Stairway to Heaven\" was first played in public on March 5, 1971, at the Ulster Hall in Belfast. Jimmy Page played the guitar solo on a 1959 Fender Telecaster that Jeff Beck had given him. When he played the song in concert, he used a Gibson guitar with two necks, one with six strings and one with twelve, so that he did not have to change guitars during the song. Led Zeppelin never allowed \"Stairway to Heaven\" to be sold as a single. Led Zeppelin's drummer, John Bonham, died on September 25, 1980, and that December the other three members announced that the band could not continue. Years later, on December 10, 2007, the three surviving members played a concert at the O2 Arena in London, and 20 million requests for tickets came in online. Not bad for a boy who started with somebody else's guitar."
+    ],
+    "listen": {
+      "piece": "Stairway to Heaven",
+      "composer": "Led Zeppelin",
+      "year": "1971",
+      "search": "Led Zeppelin Stairway to Heaven 1971"
+    },
+    "listen_for": "It opens with one acoustic guitar, picked with the fingers, and a little choir of recorders, all played by John Paul Jones. Then be patient: the drums do not come in until more than four minutes have gone by. The solo near the end is the Telecaster.",
+    "words": [
+      {
+        "term": "Recorder",
+        "meaning": "A simple wooden flute, blown from the end, that many of us met in a school classroom."
+      },
+      {
+        "term": "Double-neck guitar",
+        "meaning": "One guitar body with two necks, usually one with twelve strings and one with six."
+      }
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 76,
+    "title": "Howlin' Wolf, the man who could not yodel",
+    "text": [
+      "Some singers have a voice, and some have a force of nature. Howlin' Wolf, the great Chicago blues singer, died on January 10, 1976, at the age of 65. He was born Chester Arthur Burnett on June 10, 1910, in White Station, Mississippi. He got his name in childhood, when his grandfather warned him that wolves would come and get him. As a young man, Howlin' Wolf stood 191 centimetres tall and weighed about 125 kilograms.",
+      "Howlin' Wolf learned guitar in Mississippi from the Delta bluesman Charley Patton. After moving to Parkin, Arkansas, in 1933, he learned harmonica from Sonny Boy Williamson II. He admired the yodelling country singer Jimmie Rodgers, but he said he could not yodel, so he howled instead. Sam Phillips of Memphis recorded Howlin' Wolf, and never forgot the fervour in the singer's face.",
+      "Howlin' Wolf moved to Chicago in late 1952 at the urging of Leonard Chess of Chess Records. His guitarist there was Hubert Sumlin, who was known for short, surprising solos that suited the big voice. Howlin' Wolf paid the members of his band a decent salary and offered them health insurance. He could barely read into his forties, and then he went back to school.",
+      "\"Smokestack Lightning\" was recorded by Howlin' Wolf in January 1956 at the Chess studio in Chicago. The song got its title from the sparks Howlin' Wolf had seen flying from the smokestacks of trains at night. In 1965, The Rolling Stones insisted that Howlin' Wolf be their special guest on the American television show \"Shindig!\" Later, in 1991, Howlin' Wolf was inducted into the Rock and Roll Hall of Fame as an early influence. His gravestone has a guitar and a harmonica etched into it. Not bad for a man who could not yodel."
+    ],
+    "listen": {
+      "piece": "Smokestack Lightning",
+      "composer": "Howlin' Wolf",
+      "year": "1956",
+      "search": "Howlin' Wolf Smokestack Lightning 1956"
+    },
+    "listen_for": "The whole song sits on one chord, like \"Bo Diddley\" on day 31, and rolls along like a freight train. That is Wolf himself on the harmonica, harp players, and Hubert Sumlin is one of the two guitarists. And yes, he howls.",
+    "words": [
+      {
+        "term": "Vamp",
+        "meaning": "A short pattern repeated over and over while the singer or soloist does what he likes on top."
+      },
+      {
+        "term": "Smokestack",
+        "meaning": "The chimney on a steam locomotive, which could throw sparks into the night sky."
+      }
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 77,
+    "title": "The Stampeders and a rented banjo",
+    "text": [
+      "Here is a Canadian hit that nearly every one of us can hum, and it owes its charm to a rental counter. The Stampeders were a rock band from Calgary, Alberta. They started in Calgary in 1964 as a group called the Rebounds. In January 1965, the Rebounds took on a manager named Mel Shaw and changed their name to the Stampeders. In 1966, the Stampeders moved to Toronto, playing bars and hotels across Canada on the way. In their early days, they wore denim outfits and cowboy hats on stage.",
+      "In 1968, the Stampeders shrank from six members down to three. Those three were Rich Dodson on guitar, Ronnie King on bass, and Kim Berly on drums. All three of them sang and wrote songs. Then, in 1971, the Stampeders had a big Canadian hit with \"Carry Me.\"",
+      "\"Sweet City Woman\" was written by Rich Dodson of the Stampeders, down in a basement apartment in Toronto. He first wrote the famous banjo part as a guitar part. On the way to the studio, he rented a banjo, because he thought it would sound good. He then recorded that banjo part in a couple of tries. The Stampeders' record company was nervous about the banjo, but it agreed to release the song.",
+      "\"Sweet City Woman\" spent four weeks at No. 1 in Canada in 1971, and it reached No. 8 on the main American chart. It won the Juno Award for best single, and Rich Dodson won for his songwriting. The Stampeders toured Brazil in 1972, and they were especially popular in the Netherlands. The three Stampeders got back together in July 1992 for a concert at the Saddledome in Calgary during the Calgary Stampede. Ronnie King of the Stampeders died in March 2024, at age 76. Somewhere, one hopes, the shop that rented out that banjo is still telling the story."
+    ],
+    "listen": {
+      "piece": "Sweet City Woman",
+      "composer": "The Stampeders",
+      "year": "1971",
+      "search": "The Stampeders Sweet City Woman 1971"
+    },
+    "listen_for": "The banjo, of course, which is the main instrument on the record and not what anybody expected from a rock band in 1971. Remember that Rich Dodson rented it on the way to the studio and got it down in a couple of tries.",
+    "words": [
+      {
+        "term": "Lick",
+        "meaning": "A short, catchy phrase played on a guitar, banjo or harmonica."
+      },
+      {
+        "term": "Franglais",
+        "meaning": "A playful mixture of French and English, which this song has been listed under."
+      }
+    ],
+    "sources": "The Canadian Encyclopedia; National Music Centre (Amplify); Classic Bands; Wikipedia"
+  },
+  {
+    "day": 78,
+    "title": "The Moody Blues on a Tuesday afternoon",
+    "text": [
+      "What do you do when the record company asks for Dvorak? If you are the Moody Blues, you smile, nod and make something else. The Moody Blues formed in Birmingham, England, in May 1964. They took the letters M and B from the Mitchells and Butlers brewery, which they hoped would sponsor them. Their name was also a nod to Duke Ellington's song \"Mood Indigo.\" They had a No. 1 hit in Britain with \"Go Now,\" which the American singer Bessie Banks recorded first. Ray Thomas played harmonica in the early days and later became known for his flute.",
+      "In 1966, when two of the first members had left, Justin Hayward and John Lodge joined the Moody Blues. Mike Pinder of the band had once worked for the company that made the Mellotron, which is a keyboard that plays recordings of other instruments. He finally got a Mellotron of his own in 1967, and it changed the band's sound.",
+      "In 1967, the Moody Blues' record company wanted a record that joined Dvorak's \"New World Symphony\" with rock and roll, to show off its new stereo sound. The Moody Blues recorded their own songs instead, without telling the company's executives. Peter Knight arranged and conducted the orchestra music that joins the songs together. The orchestra on the Moody Blues' album was called the London Festival Orchestra, a name for a group of hired studio players. The album was named \"Days of Future Passed,\" and it follows one day from dawn to night. Record company executives were disappointed when they heard the album, because it was not Dvorak.",
+      "Justin Hayward wrote \"Tuesday Afternoon\" outdoors with an acoustic guitar, on a Tuesday afternoon, and he has said it was written in Lydiard Park in Swindon, the place his mother used to take him as a child. That song reached No. 12 in Canada in 1968, and the album \"Days of Future Passed\" climbed to No. 3 on the American album chart in 1972, five years after it was made. The Moody Blues entered the Rock and Roll Hall of Fame in 2018. The executives never did get their Dvorak, and nobody seems to have missed it."
+    ],
+    "listen": {
+      "piece": "Tuesday Afternoon",
+      "composer": "The Moody Blues",
+      "year": "1967",
+      "search": "The Moody Blues Tuesday Afternoon Days of Future Passed"
+    },
+    "listen_for": "The sweep of what sounds like strings behind the singer is Mike Pinder's Mellotron, the same kind of keyboard we heard on \"Strawberry Fields Forever\" on day 69. The mood changes partway through, and Ray Thomas has a short flute solo near the end.",
+    "words": [
+      {
+        "term": "Stereo",
+        "meaning": "Sound recorded on two channels, so that the music seems to spread out between two speakers."
+      },
+      {
+        "term": "Interlude",
+        "meaning": "A short piece of music that joins two larger ones."
+      }
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 79,
+    "title": "Johnny Cash goes to Folsom Prison",
+    "text": [
+      "On this day in 1968, Johnny Cash went to prison. He was only there for the day, and he brought a band. Johnny Cash was born in Arkansas on February 26, 1932, and as a small boy he worked in the cotton fields. Later, he served in the United States Air Force in West Germany, where he worked as a Morse code operator. His unit saw a film there called \"Inside the Walls of Folsom Prison,\" and it gave him the idea for a song. He then recorded \"Folsom Prison Blues\" at Sun Studio in Memphis on July 30, 1955. There was no drummer on that record, so he put paper under his guitar strings to imitate a snare drum.",
+      "Johnny Cash was accused of taking the tune of \"Folsom Prison Blues\" from a 1953 song called \"Crescent City Blues.\" He later paid about 75,000 American dollars to Gordon Jenkins, who had put \"Crescent City Blues\" on a record. And although Johnny Cash had an outlaw image, he never served a prison sentence. He was jailed seven times for minor offences, one night each time.",
+      "Johnny Cash played two concerts inside Folsom State Prison in California on January 13, 1968. The first Folsom concert began at 9:40 in the morning, and the second began at 12:40 in the afternoon. Performing with Johnny Cash at Folsom were June Carter, Carl Perkins and the Statler Brothers. The prisoners at Folsom were asked not to cheer until Johnny Cash had introduced himself. Johnny Cash ended both Folsom shows with \"Greystone Chapel,\" a song written by Glen Sherley, one of the prisoners.",
+      "The live album \"At Folsom Prison\" came out in May 1968 and went to No. 1 on the American country album chart. The live recording of \"Folsom Prison Blues\" was a No. 1 country single, and it won Johnny Cash a Grammy. Johnny Cash proposed to June Carter on stage at the London Gardens in London, Ontario, on February 22, 1968, less than six weeks after the Folsom concerts. His manager, Saul Holiff, was a concert promoter from London, Ontario. Johnny Cash and June Carter were married on March 1, 1968. Johnny Cash died on September 12, 2003, at age 71. Two shows in one day, and people are still listening to them."
+    ],
+    "listen": {
+      "piece": "Folsom Prison Blues (live, 1968)",
+      "composer": "Johnny Cash",
+      "year": "1968",
+      "search": "Johnny Cash Folsom Prison Blues live at Folsom Prison 1968"
+    },
+    "listen_for": "The chugging rhythm of a train song, which is what this is, along with a prison song. Here is a studio secret: a cheer you hear after one of the grimmest lines was added later. The real prisoners were more careful than that.",
+    "words": [
+      {
+        "term": "Morse code",
+        "meaning": "A way of sending messages as dots and dashes, by wire or by radio."
+      },
+      {
+        "term": "Settlement",
+        "meaning": "An agreement to pay money and end a legal dispute."
+      }
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 80,
+    "title": "Allen Toussaint, the quiet man behind the hits",
+    "text": [
+      "Today is the birthday of a man whose songs you know much better than his name. Allen Toussaint was a pianist, songwriter, arranger and producer from New Orleans, where he was born on January 14, 1938. When he was 17, he filled in for the pianist Huey \"Piano\" Smith at a show in Alabama, and that led to more work. In 1957 he played the piano on a Fats Domino record, and Fats Domino added his voice afterwards.",
+      "Allen Toussaint wrote and produced \"Mother-in-Law\" for the New Orleans singer Ernie K-Doe. Ernie K-Doe was having trouble with \"Mother-in-Law,\" so Allen Toussaint crumpled up the song and threw it in the trash. Willie Harper, one of the backup singers, rescued \"Mother-in-Law\" and talked Ernie K-Doe into trying again. Benny Spellman sang the deep bass voice that repeats the title of \"Mother-in-Law.\" Ernie K-Doe and Benny Spellman argued for years about which of them had made the song a hit. \"Mother-in-Law\" went to No. 1 in the United States in May 1961.",
+      "Allen Toussaint also wrote \"Working in the Coal Mine,\" \"Fortune Teller\" and \"Southern Nights.\" At times he signed some of his songs with the made-up name Naomi Neville. In 1973, he and Marshall Sehorn opened the Sea-Saint recording studio in New Orleans. He also produced the Labelle album that includes the hit \"Lady Marmalade.\" And he arranged horn parts for The Band's albums \"Cahoots\" and \"Rock of Ages.\"",
+      "Allen Toussaint lost his home, his studio, and most of what he owned to Hurricane Katrina in 2005. After that, he made an album with Elvis Costello called \"The River in Reverse,\" which came out in 2006. He entered the Rock and Roll Hall of Fame in 1998. He died in Madrid, Spain, on November 10, 2015, while on tour, at age 77. In 2022, New Orleans changed the name of Robert E. Lee Boulevard to Allen Toussaint Boulevard. A street that carries a songwriter's name is a fine thing for a city to have."
+    ],
+    "listen": {
+      "piece": "Mother-in-Law",
+      "composer": "Ernie K-Doe",
+      "year": "1961",
+      "search": "Ernie K-Doe Mother-in-Law 1961"
+    },
+    "listen_for": "Benny Spellman's deep bass voice, booming out the title again and again while Ernie K-Doe complains. The piano solo is by Allen Toussaint himself.",
+    "words": [
+      {
+        "term": "Pen name",
+        "meaning": "A made-up name that a writer signs instead of the real one."
+      },
+      {
+        "term": "Horn chart",
+        "meaning": "Musicians' talk for the written parts that tell the trumpets, trombones and saxophones what to play."
+      }
+    ],
+    "sources": "Songfacts; Toppermost; Wikipedia"
+  },
+  {
+    "day": 81,
+    "title": "Friday on your mind? Meet the Easybeats",
+    "text": [
+      "It is Friday today, so there was really only one song to choose. The Easybeats were an Australian rock band, and its members were young immigrants from Europe. They got together in Sydney in late 1964 at the Villawood Migrant Hostel, the place where newcomers to Australia were housed. Stevie Wright, the singer, and Snowy Fleet, the drummer, were born in England. Harry Vanda, the lead guitarist, and Dick Diamonde, the bass player, were born in the Netherlands. George Young, the rhythm guitarist, was born in Scotland.",
+      "In 1965, the Easybeats became stars across Australia with \"She's So Fine,\" and the excitement of the fans around them was nicknamed \"Easyfever.\" Then, in 1966, the Easybeats moved to London, and George Young and Harry Vanda became a songwriting team.",
+      "\"Friday on My Mind\" was written by George Young and Harry Vanda, and it was recorded in London in September 1966. Harry Vanda said the quick guitar figure in the song came from imitating the Swingle Singers, a vocal group he had seen in a film. The song was produced by Shel Talmy, an American working in Britain who also produced hits for the Kinks and the Who. It went to No. 1 in Australia, No. 6 in Britain, No. 13 in Canada, and No. 16 in the United States. Later on, David Bowie recorded \"Friday on My Mind\" in 1973 for his album \"Pin Ups.\"",
+      "The Easybeats broke up in 1969. George Young and Harry Vanda went on to produce the early albums of the hard rock band AC/DC, whose guitarists, Malcolm and Angus Young, were George Young's younger brothers. In 2001, a panel of 100 people from the Australian music business chose \"Friday on My Mind\" as the best Australian song of all time. George Young of the Easybeats died in 2017. Whatever you have planned for the weekend, you now have the music for it."
+    ],
+    "listen": {
+      "piece": "Friday on My Mind",
+      "composer": "The Easybeats",
+      "year": "1966",
+      "search": "The Easybeats Friday on My Mind 1966"
+    },
+    "listen_for": "The quick, nervous guitar figure under the verses, which are in a minor key while the working week drags on. Then the voices climb, the music turns to a bright major key, and it is the weekend.",
+    "words": [
+      {
+        "term": "Minor key",
+        "meaning": "A set of notes that tends to sound sad, tense or serious."
+      },
+      {
+        "term": "Major key",
+        "meaning": "A set of notes that tends to sound bright and cheerful."
+      },
+      {
+        "term": "Hostel",
+        "meaning": "A place offering simple shared lodging, in this case for newcomers to Australia."
+      }
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 82,
+    "title": "The Cavern Club turns seventy",
+    "text": [
+      "Today a cellar has a birthday, and a noisy one it was. The Cavern Club opened in a cellar on Mathew Street in Liverpool on January 16, 1957, seventy years ago today. Its founder, Alan Sytner, was inspired by a jazz club he had seen in a cellar in Paris. The Liverpool cellar had been used to store fruit, and then as an air raid shelter in the Second World War. The Cavern began as a jazz club, and the first act was the Merseysippi Jazz Band.",
+      "On August 7, 1957, John Lennon's group, the Quarrymen, played the Cavern. During that show, Alan Sytner sent them a rude note telling them to stop playing rock and roll. Then, in 1959, Ray McFall bought the Cavern from Alan Sytner. The Beatles played the Cavern for the first time on February 9, 1961, and they played there 292 times in about two and a half years. Their last show there was on August 3, 1963.",
+      "Brian Epstein first saw the Beatles at the Cavern on November 9, 1961, and he also managed another Liverpool group, Gerry and the Pacemakers. Cilla Black, who became a singing star, once looked after the coats at the Cavern. Gerry and the Pacemakers first called themselves Gerry Marsden and the Mars Bars, until the Mars chocolate company objected. They were the first act to reach No. 1 in Britain with each of their first three singles, and their recording of \"You'll Never Walk Alone\" became the anthem of the Liverpool Football Club.",
+      "Gerry Marsden wrote \"Ferry Cross the Mersey\" about the river and the ferries of his home city. George Martin produced that song, and it reached No. 6 in the United States in 1965. The Cavern closed in May 1973, because a ventilation shaft was to be built there for an underground railway. That shaft was never built, and the site became a parking lot. Then a copy of the Cavern opened in 1984, built with about 15,000 bricks from the original cellar, and Paul McCartney came back to play at the rebuilt Cavern in December 1999. It takes a special kind of cellar to be missed so much that people build it twice."
+    ],
+    "listen": {
+      "piece": "Ferry Cross the Mersey",
+      "composer": "Gerry and the Pacemakers",
+      "year": "1964",
+      "search": "Gerry and the Pacemakers Ferry Cross the Mersey"
+    },
+    "listen_for": "A soft, swaying beat that one music paper of the day compared to a cha-cha, and Gerry Marsden singing about his own river as if he means every word. George Martin, whom we met on day 69, produced it.",
+    "words": [
+      {
+        "term": "Merseybeat",
+        "meaning": "The cheerful guitar pop that came out of Liverpool in the early 1960s, named for the River Mersey."
+      },
+      {
+        "term": "Air raid shelter",
+        "meaning": "A cellar or bunker where people took cover from bombs during the war."
+      }
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 83,
+    "title": "John Mayall's school for guitar heroes",
+    "text": [
+      "Think of John Mayall as the headmaster of the British blues. His pupils did rather well for themselves. John Mayall was an English bluesman who played the harmonica, the piano and the guitar, and he taught himself all three. He was born in Macclesfield, in the north of England, on November 29, 1933. When he was a young soldier, he was sent to Korea, and while he was on leave in Japan, he bought his first electric guitar. He studied at an art college in Manchester and worked in design before music became his full-time job. Then, in 1963, he moved to London and started a band called the Bluesbreakers.",
+      "Eric Clapton joined John Mayall's Bluesbreakers in 1965, and he left in 1966 to form the band Cream. The Bluesbreakers' 1966 album with Eric Clapton reached No. 6 in Britain. On the cover of that album, Eric Clapton is reading \"The Beano,\" a children's comic. Peter Green took Eric Clapton's place in the Bluesbreakers, and then he left to form Fleetwood Mac.",
+      "The next star pupil has his birthday today. Mick Taylor was born on January 17, 1949, in Welwyn Garden City, north of London. In April 1966, when he was 17, he filled in for Eric Clapton at a Bluesbreakers show, and then he joined the Bluesbreakers in 1967, at age 18. In June 1969 he left John Mayall to join the Rolling Stones, and he played his first concert with them in Hyde Park, London, on July 5, 1969.",
+      "In 1969, John Mayall tried something new, a quiet band with no drummer and no loud lead guitar. That band recorded the live album \"The Turning Point\" at the Fillmore East in New York on July 12, 1969. \"Room to Move,\" the last song on \"The Turning Point,\" became one of John Mayall's best-known pieces, and it features his harmonica. John Mayall made his home in Laurel Canyon in Los Angeles, and a brush fire destroyed the house in 1979. John Mayall died in California on July 22, 2024, at age 90, the same year he was named to the Rock and Roll Hall of Fame for his musical influence. Harp players, today's song is your homework."
+    ],
+    "listen": {
+      "piece": "Room to Move",
+      "composer": "John Mayall",
+      "year": "1969",
+      "search": "John Mayall Room to Move The Turning Point 1969"
+    },
+    "listen_for": "This one is for the harp players. Mayall plays a frantic harmonica, and since there is no drummer, he and the saxophone player Johnny Almond have a duel with mouth sounds in place of drums. All of it was played live in New York.",
+    "words": [
+      {
+        "term": "Mouth percussion",
+        "meaning": "Making drum-like sounds with the lips, tongue and breath."
+      },
+      {
+        "term": "Fingerstyle",
+        "meaning": "Playing the guitar with the fingertips and not a pick."
+      }
+    ],
+    "sources": "DeBaser; Wikipedia"
+  },
+  {
+    "day": 84,
+    "title": "The Temptations and \"My Girl\"",
+    "text": [
+      "Nobody needs to be told how \"My Girl\" begins. A few notes on a guitar, and the whole room is smiling. The Temptations were formed in Detroit in 1961, made up of singers from two rival groups, the Primes and the Distants. At first they called themselves the Elgins, but another group already had that name. Their best-known members were Otis Williams, Melvin Franklin, Paul Williams, Eddie Kendricks and David Ruffin. They recorded for Motown and were known for their harmonies, their dance steps and their sharp clothes.",
+      "David Ruffin of the Temptations was born in Mississippi on January 18, 1941. As a child, he sang gospel music with his family's travelling group. He joined the Temptations in January 1964, and he was known for his black-rimmed glasses. He also thought up a microphone stand with four heads, so that the other singers did not have to crowd around one microphone.",
+      "\"My Girl\" was written by Smokey Robinson and Ronald White, who sang together in the Miracles, and Smokey's inspiration was his wife, Claudette, who was also a member of the Miracles. It was the first Temptations single with David Ruffin singing lead. Robert White of the Motown house band played the famous guitar figure, and members of the Detroit Symphony Orchestra also played on it. \"My Girl\" came out in December 1964 and went to No. 1 in the United States in 1965.",
+      "In June 1968, Motown dropped David Ruffin from the Temptations because he had been missing shows, and Dennis Edwards took his place. The Temptations won Motown's first Grammy with \"Cloud Nine,\" a song with a harder, funkier sound. They had another No. 1 hit in 1972 with \"Papa Was a Rollin' Stone.\" Then, on January 18, 1989, which was David Ruffin's 48th birthday, the Temptations entered the Rock and Roll Hall of Fame. David Ruffin died in 1991, at age 50. The song has outlived all the quarrels, as good songs do."
+    ],
+    "listen": {
+      "piece": "My Girl",
+      "composer": "The Temptations",
+      "year": "1964",
+      "search": "The Temptations My Girl 1964"
+    },
+    "listen_for": "James Jamerson's famous bass line and Robert White's guitar figure, which you will know within two bars. Then enjoy David Ruffin's voice, with horns and strings behind it. We will meet the bass player properly on day 95.",
+    "words": [
+      {
+        "term": "Lead singer",
+        "meaning": "The voice out front that carries the tune while the others answer or harmonize."
+      },
+      {
+        "term": "Choreography",
+        "meaning": "Planned dance steps, which the Temptations did better than almost anybody."
+      }
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 85,
+    "title": "Dolly Parton, \"Jolene\" and a nurse in Prince George",
+    "text": [
+      "Today would have been Dolly Parton's 81st birthday, and there is a small British Columbia mystery hiding in her most famous song. Dolly Parton was born on January 19, 1946, in a one-room cabin in the mountains of east Tennessee. She was the fourth of twelve children, and her father paid the man who delivered her with a sack of cornmeal. After she finished high school in 1964, Dolly left for Nashville. From 1967 on, she became known across the United States on the television show of the country singer Porter Wagoner.",
+      "\"Jolene\" was written by Dolly Parton and recorded in Nashville in May 1973. Dolly Parton said the song came partly from a red-haired bank clerk who flirted with her husband when they were newly married. She took the name Jolene from a little girl with red hair and green eyes who had asked for her autograph. Juline Whelan, a nurse from Prince George, British Columbia, believes that she may have been that girl, because she got Dolly Parton's autograph in 1972, when she was 10. The girl's real identity has never been proved, and a woman in Ohio has said it might be her.",
+      "Dolly Parton wrote \"I Will Always Love You\" about leaving Porter Wagoner's show. Elvis Presley wanted to record it, but his manager asked for half of the publishing rights. Dolly Parton said no to Elvis Presley's manager and kept all the rights to her song. Then Whitney Houston recorded \"I Will Always Love You\" in 1992, and it became an enormous hit.",
+      "Dolly Parton started a program in 1995 that mails free books to young children every month. Her book program honours her father, who could not read well, and it also reaches children in Canada. In 2022, she at first turned down her nomination to the Rock and Roll Hall of Fame, and then she accepted. In 2023, she made a rock album called \"Rockstar,\" and it reached No. 3 on the American album chart. Dolly Parton died in Nashville on August 25, 2026, at age 80. She left us a great many songs, and a great many children with a book of their own."
+    ],
+    "listen": {
+      "piece": "Jolene",
+      "composer": "Dolly Parton",
+      "year": "1973",
+      "search": "Dolly Parton Jolene 1973"
+    },
+    "listen_for": "The restless guitar underneath, picked with the thumb by the Nashville player Chip Young. A second guitar joins in on the second chorus. And listen to how often she sings the name: she said she kept repeating it to herself so she would not forget it.",
+    "words": [
+      {
+        "term": "Thumb picking",
+        "meaning": "A guitar style in which the thumb keeps up a steady bass while the fingers play the tune."
+      },
+      {
+        "term": "Publishing rights",
+        "meaning": "Ownership of a song itself, which brings in money whenever anyone records it."
+      }
+    ],
+    "sources": "PBS NewsHour; A Journal of Musical Things; Wikipedia"
+  },
+  {
+    "day": 86,
+    "title": "Lead Belly, Lonnie Donegan and the Rock Island Line",
+    "text": [
+      "One old railway song crossed the ocean, landed in Britain and helped to start a revolution with a washboard. It begins with Lead Belly, an American folk and blues singer whose real name was Huddie Ledbetter. He was born in Louisiana in 1888 or 1889, and the records do not agree on the day. He played a twelve-string guitar and called himself the king of that instrument. While he was in prison in Texas, he wrote a song asking the governor for mercy, and the governor pardoned him in 1925. Then John and Alan Lomax, a father and son who collected folk songs, recorded Lead Belly in a Louisiana prison in 1933.",
+      "\"Rock Island Line\" is a song about a railway, and railway workers in Little Rock, Arkansas, were singing a version of it by 1929. John Lomax made the first recording of \"Rock Island Line\" at a prison farm in Tucker, Arkansas, in September 1934, with Lead Belly along on the trip. Lead Belly then made his own recording of \"Rock Island Line\" in 1937, with a story told at the beginning. He died in New York in December 1949. The Weavers had a No. 1 hit in 1950 with \"Goodnight, Irene,\" which was based on Lead Belly's version.",
+      "Lonnie Donegan was born in Glasgow, Scotland, in 1931. He changed his first name from Anthony in honour of the American blues guitarist Lonnie Johnson. He played banjo in Chris Barber's jazz band and sang American folk songs during the breaks. In July 1954, he recorded a fast version of \"Rock Island Line\" with only a double bass and a washboard behind him. Chris Barber played the double bass on that record, and Beryl Bryden played the washboard.",
+      "Lonnie Donegan's \"Rock Island Line\" became a hit in Britain in 1956, and it reached No. 8 in the United States. That record started the British craze for homemade skiffle music. John Lennon's first group, the Quarrymen, was one of the many skiffle groups that Lonnie Donegan inspired. George Harrison said that without Lead Belly there would have been no Lonnie Donegan. Lonnie Donegan died in November 2002, at age 71, during a tour of Britain. All that from a song about a train."
+    ],
+    "listen": {
+      "piece": "Rock Island Line",
+      "composer": "Lonnie Donegan",
+      "year": "1954",
+      "search": "Lonnie Donegan Rock Island Line"
+    },
+    "listen_for": "Just a voice and guitar, a double bass and a washboard, taken at a very fast clip. You can see why thousands of British boys thought they could do it too. Then look up Lead Belly's own version from 1937 and hear where the story came from.",
+    "words": [
+      {
+        "term": "Washboard",
+        "meaning": "A ridged metal board for scrubbing clothes, played as a rhythm instrument with thimbles on the fingers."
+      },
+      {
+        "term": "Folklorist",
+        "meaning": "A person who collects and studies the songs and stories of ordinary people."
+      },
+      {
+        "term": "Pardon",
+        "meaning": "An official decision to forgive a crime and set a prisoner free."
+      }
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 87,
+    "title": "Clap for Wolfman Jack",
+    "text": [
+      "If you ever lay in bed with a transistor radio under the pillow, you may have met this gentleman already. Wolfman Jack was an American disc jockey, and his real name was Robert Weston Smith. He was born in Brooklyn, New York, on January 21, 1938. In 1963 he went to work at XERF, a radio station in Mexico just across the border from Texas. Some Mexican border stations broadcast with 150,000 watts, which is three times the limit in the United States. Wolfman Jack later ran another border station, called XERB.",
+      "Wolfman Jack kept people guessing about who he was, and his look changed from one appearance to the next. He played himself in the film \"American Graffiti,\" which came out in August 1973. That film is set on one night in 1962, with rock and roll records playing nearly all the way through. The film's director, George Lucas, gave Wolfman Jack a small share of the profits, and it brought him an income for the rest of his life. Wolfman Jack was also the announcer on the late-night television music show \"The Midnight Special\" from 1973 to 1981.",
+      "The Guess Who were a band from Winnipeg, and in 1974 they recorded \"Clap for the Wolfman\" as a tribute to Wolfman Jack. The song was written by Burton Cummings, Bill Wallace and Kurt Winter of the Guess Who. Wolfman Jack himself speaks on the record of \"Clap for the Wolfman.\" It reached No. 4 in Canada and No. 6 in the United States.",
+      "Another Canadian band, the Stampeders, put Wolfman Jack on their version of \"Hit the Road Jack.\" In 1976, the CBC made a television series called \"The Wolfman Jack Show\" in Canada. Wolfman Jack sometimes joined the Guess Who on stage to perform \"Clap for the Wolfman.\" He died of a heart attack at his home in North Carolina on July 1, 1995, at age 57. Most disc jockeys only announce the hit parade. He got onto it."
+    ],
+    "listen": {
+      "piece": "Clap for the Wolfman",
+      "composer": "The Guess Who",
+      "year": "1974",
+      "search": "The Guess Who Clap for the Wolfman 1974"
+    },
+    "listen_for": "That gravelly voice cutting in between the lines is Wolfman Jack himself, talking just as he did on the air. The band is our own Guess Who from Winnipeg, whom we met on day 20.",
+    "words": [
+      {
+        "term": "Border radio",
+        "meaning": "Very powerful stations just inside Mexico whose signals carried far across North America."
+      },
+      {
+        "term": "Watt",
+        "meaning": "A unit of power; the more watts a radio station has, the farther it can be heard."
+      }
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 88,
+    "title": "Chilliwack: a B.C. town on the hit parade",
+    "text": [
+      "Today we stay close to home, with a band that carries the name of a town most of us have driven through. Chilliwack is a rock band from Vancouver, and it takes its name from the city in the Fraser Valley. Its story began in 1961 with the C-FUN Classics, the house band of the Vancouver radio station CFUN. In 1966 the C-FUN Classics changed their name to the Collectors and began to play psychedelic rock. The Collectors made an album called \"Grass and Wild Strawberries,\" with words by the playwright George Ryga. Howie Vickers, the singer of the Collectors, left in 1969, and the rest of the band became Chilliwack in 1970.",
+      "The band liked the name Chilliwack because they were told it could mean \"valley of many streams,\" which suited their mix of music. Bill Henderson was Chilliwack's lead singer, guitarist and main songwriter. Claire Lawrence played flute, saxophone and keyboards in the first line-up of Chilliwack. And Chilliwack had a Top 10 hit in Canada in 1973 with \"Lonesome Mary.\"",
+      "\"Fly at Night\" was written by Bill Henderson and Ross Turney, who was the drummer for Chilliwack. The song is about the life of a touring band, always on the way to the next town. It came from the 1977 album \"Dreams, Dreams, Dreams,\" which was the band's first platinum album. On the chart of the Vancouver radio station CKLG, it reached No. 3. It also reached the American chart, where it stopped at No. 75.",
+      "Chilliwack had its biggest American hit in 1981 with \"My Girl (Gone, Gone, Gone),\" and it reached No. 22 there. Brian MacLeod helped give the band a harder sound in the late 1970s, and he died of cancer in 1992, at age 39. Bill Henderson was named a Member of the Order of Canada in 2015. Then Chilliwack entered the Canadian Music Hall of Fame in 2019, and Canada's Walk of Fame in 2023. Not a bad run for a radio station's house band."
+    ],
+    "listen": {
+      "piece": "Fly at Night",
+      "composer": "Chilliwack",
+      "year": "1977",
+      "search": "Chilliwack Fly at Night 1977"
+    },
+    "listen_for": "Listen to it as a postcard from a working band: the travelling, the late hours, the crowd in front of the stage. Anyone who has loaded gear into a van at midnight will know the feeling. Bill Henderson is the singer.",
+    "words": [
+      {
+        "term": "House band",
+        "meaning": "The regular band of a club, a radio station or a record company."
+      },
+      {
+        "term": "Platinum record",
+        "meaning": "An award for strong sales; for a Canadian album in those days it meant 100,000 copies."
+      }
+    ],
+    "sources": "The Canadian Encyclopedia; Vancouver Signature Sounds; Wikipedia"
+  },
+  {
+    "day": 89,
+    "title": "Big Mama Thornton had \"Hound Dog\" first",
+    "text": [
+      "Say \"Hound Dog\" and most people see Elvis and his hips. But somebody else got there first, and she did not need the hips. Big Mama Thornton was a blues singer, and her real name was Willie Mae Thornton. She was born in Alabama on December 11, 1926, and she was the sixth of seven children. Her father was a Baptist minister. She learned the harmonica at about age 8 by watching her older brother, who was known as \"Harp\" Thornton. She also taught herself to play the drums.",
+      "\"Hound Dog\" was written in 1952 by Jerry Leiber and Mike Stoller, and both of them were 19 years old. Jerry Leiber said the song took about twelve minutes to write. Big Mama Thornton recorded it in Los Angeles on August 13, 1952, the day after it was written. Jerry Leiber asked her to belt the song out, and he sang it himself to show her what he meant. The bandleader Johnny Otis played the drums on her record, and at the end the band barked and howled like dogs.",
+      "In 1953, Big Mama Thornton's \"Hound Dog\" spent seven weeks at No. 1 on the rhythm and blues chart. Big Mama Thornton said she received only one cheque for \"Hound Dog,\" for 500 dollars. Then, in 1956, Elvis Presley heard another version of \"Hound Dog,\" performed in Las Vegas by Freddie Bell and the Bellboys. Elvis Presley recorded 31 tries at \"Hound Dog\" and chose number 28, and his version was No. 1 in the United States for 11 weeks.",
+      "Big Mama Thornton wrote \"Ball and Chain,\" a song that Janis Joplin made famous. In 1965 she toured Europe with the American Folk Blues Festival, and she recorded an album in London the same year. She died in Los Angeles in July 1984, at the age of 57. In 2024 she was named to the Rock and Roll Hall of Fame for her musical influence. Elvis got the bigger hit. She got there first, and the dogs were on her side."
+    ],
+    "listen": {
+      "piece": "Hound Dog",
+      "composer": "Big Mama Thornton",
+      "year": "1953",
+      "search": "Big Mama Thornton Hound Dog 1953 original"
+    },
+    "listen_for": "She belts it out, just as the young songwriters asked. Pete Lewis plays the stinging guitar, and at the end the band barks and howls. Put on Elvis's version afterward and see which dog you would rather meet.",
+    "words": [
+      {
+        "term": "Belt",
+        "meaning": "To sing at full power from the chest."
+      },
+      {
+        "term": "Croon",
+        "meaning": "To sing softly and smoothly, close to the microphone."
+      }
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 90,
+    "title": "Neil Diamond and the song everybody sings",
+    "text": [
+      "Happy birthday to Neil Diamond, the man who has taught whole stadiums to sing three syllables. Neil Diamond was born in Brooklyn, New York, on January 24, 1941. He went to New York University on a fencing scholarship, to prepare for medical school. Then he left the university before he graduated, to write songs. In New York in the 1960s, he wrote hits for other people, and \"I'm a Believer\" for the Monkees was one of them.",
+      "Neil Diamond signed with Bang Records in 1966, and \"Solitary Man\" was his first hit as a singer. He also wrote \"Red Red Wine,\" which became a No. 1 hit in the United States in 1988 in a reggae version by the British band UB40. Then Neil Diamond went to No. 1 in the United States as a singer in October 1970 with \"Cracklin' Rosie,\" and \"Cracklin' Rosie\" was also No. 1 in Canada.",
+      "\"Sweet Caroline\" was recorded by Neil Diamond in Memphis and came out in 1969. It reached No. 3 in Canada and No. 4 in the United States. In 2007, Neil Diamond said that a magazine photo of Caroline Kennedy, President Kennedy's daughter, had inspired the song. Then, in 2014, he said it was about his wife at the time, Marcia, and that he needed a name with three syllables to fit the tune. The Boston Red Sox have played \"Sweet Caroline\" in the middle of the eighth inning at every home game since 2002.",
+      "Neil Diamond recorded the live album \"Hot August Night\" at the Greek Theatre in Los Angeles on August 24, 1972, and it went to No. 1 in Australia, where it stayed for 29 weeks. In 1976, he was a guest at The Band's farewell concert, The Last Waltz. He entered the Rock and Roll Hall of Fame in 2011, and he stopped touring in January 2018 after he learned that he had Parkinson's disease. A stage musical about his life, \"A Beautiful Noise,\" opened on Broadway in December 2022. Go on, sing it. You know where the \"bom, bom, bom\" goes."
+    ],
+    "listen": {
+      "piece": "Sweet Caroline",
+      "composer": "Neil Diamond",
+      "year": "1969",
+      "search": "Neil Diamond Sweet Caroline 1969"
+    },
+    "listen_for": "The strings and horns arranged by Charles Calello, and the way they lead you up to the chorus. Then do what the crowds do at baseball games in Boston and boxing matches in England: join in.",
+    "words": [
+      {
+        "term": "Singalong",
+        "meaning": "A song so easy and well known that the whole room joins in."
+      },
+      {
+        "term": "Fencing",
+        "meaning": "The sport of sword fighting with blunt blades, which paid Neil Diamond's way to university."
+      }
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 91,
+    "title": "Etta James, at last",
+    "text": [
+      "Today is the birthday of Etta James, who could sing sweetly enough for a wedding and roughly enough for a bar fight. Etta James was born Jamesetta Hawkins in Los Angeles on January 25, 1938. Her mother was only 14 years old when her daughter came along. At the age of 5, Etta took her first singing lessons from the music director of a Baptist church in Los Angeles, and she was soon singing solos with the church choir.",
+      "Etta James met the bandleader Johnny Otis when she was about 14, and it was Johnny Otis who made the stage name Etta James out of the young singer's first name, Jamesetta. She recorded a song called \"Roll with Me, Henry,\" but the title was changed to \"The Wallflower\" to keep it out of trouble, and \"The Wallflower\" went to No. 1 on the rhythm and blues chart for four weeks in 1955. That same year, Georgia Gibbs recorded a tamer version called \"Dance with Me Henry,\" and it became a big pop hit.",
+      "In 1960, Etta James signed with Chess Records in Chicago. \"At Last\" was written by Mack Gordon and Harry Warren for the movies in the early 1940s, and Glenn Miller's orchestra had a hit with it in 1942. Riley Hampton wrote a new arrangement of \"At Last\" for Etta James. Her \"At Last\" went to No. 2 on the rhythm and blues chart in 1961, but only to No. 47 on the main pop chart. \"At Last\" became the song most closely tied to Etta James's name.",
+      "Etta James recorded \"Tell Mama\" at the FAME studio in Muscle Shoals, Alabama, in 1967. She fought a long battle with heroin and spent 17 months in a treatment hospital in the 1970s. In 1978, she was the opening act for the Rolling Stones. Then she sang at the opening ceremony of the Los Angeles Olympics in 1984. In 1993, she entered the Rock and Roll Hall of Fame. She died on January 20, 2012, five days before her 74th birthday. If you have been to a wedding in the last thirty years, you may well have danced to her."
+    ],
+    "listen": {
+      "piece": "At Last",
+      "composer": "Etta James",
+      "year": "1960",
+      "search": "Etta James At Last 1960"
+    },
+    "listen_for": "Her voice, still only 22 years old, riding over Riley Hampton's arrangement of a song from the big band days. If you have a minute more, play Glenn Miller's 1942 record and hear how far the same tune can travel.",
+    "words": [
+      {
+        "term": "Signature song",
+        "meaning": "The one song people think of first when they hear a singer's name."
+      },
+      {
+        "term": "Rehabilitation",
+        "meaning": "Treatment to help a person recover from an addiction or an illness."
+      }
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 92,
+    "title": "Eddie Van Halen trades his drums for a guitar",
+    "text": [
+      "Today is the birthday of a guitar hero who began on the wrong instrument. Eddie Van Halen was born in Amsterdam, in the Netherlands, on January 26, 1955. His father, Jan, was a Dutch musician who played clarinet, saxophone and piano. His mother, Eugenia, came from the Dutch East Indies, which is now Indonesia. In 1962, the Van Halen family moved to Pasadena, California, with about 50 dollars and a piano. In California, Eddie's father worked as a janitor while he played music on the side.",
+      "Eddie Van Halen took piano lessons from the age of 6, and as a boy he won first prize in a yearly piano competition. He never learned to read music. He first bought a drum kit while his older brother, Alex, played the guitar. Then Eddie heard Alex play the drum solo from \"Wipe Out,\" gave him the drums, and took up the guitar himself. Later he built his own guitar, with a body that cost 50 dollars and a neck that cost 80.",
+      "The brothers' band took the name Van Halen in 1974, when David Lee Roth became the singer. Their first album came out in 1978, and it has a guitar solo called \"Eruption\" that runs for less than two minutes. It was not planned for the album, but the producer, Ted Templeman, heard Eddie Van Halen practising it and decided to record it. \"Eruption\" made two-handed tapping famous, although Eddie Van Halen did not invent that way of playing. In 1982, Eddie Van Halen played the guitar solo on Michael Jackson's \"Beat It\" and refused to be paid for it.",
+      "\"Jump\" began with a keyboard part that Eddie Van Halen wrote around 1981, and the other members of the band turned it down at first. The song was recorded in 1983 in the studio Eddie Van Halen had built at his home in Los Angeles. Then \"Jump\" came out in December 1983 and went to No. 1 in the United States and on Canada's RPM chart. Eddie Van Halen died of a stroke on October 6, 2020, at age 65. It is a good thing for all of us that his brother was the better drummer."
+    ],
+    "listen": {
+      "piece": "Jump",
+      "composer": "Van Halen",
+      "year": "1983",
+      "search": "Van Halen Jump 1984"
+    },
+    "listen_for": "The big, bright opening is a synthesizer, and it was the guitar player who wrote it. His guitar solo comes later, and the music shifts to a different key for it. For the fireworks, look up \"Eruption,\" which is all over in less than two minutes.",
+    "words": [
+      {
+        "term": "Tapping",
+        "meaning": "Sounding notes by striking the strings against the neck of the guitar with the fingers of both hands."
+      },
+      {
+        "term": "Janitor",
+        "meaning": "A person who cleans and looks after a building."
+      }
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 93,
+    "title": "Elmore James and the riff that would not quit",
+    "text": [
+      "Some players are remembered for a hundred songs. Elmore James, born on this day, could have retired on one riff. Elmore James was born in Richland, Mississippi, on January 27, 1918. He began to play at about age 12, on a homemade instrument with one string called a diddley bow. In the late 1930s, he performed with the harmonica player Sonny Boy Williamson II. He also served in the United States Navy in the Second World War, and took part in the invasion of Guam.",
+      "After the war, Elmore James settled in Canton, Mississippi, and worked in a radio repair shop. The owner of that shop, Robert Holston, was a guitarist, and he helped Elmore James find ways to make his guitar louder. Elmore James played slide guitar, and he became known as the King of the Slide Guitar. His loud, rough guitar sound became a model for slide players around the world.",
+      "\"Dust My Broom\" was first recorded by Robert Johnson in a hotel in San Antonio, Texas, in November 1936. Elmore James recorded his version of \"Dust My Broom\" in Jackson, Mississippi, on August 5, 1951, with Sonny Boy Williamson II on harmonica. The song was released by Trumpet Records, a small label run by a woman named Lillian McMurry. The bluesman Big Joe Williams said that dusting your broom meant leaving for good. \"Dust My Broom\" reached No. 9 on the American rhythm and blues chart in 1952.",
+      "Elmore James died of a heart attack in Chicago on May 24, 1963, at the age of 45, and he died shortly before he was to make a tour of Europe. His name is called out by George Harrison on the Beatles' song \"For You Blue,\" while John Lennon plays a slide solo. Elmore James entered the Rock and Roll Hall of Fame in 1992 as an early influence, and the Library of Congress added his \"Dust My Broom\" to its National Recording Registry in 2013. He got 45 years, and that riff looks set to go on for good."
+    ],
+    "listen": {
+      "piece": "Dust My Broom",
+      "composer": "Elmore James",
+      "year": "1951",
+      "search": "Elmore James Dust My Broom 1951 Trumpet"
+    },
+    "listen_for": "That ringing slide guitar riff, notes in threes, which many people call the best-known riff in the blues. Under and around it is Sonny Boy Williamson II on harmonica, the same man who taught Howlin' Wolf on day 76. It is just four players and plenty of noise.",
+    "words": [
+      {
+        "term": "Diddley bow",
+        "meaning": "A homemade instrument with a single string stretched over a board, often a Southern child's first guitar."
+      },
+      {
+        "term": "Overdriven",
+        "meaning": "Played so loud through an amplifier that the sound turns rough and thick."
+      }
+    ],
+    "sources": "Mississippi Blues Trail; Wikipedia"
+  },
+  {
+    "day": 94,
+    "title": "The night the stars sang, and Canada's answer",
+    "text": [
+      "Forty-two years ago tonight, the most famous voices in America squeezed into one room. Then Canada did the same. More than 45 American music stars gathered at A&M Studios in Hollywood on the night of January 28, 1985, to record \"We Are the World.\" Michael Jackson and Lionel Richie wrote \"We Are the World\" to raise money for famine relief in Africa. That night, a sign on the studio door told the stars to check their egos at the door. The recording went on until 8 o'clock the next morning. Dan Aykroyd, the comedian from Ottawa, sang in the chorus of \"We Are the World.\"",
+      "Less than two weeks later, on February 10, 1985, Canadian musicians made their own famine relief record. It was called \"Tears Are Not Enough,\" and it was made at Manta Sound Studios in Toronto. The manager Bruce Allen brought the Canadian singers together, and they called themselves Northern Lights. David Foster and Jim Vallance wrote the music for \"Tears Are Not Enough,\" and Bryan Adams finished the English words. Rachel Paiement wrote the French verse of \"Tears Are Not Enough.\" Paul Hyde and Bob Rock of the Vancouver band the Payolas supplied the title.",
+      "Gordon Lightfoot sang the first solo on \"Tears Are Not Enough,\" and after him came Burton Cummings, Anne Murray, Joni Mitchell, Dan Hill and Neil Young. When Neil Young was told that he had sung a note flat, he answered that this was his sound. The comedian John Candy sang in the chorus of \"Tears Are Not Enough,\" and Wayne Gretzky and other hockey players sang along in the video, which was filmed at the NHL All-Star Game in Calgary.",
+      "In 1985, \"Tears Are Not Enough\" went to No. 1 in Canada, and by 1990 it had raised 3.2 million dollars. Ten percent of the money from \"Tears Are Not Enough\" was set aside for food banks in Canada. \"We Are the World\" has raised more than 80 million American dollars. It is hard to think of another charity record where the hockey players got to sing."
+    ],
+    "listen": {
+      "piece": "Tears Are Not Enough",
+      "composer": "Northern Lights",
+      "year": "1985",
+      "search": "Northern Lights Tears Are Not Enough 1985 video"
+    },
+    "listen_for": "Make a game of it and name the voices. The first six are Gordon Lightfoot, Burton Cummings, Anne Murray, Joni Mitchell, Dan Hill and Neil Young, then comes Bryan Adams. Watch the video if you can, and look for John Candy in the chorus and Wayne Gretzky at the rink.",
+    "words": [
+      {
+        "term": "Famine",
+        "meaning": "A severe shortage of food over a whole region."
+      },
+      {
+        "term": "Ego",
+        "meaning": "A person's sense of his or her own importance, sometimes a large one."
+      }
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 95,
+    "title": "James Jamerson, the man at the bottom of Motown",
+    "text": [
+      "You may not know his name, but your foot has been tapping to James Jamerson for more than sixty years. Today is his birthday. He was the bass player on a great many of Motown's hit records. He was born on Edisto Island, South Carolina, on January 29, 1936. In 1954 he moved to Detroit with his mother, and he learned the upright bass in high school. Then, in 1959, he began to play at Motown's recording studio. He belonged to the Motown house band, which was known as the Funk Brothers.",
+      "The Funk Brothers recorded by day in a small basement studio they nicknamed the Snakepit, and they played in jazz clubs at night. James Jamerson changed from the upright bass to an electric Fender Precision bass around 1960, and he called his 1962 Fender bass \"the Funk Machine.\" He plucked the strings with only his right index finger, which was nicknamed \"the Hook.\" He almost never changed his strings, and he said that the dirt kept the funk.",
+      "James Jamerson played on \"Dancing in the Street,\" \"My Girl,\" \"You Can't Hurry Love\" and \"Reach Out I'll Be There.\" He played on 23 records that reached No. 1 on the main American chart. For most of the years James Jamerson worked at Motown, the company did not name its studio musicians on its records. Then Marvin Gaye's 1971 album \"What's Going On\" gave James Jamerson his first big credit, and it called him \"the incomparable James Jamerson.\" One of the Funk Brothers said that James Jamerson lay on the floor to play his part on the song \"What's Going On.\"",
+      "Berry Gordy, the head of Motown, did not want to put out \"What's Going On\" at first, but it went on to sell over two million copies and reach No. 2 on the American pop chart. Paul McCartney has named James Jamerson as his biggest influence on the bass. Jamerson's Funk Machine was stolen a few days before he died, and it was never found. James Jamerson died in Los Angeles on August 2, 1983, at age 47, and he entered the Rock and Roll Hall of Fame in 2000. Next time a Motown song comes on, listen from the bottom up. That is where he lives."
+    ],
+    "listen": {
+      "piece": "What's Going On",
+      "composer": "Marvin Gaye",
+      "year": "1971",
+      "search": "Marvin Gaye What's Going On 1971"
+    },
+    "listen_for": "Friendly voices at the start, two of them football players from the Detroit Lions, and then Eli Fontaine's saxophone. After that, follow the bass and nothing else. You will also hear Marvin Gaye singing with himself: an engineer mixed two of his takes together by accident, and he liked it.",
+    "words": [
+      {
+        "term": "Flatwound strings",
+        "meaning": "Bass strings wrapped in flat ribbon, not round wire, which gives a darker, softer sound."
+      },
+      {
+        "term": "Bass line",
+        "meaning": "The low part that ties the drums to the tune."
+      }
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 96,
+    "title": "The Beatles go up on the roof",
+    "text": [
+      "It was January, it was cold, and the biggest band in the world went up on the roof to play for whoever happened to be passing. The Beatles played in public together for the very last time on this day, January 30, in 1969, and that last show took place on the roof of their own office building at 3 Savile Row in London. A film crew had been following the Beatles all that month while they worked on new songs. Nobody is sure who first thought of playing on the roof, because the people who were there told different stories.",
+      "Billy Preston, an American keyboard player, joined the Beatles on electric piano that day. He had first met the Beatles in Hamburg in 1962, when he was a teenager in Little Richard's band. George Harrison brought Billy Preston to the recording sessions on January 22, 1969. The Beatles' single \"Get Back\" was credited to \"The Beatles with Billy Preston,\" and no other Beatles single gave credit to another artist.",
+      "The Beatles began to play on the roof around lunchtime, and they went on for 42 minutes. They played five different songs up there, and some of those songs they played more than once. Ringo Starr wore his wife's red raincoat while he was on the roof. Office workers who were on their lunch break crowded the street below, and some of them climbed onto nearby roofs to listen. Then local businesses complained about the noise, and the police came up to the roof while the Beatles were playing \"Get Back.\"",
+      "John Lennon ended the rooftop concert by thanking everyone and saying he hoped the band had passed the audition. \"Get Back\" came out in April 1969 and went to No. 1 in Britain, Canada and the United States, and it was John Lennon who played the lead guitar part on it. Billy Preston went on to have a No. 1 hit of his own in the United States with \"Nothing from Nothing.\" Later, the director Peter Jackson used about 60 hours of film from that month to make the series \"The Beatles: Get Back,\" which came out in 2021. The band had passed the audition, of course, and then some."
+    ],
+    "listen": {
+      "piece": "Get Back",
+      "composer": "The Beatles with Billy Preston",
+      "year": "1969",
+      "search": "The Beatles Get Back rooftop 1969"
+    },
+    "listen_for": "Billy Preston's electric piano, and John Lennon playing the lead guitar for once in place of George Harrison. If you can find the film from the roof, watch the faces down in the street.",
+    "words": [
+      {
+        "term": "Electric piano",
+        "meaning": "A piano whose notes are picked up and sent through an amplifier, with a softer, bell-like tone."
+      },
+      {
+        "term": "Audition",
+        "meaning": "A tryout to win a job as a performer."
+      }
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 97,
+    "title": "Slim Harpo and the swamp blues",
+    "text": [
+      "Not everything in this music has to shout. Slim Harpo hardly raised his voice, and people leaned in to hear him. He was a harmonica player, guitarist and singer from Louisiana, born James Isaac Moore in Lobdell on January 11, 1924. He grew up in Port Allen, across the Mississippi River from Baton Rouge, and he taught himself to play guitar and harmonica. When his parents died, he left school to help support his brother and three sisters. As a young man, he worked on the docks in New Orleans.",
+      "Slim Harpo first played in bars and at parties around Baton Rouge, and he went by the name Harmonica Slim. There was a problem, though, because another musician was already using that name. So his wife, Lovelle, turned the name around and added an \"o\" to the word \"harp.\" Lovelle Moore also helped write many of her husband's best-known songs.",
+      "Slim Harpo recorded for the producer Jay Miller in the small town of Crowley, Louisiana, and his relaxed style came to be called swamp blues. His first record came out in 1957, and it included the song \"I'm a King Bee.\" He reached the pop chart in 1961 with \"Rainin' in My Heart.\" Then \"Baby Scratch My Back\" was his biggest hit, going to No. 1 on the rhythm and blues chart in 1966, and it also reached No. 16 on the main American pop chart.",
+      "The Rolling Stones, the Kinks and the Yardbirds all recorded his songs. He also ran his own trucking business in the 1960s while he was making records. Slim Harpo was getting ready for his first tour of Europe when he died, of a heart attack, in Baton Rouge on January 31, 1970, at age 46. Harp players will want to spend some time with him. He never wasted a note."
+    ],
+    "listen": {
+      "piece": "Baby Scratch My Back",
+      "composer": "Slim Harpo",
+      "year": "1966",
+      "search": "Slim Harpo Baby Scratch My Back"
+    },
+    "listen_for": "An easy, loping beat with a shivery tremolo guitar, like \"Bo Diddley\" on day 31 but half asleep. Slim talks more than he sings and drops in short harmonica fills. The dry scratching sound is James Johnson's guitar, answering the title.",
+    "words": [
+      {
+        "term": "Swamp blues",
+        "meaning": "The slow, lazy, echoing blues of the Baton Rouge area in Louisiana."
+      },
+      {
+        "term": "Fill",
+        "meaning": "A short phrase played in the gap between two lines of a song."
+      }
+    ],
+    "sources": "64 Parishes; Wikipedia"
+  },
+  {
+    "day": 98,
+    "title": "Frankie Valli and the bowling alley",
+    "text": [
+      "We lost one of the great voices just before Christmas, so today is for Frankie Valli. Frankie Valli, the lead singer of the Four Seasons, died at his home in Los Angeles on December 20, 2026, at age 92. He was born Francesco Castelluccio in Newark, New Jersey. He took his stage name from a singer called \"Texas\" Jean Valli, who helped him when he was starting out. Frankie Valli was famous for his falsetto, a very high voice above a man's normal range.",
+      "In the 1950s, Frankie Valli and the guitarist Tommy DeVito sang in a group called the Four Lovers. Bob Gaudio, a keyboard player and songwriter, joined Frankie Valli's group in 1959, and the bass player Nick Massi joined in 1960. That same year, 1960, the group failed an audition at a bowling alley in New Jersey. The group took its new name, the Four Seasons, from that bowling alley.",
+      "Bob Gaudio wrote \"Sherry\" in about 15 minutes. At first the song was called \"Jackie Baby,\" in honour of Jacqueline Kennedy. \"Sherry\" went to No. 1 in the United States in September 1962, and it stayed there for five weeks. It also reached the top of the hit parade of the Toronto radio station CHUM. After that, the Four Seasons went to No. 1 again with \"Big Girls Don't Cry\" in 1962, and then with \"Walk Like a Man\" in 1963.",
+      "The Four Seasons went on having hits after the Beatles arrived in 1964, and \"Rag Doll\" was a No. 1 that year. Frankie Valli had a hit on his own in 1967 with \"Can't Take My Eyes Off You,\" which reached No. 2. Frankie Valli slowly lost much of his hearing from 1967 on, and surgery had restored most of it by 1980. The Four Seasons entered the Rock and Roll Hall of Fame in 1990. Then \"Jersey Boys,\" a stage musical about the Four Seasons, won four Tony Awards in 2006. Put on any one of those records, and he is still up there, higher than the rest of us will ever get."
+    ],
+    "listen": {
+      "piece": "Sherry",
+      "composer": "The Four Seasons",
+      "year": "1962",
+      "search": "The Four Seasons Sherry 1962"
+    },
+    "listen_for": "One thing above all: that high voice, up where most men do not dare to go. We lost Frankie Valli just before Christmas, so this one is for him. Bob Gaudio needed about fifteen minutes to write the song.",
+    "words": [
+      {
+        "term": "Falsetto",
+        "meaning": "A light, very high way of singing, above a man's normal voice."
+      },
+      {
+        "term": "Hit parade",
+        "meaning": "A radio station's list of the week's most popular songs."
+      }
+    ],
+    "sources": "Scripps News; Wikipedia"
+  },
+  {
+    "day": 99,
+    "title": "Graham Nash, Joni Mitchell and a vase",
+    "text": [
+      "Happy birthday to Graham Nash, who once turned a trip to an antique shop into a song that half the world can sing. Graham Nash was born in Blackpool, England, on February 2, 1942. His mother had been moved to Blackpool to be safe during the Second World War. Graham grew up in Salford, beside Manchester, and there he and Allan Clarke were school friends. The two of them started the Hollies in 1962. The band's name came from Buddy Holly, and also from Christmas.",
+      "The Hollies had their first Top 10 hit in the United States in 1966, with a song called \"Bus Stop.\" After that, Graham Nash wanted the Hollies to record more of their own songs, but the others turned down his \"Marrakesh Express.\" Graham Nash left the Hollies in late 1968 and moved to Los Angeles. That same year, in 1968, he first sang with David Crosby and Stephen Stills at a party in Laurel Canyon, a hilly part of Los Angeles. The three singers have never agreed on whether that party was at Joni Mitchell's house or Cass Elliot's.",
+      "Graham Nash lived with Joni Mitchell, who grew up in Saskatoon, at her house in Laurel Canyon. One day the two of them went out for breakfast and bought an inexpensive vase in an antique shop. That ordinary morning turned into \"Our House,\" which Graham Nash wrote on her piano in about an hour. The song was recorded in November 1969 for the album \"Déjà Vu\" by Crosby, Stills, Nash and Young. In 1970, \"Our House\" reached No. 13 in Canada and No. 30 in the United States.",
+      "Neil Young joined Crosby, Stills and Nash in 1969, and \"Déjà Vu\" went to No. 1 in the United States in 1970, with more than eight million copies sold there. Graham Nash has been inducted into the Rock and Roll Hall of Fame twice, first with Crosby, Stills and Nash in 1997 and then with the Hollies in 2010. He is also a published photographer and helped to develop fine art digital printing. David Crosby died in January 2023, at age 81. It may well be the most famous vase in rock and roll."
+    ],
+    "listen": {
+      "piece": "Our House",
+      "composer": "Crosby, Stills, Nash and Young",
+      "year": "1970",
+      "search": "Crosby Stills Nash and Young Our House"
+    },
+    "listen_for": "Graham Nash plays both the piano and the harpsichord, the tinkling old keyboard of Bach's day, and sings the lead. Then the harmonies fold in around him. It is the rare rock song about nothing going wrong at all.",
+    "words": [
+      {
+        "term": "Harpsichord",
+        "meaning": "An early keyboard instrument that plucks its strings, giving a bright, delicate sound."
+      },
+      {
+        "term": "Evacuated",
+        "meaning": "Moved away from danger, as many British mothers and children were during the war."
+      }
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 100,
+    "title": "Day one hundred: Ritchie Valens and \"La Bamba\"",
+    "text": [
+      "This is lesson one hundred, and it belongs to a boy who had less than one year at the top. We heard about the plane crash on day 12. Today is the anniversary, so here is his own story. Ritchie Valens was born Richard Steven Valenzuela on May 13, 1941. He came from Pacoima, a neighbourhood of Los Angeles, and his family had its roots in Sonora, in northern Mexico. Ritchie was left-handed, but he was so eager to play that he learned the guitar right-handed.",
+      "In May 1958, Bob Keane, who owned a small record company called Del-Fi, heard about Ritchie Valens. Bob Keane shortened the young singer's last name to Valens, and he spelled Ritchie with a \"t\" to make it stand out. Ritchie Valens had his first success in 1958 with \"Come On, Let's Go.\" He wrote \"Donna\" about his girlfriend, Donna Ludwig.",
+      "\"La Bamba\" is a traditional folk song from Veracruz, on the east coast of Mexico, and it goes with a wedding dance in which the couple use their feet to form a bow. Ritchie Valens did not speak much Spanish, so he learned the words of \"La Bamba\" by their sound. The drummer on his \"La Bamba\" was Earl Palmer, and Carol Kaye was another of the studio musicians. \"La Bamba\" came out on the other side of the \"Donna\" single and reached No. 22 on the American pop chart.",
+      "Ritchie Valens was afraid of flying, because two planes had crashed in the air over his school in 1957. On the day of that crash, he was not at school, because he was at his grandfather's funeral. Later, Ritchie Valens won a coin toss with the guitarist Tommy Allsup for a seat on Buddy Holly's plane. He died when the plane crashed in Iowa on February 3, 1959, and he was only 17. The band Los Lobos recorded \"La Bamba\" for a 1987 film about Ritchie Valens, and it went to No. 1 in the United States. Ritchie Valens entered the Rock and Roll Hall of Fame in 2001. He had only a few months of fame, and we are still dancing to them."
+    ],
+    "listen": {
+      "piece": "La Bamba",
+      "composer": "Ritchie Valens",
+      "year": "1958",
+      "search": "Ritchie Valens La Bamba 1958"
+    },
+    "listen_for": "An old Mexican wedding dance with a rock and roll beat, sung by a boy of 17 who had learned the Spanish by ear. Earl Palmer, who drummed for Fats Domino on day 11, keeps it moving.",
+    "words": [
+      {
+        "term": "Son jarocho",
+        "meaning": "The folk music of Veracruz in Mexico, played on harps and small guitars."
+      },
+      {
+        "term": "Phonetically",
+        "meaning": "By sound alone, without necessarily knowing what the words mean."
+      }
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 101,
+    "title": "Alice Cooper and the Toronto chicken",
+    "text": [
+      "Happy birthday to Alice Cooper, a preacher's son who frightened the parents of an entire continent. Alice Cooper was born Vincent Furnier in Detroit on February 4, 1948, and his father was an evangelist in a church called the Church of Jesus Christ. After a number of childhood illnesses, he moved to Phoenix, Arizona, as a boy. In 1964, he and his friends on the high school running team formed a band for a talent show. They called themselves the Earwigs, wore wigs, made fun of Beatles songs, and won.",
+      "Alice Cooper was first the name of the whole band, picked in 1968 because it sounded sweet and harmless, and the singer later made Alice Cooper his own legal name in 1975. Along the way, the Alice Cooper band played the Toronto Rock and Roll Revival at Varsity Stadium on September 13, 1969. A live chicken appeared on stage in Toronto, and Alice Cooper has said he threw it into the crowd because he thought it would fly away. The people in the crowd killed the chicken, and newspapers wrongly reported that Alice Cooper had bitten off its head.",
+      "Bob Ezrin was a young producer from Toronto, and he began to work with the Alice Cooper band on an album that came out in 1971. Alice Cooper called Bob Ezrin \"our George Martin.\" The band's stage show in the early 1970s had a snake, an electric chair, and a guillotine. A magician named James Randi designed the guillotine.",
+      "\"School's Out\" was released by the Alice Cooper band in 1972. Alice Cooper said the song was about the last few minutes of the last day of school before the summer holidays. Bob Ezrin put the voices of children on \"School's Out.\" The song went to No. 1 in Britain, No. 3 in Canada, and No. 7 in the United States. Bob Ezrin later helped to produce Pink Floyd's \"The Wall,\" and he became an Officer of the Order of Canada in 2022. The members of the first Alice Cooper band entered the Rock and Roll Hall of Fame in 2011. For the record, the chicken remains the most famous guest that festival ever had."
+    ],
+    "listen": {
+      "piece": "School's Out",
+      "composer": "Alice Cooper",
+      "year": "1972",
+      "search": "Alice Cooper School's Out 1972"
+    },
+    "listen_for": "Glen Buxton's snarling guitar riff at the start, and the children's voices that Bob Ezrin brought in. At the very end you hear the school bell ring for the last time and fade away. Any retired teachers in the group are excused.",
+    "words": [
+      {
+        "term": "Shock rock",
+        "meaning": "Rock with a frightening or outrageous stage show, played partly for laughs."
+      },
+      {
+        "term": "Guillotine",
+        "meaning": "The falling-blade machine of the French Revolution; Alice Cooper's was a magician's trick."
+      }
+    ],
+    "sources": "Loudwire; Louder; Wikipedia"
+  },
+  {
+    "day": 102,
+    "title": "David Clayton-Thomas keeps the wheel spinning",
+    "text": [
+      "That big voice on \"Spinning Wheel\" learned to sing in Toronto, by a very hard road. David Clayton-Thomas was the Canadian voice of the American band Blood, Sweat and Tears. He was born in England in September 1941, the son of a Canadian soldier. He grew up in Willowdale, which is now part of Toronto. He spent much of his teens in jails and reformatories. There he taught himself to play on an old guitar that another inmate had left behind.",
+      "David Clayton-Thomas began to sing in the bars of Yonge Street in Toronto in the early 1960s. Ronnie Hawkins was a regular on Yonge Street, and he noticed the talent of David Clayton-Thomas. In 1966, David Clayton-Thomas had a Canadian hit with \"Brainwashed,\" a song against war. Judy Collins, the folk singer, heard David Clayton-Thomas in New York in 1968 and told a friend about him. That friend was Bobby Colomby, the drummer of Blood, Sweat and Tears.",
+      "Al Kooper played the organ on Bob Dylan's \"Like a Rolling Stone,\" and in 1967 he started Blood, Sweat and Tears in New York. That band mixed rock with a jazz horn section. Kooper left in 1968, and that same year David Clayton-Thomas became the singer. The band's second album was No. 1 in the United States for seven weeks in 1969, and it won the Grammy for Album of the Year. Blood, Sweat and Tears also played at Woodstock in August 1969.",
+      "\"Spinning Wheel\" was written by David Clayton-Thomas. He said the song meant that people should not get too caught up in things, because everything comes full circle. He also said he had borrowed a phrase in \"Spinning Wheel\" from Joni Mitchell's \"The Circle Game.\" The song was No. 1 in Canada for three weeks in 1969, and reached No. 2 in the United States. David Clayton-Thomas entered the Canadian Music Hall of Fame in 1996. He died in Toronto on June 24, 2026, at age 84. Not a bad journey for a boy who learned on a guitar somebody else left behind."
+    ],
+    "listen": {
+      "piece": "Spinning Wheel",
+      "composer": "Blood, Sweat and Tears",
+      "year": "1969",
+      "search": "Blood Sweat and Tears Spinning Wheel album version"
+    },
+    "listen_for": "Look for the album version, which has Lew Soloff's trumpet solo; most of it was cut from the single. The odd little merry-go-round tune at the end is \"O du lieber Augustin,\" and it is there because an engineer recorded over the real ending by mistake.",
+    "words": [
+      {
+        "term": "Single edit",
+        "meaning": "A shortened version of an album track, made to suit radio."
+      },
+      {
+        "term": "Reformatory",
+        "meaning": "A kind of prison for young offenders."
+      }
+    ],
+    "sources": "Wikipedia"
+  },
+  {
+    "day": 103,
+    "title": "Jeff Healey, with the guitar in his lap",
+    "text": [
+      "Every guitar teacher will tell you how to hold a guitar. Jeff Healey, luckily, was three years old and did it his own way. Jeff Healey was a guitarist and singer from Toronto, and he had been blind since he was a baby. He was adopted as an infant and grew up in Etobicoke, in the west end of Toronto. He lost his sight to a rare cancer of the eye before he was a year old. He got a guitar at age 3, and he laid it flat on his lap to play it. He kept that way of playing, pressing the strings from above like a steel guitar player.",
+      "In July 1985, Jeff Healey was invited on stage to play with the American bluesmen Albert Collins and Stevie Ray Vaughan, and that show took place at Albert's Hall, a blues club in Toronto. The Jeff Healey Band was formed in 1985, with Joe Rockman on bass and Tom Stephen on drums. Jeff Healey was about 20 when he wrote \"See the Light,\" and the song grew out of a jam.",
+      "The Jeff Healey Band's first album, \"See the Light,\" came out in 1988, and it sold more than a million copies in the United States and went triple platinum in Canada. \"Angel Eyes,\" a love song from that album, reached No. 5 in the United States in 1989. Jeff Healey and his band played the house band in the 1989 film \"Road House,\" with Patrick Swayze, and in 1990 Jeff Healey won the Juno Award for Canadian Entertainer of the Year.",
+      "Jeff Healey also loved old jazz, and he played the trumpet as well as the guitar. He collected more than 30,000 old 78 rpm records, and he played records from that collection on a CBC Radio program called \"My Kinda Jazz.\" In 2001, he opened his own music club in Toronto. He died of cancer in Toronto on March 2, 2008, at age 41. In 2011, Toronto named a park for him. Next time somebody says that you are holding it wrong, tell them about Jeff Healey."
+    ],
+    "listen": {
+      "piece": "See the Light",
+      "composer": "The Jeff Healey Band",
+      "year": "1988",
+      "search": "Jeff Healey Band See the Light live"
+    },
+    "listen_for": "It is built a bit like a gospel song, but played by a hard-hitting trio of guitar, bass and drums. Find a film of it if you can: the guitar lies flat on his lap, and both hands come at it from above. On stage he could stretch this one to fifteen minutes or more.",
+    "words": [
+      {
+        "term": "78",
+        "meaning": "An old record that turns 78 times a minute, with one short piece on each side."
+      },
+      {
+        "term": "Improvise",
+        "meaning": "To make up music on the spot."
+      }
+    ],
+    "sources": "The Canadian Encyclopedia; Jeff Healey's official website; Guitar Player; Wikipedia"
+  },
+  {
+    "day": 104,
+    "title": "King Curtis and the rock and roll saxophone",
+    "text": [
+      "Today is the birthday of a man you have heard hundreds of times, usually without being told who he was. King Curtis was a saxophone player, and you can hear him on many rock and roll and soul records. He was born in Fort Worth, Texas, on February 7, 1934, and his real name was Curtis Ousley. He was adopted as a child. He began to play the saxophone at age 12. Later, he turned down college scholarships to join Lionel Hampton's band.",
+      "King Curtis moved to New York in 1952 and became a studio musician, and it was he who played the bouncing saxophone solo on \"Yakety Yak\" by the Coasters, recorded in March 1958. That song is a comic one about a teenager who talks back when told to do chores, and it was written by Jerry Leiber and Mike Stoller, the pair who also wrote \"Hound Dog.\" The Coasters were the first vocal group in the Rock and Roll Hall of Fame, in 1987, and Boots Randolph based his own tune \"Yakety Sax\" on King Curtis's solo.",
+      "King Curtis also played on records by Buddy Holly and Aretha Franklin, and he played the saxophone on Aretha Franklin's \"Respect.\" He and his band, the Kingpins, were one of the opening acts for the Beatles at Shea Stadium in 1965. King Curtis recorded \"Memphis Soul Stew\" at American Sound Studio in Memphis in 1967. That song is made like a recipe, with King Curtis calling for one instrument after another.",
+      "In 1971, King Curtis led Aretha Franklin's band at the Fillmore West in San Francisco. That July, he played on two songs for John Lennon's album \"Imagine.\" Then, on August 12, 1971, he was stabbed in an argument outside a building he owned in New York, and he died the next morning at age 37. On the day of his funeral, Atlantic Records closed its offices, and Stevie Wonder performed there. Years later, in 2000, King Curtis entered the Rock and Roll Hall of Fame. He was 37, and he had already played on enough hits for several lifetimes."
+    ],
+    "listen": {
+      "piece": "Memphis Soul Stew",
+      "composer": "King Curtis",
+      "year": "1967",
+      "search": "King Curtis Memphis Soul Stew 1967"
+    },
+    "listen_for": "King Curtis gives you a recipe and calls for the instruments one at a time, as if he were dropping them into a pot. It is the best lesson there is in how a band is put together. Then play \"Yakety Yak\" for his famous bouncing solo.",
+    "words": [
+      {
+        "term": "Tenor saxophone",
+        "meaning": "The deep, throaty saxophone heard on so many early rock and roll records."
+      },
+      {
+        "term": "Novelty song",
+        "meaning": "A comic or unusual song made mainly for fun."
+      }
+    ],
+    "sources": "Wikipedia"
   }
 ];

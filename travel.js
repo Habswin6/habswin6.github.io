@@ -1405,5 +1405,575 @@ window.LESSONS_TRAVEL = [
       {"term": "Ruby tea", "meaning": "A popular name for the red-brown black tea of Sun Moon Lake, also known by its number, 18."}
     ],
     "sources": "Wikipedia (Sun Moon Lake, Thao people, Lalu Island, Alishan Forest Railway, Taiwanese tea); Rome2Rio; Wikivoyage"
+  },
+  {
+    "day": 75,
+    "title": "Bath: hot water and handsome streets",
+    "text": [
+      "Early January is a good time to think about a long, hot soak. In the west of England, rain that fell on the Mendip Hills sinks deep into the limestone, is heated far underground and rises again at 46°C, more than a million litres of it every day. The people who lived here long ago believed the spring belonged to a goddess called Sulis. When the Romans came they politely decided she was the same as their own Minerva, and built her a temple in about AD 60 to 70, with baths beside it that grew for the next 300 years.",
+      "You can walk around the steaming green Great Bath today, on Roman paving. The museum has a gilded bronze head of the goddess and 130 small curse tablets, messages scratched on metal and thrown into the spring. Many are complaints about clothes stolen while the owner was in the water, and ask the goddess to deal with the thief. Some things about swimming pools never change.",
+      "Bath became fashionable all over again in the 1700s. The two John Woods, father and son, gave it the Circus, a ring of tall houses, and the Royal Crescent, a great curve of about 30 homes finished in 1774. Pulteney Bridge, from the same years, is one of the few bridges anywhere with shops along both sides. Jane Austen lived in the city for several years, until 1805. UNESCO listed Bath in 1987, and again in 2021 as one of the Great Spa Towns of Europe.",
+      "Late spring to early autumn has the longest days, but the baths are at their steamiest on a cold morning. Practical tip: trains from London take about an hour and a half. The centre is mostly level, but it is a climb to the Circus and the Crescent, so take a taxi up and stroll down. You can't bathe in the Roman water. For that, go to the modern Thermae Bath Spa nearby, which has a warm pool on its roof."
+    ],
+    "note_title": "Don't miss",
+    "note": "Have tea in the Grand Pump Room, beside the Roman Baths, where a trio often plays, and try a glass of the famous water. It holds 43 minerals, comes out warm, and one guidebook says plainly that it tastes horrible.",
+    "watch": {"label": "The Roman Baths and the Royal Crescent", "search": "Bath England walking tour 4K Roman Baths Royal Crescent Pulteney Bridge"},
+    "words": [
+      {"term": "Sulis Minerva", "meaning": "The goddess of Bath's hot spring, half local and half Roman."},
+      {"term": "Georgian", "meaning": "The style of the 1700s and early 1800s in Britain, named after the four King Georges in a row."},
+      {"term": "Sally Lunn", "meaning": "A large, light bun, a specialty of a very old house in Bath that bears the same name."}
+    ],
+    "sources": "Wikipedia (Roman Baths, Bath, Jane Austen); Wikivoyage; Visit Bath; Frommer's"
+  },
+  {
+    "day": 76,
+    "title": "Kathmandu: temples in the bowl of the Himalayas",
+    "text": [
+      "Nepal's capital sits about 1,400 metres up, in a green valley ringed by hills. Long ago the valley held three royal cities, Kathmandu, Patan and Bhaktapur, each trying to outdo the others. All three built a Durbar Square, a palace square crowded with brick temples and carved wooden windows. In 1979 UNESCO listed the three squares with four holy places as a single site.",
+      "On a hill above the city is Swayambhunath, a white dome with the painted eyes of the Buddha gazing out in all four directions. So many monkeys live there that everyone calls it the Monkey Temple. East of the centre stands Boudhanath, a huge stupa up to 36 metres high. Many Tibetan refugees settled around it after 1959, and more than 50 monasteries have grown up nearby. Both faiths of the valley, Hindu and Buddhist, have lived side by side here for centuries.",
+      "On 25 April 2015 a terrible earthquake struck. All seven parts of the UNESCO site were damaged, and the rebuilding has taken years. Boudhanath was cracked at the top and reopened in November 2016, with more than 30 kg of gold in the repairs. But in Bhaktapur, the five-storey Nyatapola Temple, built in 1702 and about 33 metres tall, came through this earthquake as it had come through the great one of 1934.",
+      "October and November have the clearest skies, and spring is the second choice. Winter days are mild and often sunny, but the air can be badly polluted, so anyone with weak lungs should choose another season. Practical tip: Swayambhunath has a long, steep stairway, so ask the driver to take you up the road at the back. Drink only bottled or treated water. Canada advises a high degree of caution in Nepal because of protests and strikes, so read the advice before you book."
+    ],
+    "note_title": "Don't miss",
+    "note": "At Boudhanath, join the people walking around the great dome. Always go clockwise. You can go round as often as you like, and call it holy exercise.",
+    "watch": {"label": "Boudhanath, Swayambhunath and the squares of the valley", "search": "Kathmandu Valley 4K Boudhanath Swayambhunath Bhaktapur Durbar Square"},
+    "words": [
+      {"term": "Durbar", "meaning": "A royal court. A Durbar Square is the square in front of the old palace."},
+      {"term": "Kumari", "meaning": "A young girl honoured in Kathmandu as a living goddess. When she grows up, another is chosen."},
+      {"term": "Momo", "meaning": "Nepal's favourite dumpling, served with a spicy sauce."}
+    ],
+    "sources": "UNESCO World Heritage Centre reports; Wikipedia (Swayambhunath, Boudhanath, Nyatapola Temple, Bhaktapur, Kumari); Wikivoyage; Government of Canada (travel.gc.ca)"
+  },
+  {
+    "day": 77,
+    "title": "Valletta: a city built by knights",
+    "text": [
+      "Malta is a small, sunny island country south of Sicily, and its capital is the smallest in the European Union. Valletta covers only about 0.6 of a square kilometre, and little more than 5,000 people live there. It was built by the Knights of Saint John. In 1565 they had held the island through a long and terrible siege by the Ottoman Turks. The next year their Grand Master, Jean de Valette, laid the first stone of a new fortress city, and it took his name.",
+      "From outside, their church, now St John's Co-Cathedral, is as plain as a fort. Inside, almost every inch is gold and carving, and the floor is made of the coloured marble tombs of some 400 knights. In a side room hangs Caravaggio's 'The Beheading of Saint John the Baptist', painted in 1608 and more than five metres wide. It is the only picture he is known to have signed, and he put his name in the painted blood.",
+      "In the Second World War, Malta was bombed again and again. In April 1942 King George VI gave the George Cross to the whole island for its courage, and the medal is still on the national flag. Canadians were there. About a quarter of the pilots who defended Malta were from Canada, and the deadliest of them all was George 'Buzz' Beurling, from Verdun, Quebec, who was credited with 27 enemy aircraft over the island.",
+      "Spring and autumn are lovely, and even in January the average high is close to 16°C. Practical tip: the city sits on a ridge, and many side streets are really staircases. Stay on Republic Street, which is fairly flat, and ride the Barrakka Lift between the harbour and the upper town. UNESCO listed Valletta in 1980. If you hope to see the Hypogeum, a prehistoric tomb cut underground nearby, book far ahead, as only 80 people a day go in."
+    ],
+    "note_title": "Don't miss",
+    "note": "Be at the Upper Barrakka Gardens a little before noon. The view over the Grand Harbour is splendid, and just below, soldiers in old uniform fire a cannon. Then find a hot pastizz to steady your nerves.",
+    "watch": {"label": "Valletta and the Grand Harbour", "search": "Valletta Malta 4K walking tour Upper Barrakka Grand Harbour St John's Co-Cathedral"},
+    "words": [
+      {"term": "Pastizz", "meaning": "A flaky pastry filled with ricotta or mushy peas, sold on almost every corner."},
+      {"term": "Co-Cathedral", "meaning": "A church that shares the rank of cathedral with another one. Malta's other is in the old capital, Mdina."},
+      {"term": "Karozzin", "meaning": "A Maltese horse-drawn carriage. Agree on the price first."}
+    ],
+    "sources": "Wikipedia (Valletta, St John's Co-Cathedral, George Cross to Malta); Government of Canada (Royal Canadian Air Force); Wikivoyage"
+  },
+  {
+    "day": 78,
+    "title": "Busan: Korea's harbour and a quiet garden",
+    "text": [
+      "When we visited Seoul on day 8, we mentioned the Canadians buried in Busan. Today we go there. Busan is South Korea's second city, home to more than three million people, squeezed between green mountains and the sea. In the summer of 1950, when the North had overrun nearly everything, the defenders held a line around this one corner of the country. For part of the war, Busan served as the capital.",
+      "The United Nations Memorial Cemetery opened in January 1951, and it is the only United Nations cemetery in the world. About 2,300 soldiers lie under its lawns and trees, 378 of them Canadian. The Canadian monument was designed by one of their comrades, the veteran Vincent Courtenay, and an identical one stands in Ottawa. He also had a simple idea in 2007: at eleven in the morning on 11 November, people everywhere could turn toward Busan and be silent for a minute. South Korea now keeps it as an official day of remembrance.",
+      "The rest of the city is full of life. Jagalchi, the great fish market, was made famous by its women, who began selling on the street after the war. On a steep hillside is Gamcheon, once a poor district of tiny houses. In 2009 artists and residents began painting it, and it is now a bright maze of murals, little galleries and painted fish that point the way. In the hills to the north, the temple of Beomeosa was founded in 678.",
+      "Spring and autumn are best, and October is hard to beat. Winters are cool and dry, and milder than Seoul's. Practical tip: fast trains from Seoul take two to two and a half hours. The city is spread out and hilly, so ride the metro or take taxis between sights. For the cemetery, use Daeyeon station on Line 2 and allow 15 minutes on foot, or a short taxi ride."
+    ],
+    "note_title": "Don't miss",
+    "note": "Along the coast at Haeundae, an old railway line now carries a slow little beach train and small raised cabins for up to four people, with the sea below. You sit down the whole way.",
+    "watch": {"label": "The UN Memorial Cemetery, Gamcheon and the coast of Busan", "search": "Busan 4K Gamcheon Culture Village Haeundae Blueline Park UN Memorial Cemetery"},
+    "words": [
+      {"term": "Ajumma", "meaning": "A middle-aged or older woman in Korea. The Jagalchi ajummas are known for being tough and hard-working."},
+      {"term": "KTX", "meaning": "Korea's high-speed train."},
+      {"term": "Gamsahamnida", "meaning": "Thank you, in Korean."}
+    ],
+    "sources": "Government of Canada (National Defence); City of Busan; Korea.net; Wikipedia (Busan, Gamcheon Culture Village, Jagalchi Market, Beomeosa); Wikivoyage"
+  },
+  {
+    "day": 79,
+    "title": "Riga: the city that stood in the street",
+    "text": [
+      "On this day in 1991, about 700,000 people gathered beside the river in Riga, the capital of Latvia, to stand up for their country's freedom. Soviet troops had just killed people in Lithuania next door. That night Latvians began blocking the streets with farm tractors, logging trucks and slabs of concrete to protect their parliament and radio station. For about two weeks they stood guard. Six people were killed that month, but the parliament held, and later that year Latvia was independent.",
+      "Riga is much older than that, of course. A bishop named Albert founded it in 1201, and it joined the Hanseatic League, the trading club we met in Tallinn, in 1282. In the middle of the old town stands the House of the Blackheads, a guild hall with a front like a wedding cake. It was destroyed in the war and put up again in the 1990s.",
+      "The great surprise is a few blocks away. Between 1899 and 1914 more than 800 buildings went up here in the style called Art Nouveau, and no city has a finer collection. On Alberta Street, stone lions, peacocks and screaming faces look down from the walls. Many are the work of Mikhail Eisenstein, whose son Sergei became the famous film director. UNESCO listed the historic centre in 1997.",
+      "May to September is the easiest time. January averages about minus 2°C, day and night together, so it is a season for hot soup and museums. Practical tip: the old town is small and best on foot, but the cobbles are rough, so wear thick soles. For a view with no stairs, take the lift in the tower of St. Peter's Church to a platform 72 metres up. And ignore friendly strangers who suggest a bar they know, as some of those bars are a swindle."
+    ],
+    "note_title": "Don't miss",
+    "note": "Go hungry to the Central Market. Its huge halls, opened in 1930, were built with the frames of German airship hangars from the First World War. Where Zeppelins once slept there is now smoked fish, rye bread and honey.",
+    "watch": {"label": "Riga's old town, Art Nouveau streets and Central Market", "search": "Riga Latvia 4K walking tour Old Town Alberta iela Art Nouveau Central Market"},
+    "words": [
+      {"term": "Art Nouveau", "meaning": "French for 'new art': a style of about 1900, with flowing lines, flowers and faces."},
+      {"term": "Iela", "meaning": "Latvian for 'street'."},
+      {"term": "Paldies", "meaning": "Thank you, in Latvian."}
+    ],
+    "sources": "Wikipedia (The Barricades, Riga, Riga Central Market, St. Peter's Church); Lonely Planet; National Geographic; Wikivoyage"
+  },
+  {
+    "day": 80,
+    "title": "Ahmedabad: a sky full of kites",
+    "text": [
+      "Today, 14 January, almost everyone in the Indian city of Ahmedabad is on the roof. It is Uttarayan, the festival that marks the sun turning north again, and in the state of Gujarat it is celebrated with kites. From breakfast to dark, thousands upon thousands of small paper diamonds dart about while families cheer, eat and try to cut their neighbours' strings. After sunset, some send up kites with paper lanterns tied to the line. An international kite festival on the riverfront draws flyers from many countries.",
+      "The city was founded in 1411 by a sultan, Ahmad Shah, who named it after himself. The old quarter is made of pols, tight little neighbourhoods where families of one trade or faith lived together. Their houses stand so close that the roofs are nearly one, which is just what a kite flyer wants. UNESCO listed the old city in 2017. At the small Sidi Saiyyed Mosque, look for the stone windows, carved as finely as lace.",
+      "Mahatma Gandhi lived here from 1917 to 1930, in a simple settlement by the Sabarmati River. On 12 March 1930 he walked out of the gate with 78 companions and kept going to the sea, about 390 km away, to protest the British tax on salt. He had vowed not to return until India was free, and he never lived there again. His cottage and a fine small museum are open to visitors.",
+      "Winter is the season to come, with January days around 28°C and cool evenings. Avoid the summer. Practical tip: the strings are coated in glue and powdered glass, so at kite time wear glasses and a scarf at your throat, keep off motorbikes, and never grab a passing line. Gujarat is a dry state, so visitors need a permit to buy alcohol. Canada advises a high degree of caution in India, and no travel within 10 km of the Pakistan border, which is far from here."
+    ],
+    "note_title": "Don't miss",
+    "note": "About 18 km north of the city is the stepwell of Adalaj, finished around 1499. Staircases and carved pillars go down five storeys to the water, and the air gets cooler as you go. You can enjoy a good deal of it from the top.",
+    "watch": {"label": "Uttarayan in Ahmedabad: kites from every roof", "search": "Uttarayan Ahmedabad kite festival rooftops 4K old city pol"},
+    "words": [
+      {"term": "Pol", "meaning": "A close-knit neighbourhood of old houses in Ahmedabad."},
+      {"term": "Stepwell", "meaning": "A deep well with stairs leading down to the water, built in the drier parts of India."},
+      {"term": "Undhiyu", "meaning": "A rich winter dish of mixed vegetables, eaten at kite time."}
+    ],
+    "sources": "Incredible India (Ministry of Tourism); Sahapedia; Wikipedia (Ahmedabad, Sabarmati Ashram, Adalaj Stepwell); Wikivoyage; Government of Canada (travel.gc.ca)"
+  },
+  {
+    "day": 81,
+    "title": "Naples and Pompeii: life under the volcano",
+    "text": [
+      "Naples is loud, untidy, generous and very much alive. Greek settlers began it in the 700s BC and later built their Neapolis, the 'new city', beside the first one. A long, narrow street called Spaccanapoli still cuts straight through the old centre, past churches, street stalls and washing hung out to dry. In a small chapel nearby is the Veiled Christ, by Giuseppe Sanmartino, a marble figure under a marble cloth so thin that you want to lift it.",
+      "Everyone comes for the pizza. The story is that in 1889 a local cook, Raffaele Esposito, made one for Queen Margherita in the colours of the Italian flag, with tomato, mozzarella and basil. Historians have their doubts, since nobody seems to have told the tale until some decades later. The pizza, however, is real.",
+      "Across the bay is Mount Vesuvius. In AD 79 it buried Pompeii, a town of 10,000 people or more, and left it lying there with its bakeries, bathhouses and election slogans. For a long time everyone gave the date as August. Then in 2018 a line of charcoal writing turned up on a wall, dated 17 October, and most experts now think it was autumn. In 2020 archaeologists cleared a snack bar with pictures of food on the counter and traces of duck, pig, goat and snails still in the pots. About a third of the town has never been dug.",
+      "Spring and autumn are best. Summer reaches 35°C and there is little shade. Practical tip: local trains from Naples take 30 to 40 minutes. Go in at the Piazza Anfiteatro gate, where an easier route of about 3 km, made for wheelchairs and strollers, begins; the main gate has many stairs, and the Roman streets are very uneven. Entry is limited to 20,000 people a day, so buy tickets ahead. In Naples, keep a hand on your bag."
+    ],
+    "note_title": "Don't miss",
+    "note": "See the National Archaeological Museum in Naples, ideally before Pompeii. Many of the finest things from the buried towns, the mosaics, paintings and bronzes, are kept there, indoors, with places to sit.",
+    "watch": {"label": "A walk through Pompeii and old Naples", "search": "Pompeii walking tour 4K Naples Spaccanapoli Veiled Christ"},
+    "words": [
+      {"term": "Thermopolium", "meaning": "A Roman snack bar, with pots of hot food sunk into the counter."},
+      {"term": "Pizzaiolo", "meaning": "A pizza maker, a proud profession in Naples."},
+      {"term": "Vesuvius", "meaning": "The volcano above the Bay of Naples. It is asleep, not dead."}
+    ],
+    "sources": "Pompeii Archaeological Park; Wikipedia (Pompeii, Pizza Margherita); Wikivoyage"
+  },
+  {
+    "day": 82,
+    "title": "Cappadocia: houses inside the hills",
+    "text": [
+      "In the middle of Türkiye, far from the beaches, is a landscape that looks as if a child had been left alone with a very large bucket of wet sand. Ancient volcanoes covered the plain in thick, soft rock. Wind and rain then carved it into cones, folds and tall pillars, some with a dark boulder balanced on top like a hat. They are called fairy chimneys, and people found long ago that you could dig a house in one with hand tools.",
+      "They dug churches as well. In the open-air museum at Göreme there are more than 30 of them, cut into the cliffs with arches and columns that hold up nothing at all. Some have wall paintings from the 800s to the 1000s. The brightest are in the Dark Church, because so little daylight ever got in. UNESCO listed the area in 1985.",
+      "Stranger still are the towns under the ground. Derinkuyu goes down about 85 metres in many levels, and could hide up to 20,000 people with their animals and food. Great round stones were rolled across the tunnels to keep attackers out. The last people to use it left in 1923. In 1963 a man fixing up his house knocked through a wall and found a room he had never seen, with a passage leading off into the dark.",
+      "April, May, September and October are best; winter is cold and often snowy, and very pretty. Practical tip: balloons rise at dawn when the wind allows, and on about a third of mornings it doesn't, so stay two nights or more. The basket has high sides to climb over, and there have been accidents, so choose a company with care; watching from a terrace is free. Skip the underground cities if tight spaces bother you. Canada's warnings for Türkiye are about the Syrian and Iraqi borders and two provinces in the far southeast, a long way off."
+    ],
+    "note_title": "Don't miss",
+    "note": "Order a testi kebab: meat and vegetables cooked slowly in a sealed clay pot, which is cracked open at your table. It takes about an hour, so tell the restaurant in advance.",
+    "watch": {"label": "Balloons at dawn and the rock churches of Göreme", "search": "Cappadocia 4K balloons sunrise Göreme Open Air Museum Derinkuyu"},
+    "words": [
+      {"term": "Tuff", "meaning": "Soft rock made of hardened volcanic ash, easy to carve."},
+      {"term": "Fresco", "meaning": "A wall painting made on fresh plaster, so that the colour becomes part of the wall."},
+      {"term": "Teşekkürler", "meaning": "Said 'teh-shek-kewr-LAIR': thanks, in Turkish."}
+    ],
+    "sources": "Wikipedia (Cappadocia, Derinkuyu); Wego; Lonely Planet; Wikivoyage; Government of Canada (travel.gc.ca)"
+  },
+  {
+    "day": 83,
+    "title": "Porto: the river that smells of wine",
+    "text": [
+      "On our ninth day we met Lisbon. Porto, up north, is the other half of the story: granite instead of white stone, a little rainier and very proud of itself. Tall, narrow houses in every colour are stacked above the River Douro like books on a crowded shelf. In front of them, on the quay called the Ribeira, the café tables begin.",
+      "The high iron arch over the river is the Dom Luís I Bridge, opened in 1886 and designed by Théophile Seyrig, who had been a partner of Gustave Eiffel. At 172 metres its arch was the longest of its kind in the world, until it lost the title to the old Honeymoon Bridge at Niagara Falls. City trains now cross on the top deck, and you can walk beside them. For another free treat, step into São Bento station, where about 20,000 painted blue and white tiles tell the history of Portugal.",
+      "The wine called port is a child of war. When England was fighting France in the early 1700s and could not get French wine, it turned to Portugal. A little grape spirit was added, which kept the wine sweet and helped it survive the sea voyage. In 1756 the Marquis of Pombal, the same man who rebuilt Lisbon, drew a boundary around the Douro vineyards, one of the first protected wine regions anywhere. The barrels came down the river in flat wooden boats and aged in long, cool cellars at Vila Nova de Gaia, across the water, where you can still taste the results.",
+      "Late spring and early autumn are best, and September brings the grape harvest upriver. Winter is mild but wet. Practical tip: Porto is hard on the feet, with steep lanes, stairs and cobbles. Use the Guindais funicular and the Ribeira lift, and let gravity help with the rest. The train up the Douro to Pinhão takes roughly two and a half hours, with splendid views from the river side."
+    ],
+    "note_title": "Don't miss",
+    "note": "Cross to Gaia late in the afternoon, tour one of the port cellars, and carry on to the riverfront with a small glass of tawny while the lights come on in the old town opposite.",
+    "watch": {"label": "Porto's riverside and the Douro valley by train", "search": "Porto Portugal 4K Ribeira Dom Luis bridge Sao Bento Douro valley train"},
+    "words": [
+      {"term": "Tawny", "meaning": "Port aged for years in wooden barrels, until it turns golden brown and tastes of nuts."},
+      {"term": "Rabelo", "meaning": "The flat-bottomed boat that once carried wine barrels down the Douro."},
+      {"term": "Francesinha", "meaning": "'Little French girl': a huge Porto sandwich of several meats, under melted cheese and a spicy sauce."}
+    ],
+    "sources": "Wikipedia (Port wine, Dom Luís I Bridge, São Bento railway station); Lonely Planet; Wikivoyage"
+  },
+  {
+    "day": 84,
+    "title": "Bukhara: the tower Genghis Khan left standing",
+    "text": [
+      "West of Samarkand, where we stopped on day 46, the Silk Road ran on across the desert to Bukhara. Samarkand has the grand monuments. Bukhara has the feeling of a real old town, with mud-brick lanes, trading domes and small hotels in merchants' houses. People have lived here for some 2,500 years, and UNESCO listed the centre in 1993.",
+      "Above it all rises the Kalyan Minaret, about 46 metres of baked brick laid in band after band of different patterns. It was finished in 1127. The legend says the builder laid the foundation, then went away and let it settle for three years before he would build on top, which would try the patience of any client. In 1220 the army of Genghis Khan took the city and burned most of it, but the tower was left untouched.",
+      "Something else survived because nobody could see it. The tomb of the Samanid kings, from about the year 900, is a small brick cube woven like a basket. When the Mongols came it was already half buried in mud from old floods. Bukhara was also the home of a boy named Ibn Sina, born in 980, known in Europe as Avicenna, who grew up to be one of the greatest doctors of the Middle Ages.",
+      "April, May, late September and October are best. In summer the heat can pass 40°C, and winter is cold and very quiet. Practical tip: the fast train from Samarkand takes under two hours, but buy tickets early, and remember that the station is about 15 km outside town. The old centre is compact, flat and largely closed to cars, so it is a joy to walk. Bargain for carpets with a smile, and don't believe the first price."
+    ],
+    "note_title": "Don't miss",
+    "note": "Spend an hour by the pool of Lyab-i Hauz, under the old mulberry trees, with a pot of green tea. Bukhara once had many such ponds for its water. This one, framed by buildings from the 1500s and 1600s, is the loveliest of the few that are left.",
+    "watch": {"label": "Bukhara's old town, minaret and trading domes", "search": "Bukhara Uzbekistan 4K walking tour Kalyan Minaret Lyabi Hauz Ark"},
+    "words": [
+      {"term": "Minaret", "meaning": "The tower of a mosque, from which people are called to prayer."},
+      {"term": "Hauz", "meaning": "A stone-edged pool that once supplied a neighbourhood with water."},
+      {"term": "Ark", "meaning": "In Bukhara, the great walled fortress where the emirs lived until 1920."}
+    ],
+    "sources": "Wikipedia (Bukhara, Po-i-Kalyan); Rough Guides; Advantour; Wikivoyage"
+  },
+  {
+    "day": 85,
+    "title": "San Sebastián: a city of drums",
+    "text": [
+      "At midnight tonight, in a packed old square on Spain's northern coast, the mayor of San Sebastián raises a flag and the drums begin. They won't stop for 24 hours. This is the Tamborrada, held every 20 January, the day of the city's own saint. More than 125 companies march through the streets, one after another, all playing the same tunes, written by a local composer named Sarriegui in 1861.",
+      "The odd thing is what they wear. Half are dressed as soldiers of Napoleon's time and half as cooks, in white aprons and tall hats. The story usually told is that soldiers used to march by with their drums, and the townspeople began to mock them by banging on their water buckets. True or not, the joke has now lasted nearly 200 years. At noon on the 20th it is the children's turn.",
+      "The soldiers also left darker memories. In August 1813, British and Portuguese troops drove the French out, then looted the town and burned it. The streets you see today were laid out afterwards. From 1885 the widowed queen, Maria Cristina, spent her summers here, and the fishing port turned into an elegant resort. Its beach, La Concha, or 'the shell', is a nearly perfect curve of pale sand around a blue bay with an island in the middle. In the Basque language the city is called Donostia, and it means the same: Saint Sebastian.",
+      "June and September are the nicest months. Winters are mild, but it drizzles on about half the days of the year, so pack a raincoat. Practical tip: the walk along the bay is level and lovely in any weather. Buses from Bilbao take a little over an hour. For the best view, ride the old funicular up Monte Igueldo at the western end."
+    ],
+    "note_title": "Don't miss",
+    "note": "Eat supper standing up. In the old town, go from bar to bar and have one or two pintxos in each. You help yourself to the cold ones from the counter, and at the end you tell the barman what you ate. He trusts you, so count honestly.",
+    "watch": {"label": "The Tamborrada and the bay of La Concha", "search": "Tamborrada San Sebastian Donostia 20 January izada La Concha 4K"},
+    "words": [
+      {"term": "Pintxo", "meaning": "Said 'PEEN-cho': a small Basque snack, often on bread and held together with a toothpick."},
+      {"term": "Tamborrada", "meaning": "A parade of drummers."},
+      {"term": "Eskerrik asko", "meaning": "Thank you very much, in Basque, a language with no known relatives."}
+    ],
+    "sources": "Wikipedia (Tamborrada, San Sebastián, La Concha Bay); Lonely Planet; Donostia San Sebastián Turismoa; Wikivoyage"
+  },
+  {
+    "day": 86,
+    "title": "Tbilisi: warm springs and very old wine",
+    "text": [
+      "Georgia, tucked between the Black Sea and the high Caucasus, celebrated Epiphany yesterday, by the old calendar, and in churches all over the country people took home bottles of holy water. Its capital owes its life to water too. The story says a king named Vakhtang was hunting here about 1,500 years ago when his falcon brought down a pheasant, and both birds fell into a hot spring. The king was so taken with the spring that he built a city. The name Tbilisi comes from the word for 'warm'.",
+      "The baths are still here. In the old quarter, low brick domes stick out of the ground like the tops of buried eggs, and below them are rooms where you soak in hot water that smells, there is no polite way to say it, of eggs as well. In the 1200s the city had 65 bathhouses. Armies came through again and again, among them Timur's, whose tomb we saw in Samarkand. Each time Tbilisi rebuilt, which is why its streets are such a mixture, with carved wooden balconies leaning over crooked lanes.",
+      "Then there is the wine. People in this part of the world have been making it for at least 8,000 years, about as long as anyone anywhere. The traditional way is to seal the grapes in a huge clay jar buried up to its neck in the ground. UNESCO added the method to its list of living heritage in 2013.",
+      "May, June, September and October are the pleasant months; summer is hot, and January is the coldest month, a little above freezing by day. Practical tip: the pavements are broken in places, so watch your feet and take the cable car or the funicular up the hills. Visitors must have travel health insurance. Canada advises extra caution in Tbilisi because of frequent protests, and warns against all travel to Abkhazia and South Ossetia, so read the advice before you book."
+    ],
+    "note_title": "Don't miss",
+    "note": "Take a half-day trip to Mtskheta, the old capital, about 20 km away where two rivers meet. Its cathedral dates from the 1000s, and Georgia's kings were crowned and buried there. UNESCO listed the town's churches in 1994.",
+    "watch": {"label": "Old Tbilisi, its bath district and Mtskheta", "search": "Tbilisi Georgia 4K walking tour old town sulphur baths Narikala Mtskheta"},
+    "words": [
+      {"term": "Qvevri", "meaning": "The big egg-shaped clay jar, buried in the earth, in which Georgian wine is made."},
+      {"term": "Khachapuri", "meaning": "Georgia's beloved cheese bread. One kind is shaped like a boat, with an egg on top."},
+      {"term": "Gamarjoba", "meaning": "Hello, in Georgian."}
+    ],
+    "sources": "Wikipedia (Tbilisi, Abanotubani, Georgian wine, Mtskheta); Georgia Today; Investor.ge; Wikivoyage; Government of Canada (travel.gc.ca)"
+  },
+  {
+    "day": 87,
+    "title": "Plovdiv and the Rila Monastery",
+    "text": [
+      "Bulgaria's second city makes a big claim: that it is the oldest in Europe where people have never stopped living, with traces going back to about 6000 BC. Around 342 BC it was captured by Philip II of Macedon, the father of Alexander the Great, who named it Philippopolis after himself. Modesty did not run in that family.",
+      "The Romans left their mark, though the city forgot about it for centuries. Around 1970, after a landslide on one of the hills, people uncovered a marble theatre that once seated 5,000 to 7,000. It has been put back together, and on summer nights there are concerts and plays, with the city lights behind the stage. Under the main shopping street lies a Roman stadium about 240 metres long. You can look down at one curved end of it in the middle of a busy square, and see other pieces in the basements of shops.",
+      "Up the hill, the old town is full of merchants' houses from the 1800s, painted blue, ochre and red, with upper floors that lean out over the lanes. The great excursion from here, or from Sofia, is the Rila Monastery, 1,147 metres up in the mountains. It began with a hermit in the 900s. A fire in 1833 destroyed most of it, and Bulgarians from all over the country paid to rebuild it. Its striped arches and glowing wall paintings have been on UNESCO's list since 1983.",
+      "Spring and early autumn are best; summer is hot, and January averages around freezing. Practical tip: buses and trains from Sofia take from about two hours. The cobbles of the old town are steep and very lumpy, so wear your sturdiest shoes. Rila is slow and awkward by bus, so book a tour or a driver. Bulgaria has used the euro since 1 January 2026, so any old lev notes in your drawer can't be spent."
+    ],
+    "note_title": "Don't miss",
+    "note": "In the monastery museum, find the cross carved by a monk named Rafail. It is only 81 cm tall and holds 104 scenes and 650 tiny figures. He worked on it for more than 12 years and finished in 1802, about when his eyesight gave out.",
+    "watch": {"label": "Old Plovdiv and the Rila Monastery", "search": "Plovdiv old town Roman theatre 4K Rila Monastery Bulgaria"},
+    "words": [
+      {"term": "Philippopolis", "meaning": "'Philip's city', the ancient name of Plovdiv."},
+      {"term": "Fresco", "meaning": "A painting on fresh plaster. The outer walls of the church at Rila are covered with them."},
+      {"term": "Blagodarya", "meaning": "Thank you, in Bulgarian."}
+    ],
+    "sources": "Wikipedia (Plovdiv, Plovdiv Roman theatre, Plovdiv Roman Stadium, Rila Monastery); European Central Bank; Wikivoyage"
+  },
+  {
+    "day": 88,
+    "title": "Sukhothai: where Thailand began",
+    "text": [
+      "North of Bangkok, on a quiet plain, lie the remains of the first great capital of the Thai people. In the 1200s local leaders pushed out the Khmer, the builders of Angkor, and set up a kingdom of their own. Sukhothai flourished for about two hundred years, until a stronger neighbour, Ayutthaya, took it over in 1378.",
+      "Its best-known king was Ramkhamhaeng, who ruled in the late 1200s. He is said to have invented the Thai alphabet in 1283. The proof is a stone inscription, and some scholars doubt that the stone is really that old, so the argument goes on. Either way, the letters caught on, and tens of millions of people have a use for them today.",
+      "Today it is a park of lawns, big trees and lotus ponds, with 193 ruins spread over 70 square kilometres. At its heart is Wat Mahathat, a forest of brick columns around a tower shaped like a lotus bud. A little to the north, at Wat Si Chum, you come to a wall with a tall, narrow slit. Look through it, and a white Buddha 15 metres high is looking back at you. UNESCO listed the park in 1991, along with two sister towns.",
+      "November to February is the comfortable season. After that it grows very hot, and then the rains come. Practical tip: fly from Bangkok, about 1 hour and 20 minutes, or take the bus from Chiang Mai, about four hours. The ruins are 14 or 15 km from the modern town, so check which one your hotel is in. The central area is flat and pleasant on a bicycle, and there is an electric tram for those who would rather sit. Go early or after four o'clock. Canada's regional warnings for Thailand cover the Cambodian border and the far south, not here."
+    ],
+    "note_title": "Don't miss",
+    "note": "Have a bowl of Sukhothai noodles: the town's own version of noodle soup. Make it lunch, since some shops are open only in the daytime.",
+    "watch": {"label": "Sukhothai's lotus ponds and giant Buddha", "search": "Sukhothai Historical Park 4K Wat Mahathat Wat Si Chum"},
+    "words": [
+      {"term": "Walking Buddha", "meaning": "A graceful statue of the Buddha taking a step, a style made famous by Sukhothai's artists."},
+      {"term": "Loi Krathong", "meaning": "The November full moon festival, when Thais float little candle boats on the water. The park holds a famous one."},
+      {"term": "Ayutthaya", "meaning": "The kingdom, and city, that followed Sukhothai, farther south."}
+    ],
+    "sources": "Wikipedia (Sukhothai Historical Park); Wikivoyage; Government of Canada (travel.gc.ca)"
+  },
+  {
+    "day": 89,
+    "title": "Copenhagen: candles, canals and a neighbour",
+    "text": [
+      "Which European country shares a land border with Canada? Since 2022 the answer has been Denmark. For almost 50 years both claimed Hans Island, a bare rock between Ellesmere Island and Greenland. Soldiers took turns visiting, and each side left a flag and a bottle, whisky from us and schnapps from them. In June 2022 the two countries agreed to split the island. It was surely the politest war in history.",
+      "Copenhagen, the Danish capital, has the same light touch. The postcard view is Nyhavn, a short canal lined with houses in red, yellow and blue, dug in the 1670s partly by Swedish prisoners of war. The oldest house dates from 1681. Hans Christian Andersen lived on this street for many years. Out along the harbour sits his Little Mermaid, a bronze only 1.25 metres tall, unveiled in 1913. She has twice lost her head to vandals and once been blown off her rock, and she always comes back.",
+      "Tivoli, the amusement garden beside the main station, opened in 1843, and its wooden roller coaster has been running since 1914, with a brakeman on board. For a view, climb the Round Tower, built by King Christian IV and finished in 1642 as an observatory. In place of stairs it has a wide brick ramp that winds up seven and a half times. In 1716 Peter the Great of Russia rode up it on his horse.",
+      "May to August is the best season, with light until late in the evening. Winter days are short and grey, and Tivoli is closed for much of the winter, so check its dates. Practical tip: never stand in a bicycle lane, because Danes ride fast and have the right of way. The metro is quick and runs all night, and the harbour buses give you a boat ride for the price of a bus ticket. Copenhagen is expensive, so make lunch the big meal."
+    ],
+    "note_title": "Don't miss",
+    "note": "At noon, watch the Royal Guard change places in front of Amalienborg, the palace where the royal family lives. The soldiers wear tall bearskin hats and march there through the streets from Rosenborg.",
+    "watch": {"label": "Nyhavn, the Round Tower and Copenhagen by boat", "search": "Copenhagen 4K canal tour Nyhavn Round Tower winter walk"},
+    "words": [
+      {"term": "Hygge", "meaning": "Said 'HOO-ga': the Danish art of being cosy, with candles, friends and something warm to drink."},
+      {"term": "Smørrebrød", "meaning": "An open sandwich on dark rye bread, piled high and eaten with a knife and fork."},
+      {"term": "Tartupaluk", "meaning": "The Inuit name for Hans Island."}
+    ],
+    "sources": "The Canadian Encyclopedia; CBC News; Wikipedia (Nyhavn, The Little Mermaid, Tivoli Gardens, Rundetaarn); Wikivoyage"
+  },
+  {
+    "day": 90,
+    "title": "Dunhuang: a library sealed in the desert",
+    "text": [
+      "Far out in the northwest of China, where the green runs out and the sand begins, is the oasis of Dunhuang. Every caravan on the Silk Road had to stop here for water before the worst of the desert, or give thanks for having crossed it. The story goes that in the year 366 a monk named Lezun saw a vision of a thousand golden Buddhas in the evening light on a cliff. He cut a small cave to pray in, and others followed him for about a thousand years.",
+      "The result is the Mogao Caves, nearly 500 decorated temples in one long cliff, with painted ceilings, musicians, flying figures and Buddhas of every size. The dry air has kept many of the colours fresh. One wooden building, nine storeys high, was put up against the rock just to cover a single giant Buddha made in 695. UNESCO listed the caves in 1987.",
+      "In June 1900 a priest named Wang Yuanlu, who had made himself caretaker, was clearing sand when he noticed cigarette smoke drifting toward a wall. Behind it was a small room stacked with as many as 50,000 old manuscripts, shut away for centuries. Among them was the Diamond Sutra, printed from wooden blocks in the year 868, the oldest dated printed book in the world. In 1907 the explorer Aurel Stein gave Wang a donation for his repairs and carried off thousands of the papers. The donation was £130.",
+      "May, June, September and October are best. Summer is the busiest time, and winter the quietest. Practical tip: visitors go in only with a guide, in groups, and numbers are limited, so have an agent book your tickets weeks ahead. South of town, the great dunes stand around a small crescent-shaped lake, and you can admire them from the bottom with no shame at all. As always, check Canada's travel advice for China."
+    ],
+    "note_title": "Don't miss",
+    "note": "After dark, stroll through Dunhuang's night market for lamb skewers, dried fruit and nuts. They would have pleased any tired trader off a camel.",
+    "watch": {"label": "The Mogao Caves and the Crescent Lake", "search": "Dunhuang Mogao Caves 4K Crescent Lake Singing Sand Dunes documentary"},
+    "words": [
+      {"term": "Oasis", "meaning": "A place in a desert where water comes up and things can grow."},
+      {"term": "Sutra", "meaning": "A Buddhist holy text, often recited aloud."},
+      {"term": "Bactrian camel", "meaning": "The two-humped camel of the Silk Road, with a thick coat for cold nights."}
+    ],
+    "sources": "Wikipedia (Mogao Caves); Advantour; Wikivoyage; Government of Canada (travel.gc.ca)"
+  },
+  {
+    "day": 91,
+    "title": "Shetland: Vikings with torches",
+    "text": [
+      "Tonight is Burns Night, and Scots everywhere will be reading poetry to a haggis. But in the Shetland Islands they are thinking about tomorrow. On the last Tuesday of January, the town of Lerwick holds Up Helly Aa, the greatest fire festival in Britain. Up to a thousand people march through the dark streets with flaming torches, led by a squad in full Viking dress. They have pulled a wooden longship through the town, and at the end they form a ring around it, throw in their torches and burn it to the ground.",
+      "It looks ancient, but it isn't quite. Young men here used to celebrate the end of Christmas by dragging barrels of burning tar through the streets, which made everybody else nervous. The torch parade replaced them in the 1870s and 1880s, and the first galley was burned in 1889. Since 2023 women have been able to join the squads in Lerwick too. After the fire, the squads go from hall to hall all night, performing their acts and dancing.",
+      "The Viking part is real enough. Shetland belonged to Norway for centuries, until 1469, when King Christian pledged the islands as security for his daughter's dowry. She was marrying the King of Scotland, the money was never paid, and Scotland kept them. Lerwick is still closer to Norway than to Edinburgh. In the Second World War, small fishing boats known as the Shetland Bus slipped across from here to help the Norwegian resistance, more than 200 times.",
+      "Come between May and August for the long light; in June it never gets fully dark. January averages about 6°C by day, with plenty of wind. Practical tip: the overnight ferry from Aberdeen takes about 12 hours, and the open sea can be rough, so book a cabin or fly. At the south end is Jarlshof, where people lived from 2500 BC until a few hundred years ago, one house on top of another."
+    ],
+    "note_title": "Don't miss",
+    "note": "In early summer, see the puffins on the cliffs at Sumburgh Head. And there are about 1,000 Shetland ponies on the islands, often right beside the road. Admire them, but don't feed them.",
+    "watch": {"label": "Up Helly Aa and the burning of the galley", "search": "Up Helly Aa Lerwick Shetland fire festival galley burning Jarl Squad"},
+    "words": [
+      {"term": "Guizer", "meaning": "Said 'GUY-zer': someone in disguise. Everyone who marches at Up Helly Aa is one."},
+      {"term": "Jarl", "meaning": "Said 'yarl': a Norse earl. The Guizer Jarl is the chief Viking for the day."},
+      {"term": "Simmer dim", "meaning": "The soft twilight that lasts all night in a Shetland midsummer."}
+    ],
+    "sources": "Lerwick Up Helly Aa Committee; Wikipedia (Up Helly Aa, Shetland); Wikivoyage"
+  },
+  {
+    "day": 92,
+    "title": "Delhi: a parade and a thousand years",
+    "text": [
+      "Today is Republic Day in India. On 26 January 1950 the country's constitution came into force, and every year since then there has been a grand parade in Delhi. Down a wide avenue called Kartavya Path come regiments with their bands, soldiers riding camels, dancers, daring motorcycle riders and a colourful float from each of many states, with the air force roaring over the top. Three evenings later the military bands play in the dusk to close the celebrations.",
+      "Delhi has been a capital many times over, and each ruler left something behind. The Qutb Minar, a tower of red sandstone 72.5 metres tall, was begun in 1199. The Red Fort was the palace of the Mughal emperors in the 1600s, and the lanes of Old Delhi outside it are still packed with spice sellers, silver shops and tea stalls. In New Delhi the British laid out broad avenues and lawns.",
+      "The most beautiful place may be Humayun's Tomb, ordered by the emperor's widow and finished about 1572. Humayun had come to a very human end. In January 1556, coming down the stairs of his library, he caught his foot in his robe and fell. His tomb was the first in India to be set in a grand formal garden, and it pointed the way to the Taj Mahal. It was modelled in part on Timur's tomb in Samarkand, which we visited on day 46. UNESCO listed both the tomb and the Qutb Minar in 1993.",
+      "October, November, February and March are the pleasant months. In mid-winter thick smog can hang over the city, and anyone with weak lungs should stay away then. Practical tip: the metro is cheap, clean and air-conditioned, and the first car is for women only. Ignore 'tourist offices' that aren't official, and let your hotel arrange a car. Canada advises a high degree of caution in India, with special care around Republic Day."
+    ],
+    "note_title": "Don't miss",
+    "note": "Take a slow morning walk in Lodhi Gardens, as the people of Delhi do, among domed tombs from the 1400s and 1500s. It is green and calm, two things Delhi doesn't always offer.",
+    "watch": {"label": "The Republic Day parade and Humayun's Tomb", "search": "Delhi Republic Day parade Kartavya Path highlights Humayun's Tomb 4K"},
+    "words": [
+      {"term": "Kartavya Path", "meaning": "'Path of Duty', the ceremonial avenue of New Delhi, known until 2022 as Rajpath."},
+      {"term": "Minar", "meaning": "A tower, usually beside a mosque."},
+      {"term": "Chaat", "meaning": "Crisp, tangy, spicy street snacks, a Delhi passion. Try them somewhere busy and clean."}
+    ],
+    "sources": "Wikipedia (Delhi Republic Day parade, Humayun, Humayun's Tomb, Qutb Minar); Wikivoyage; Government of Canada (travel.gc.ca)"
+  },
+  {
+    "day": 93,
+    "title": "Berlin: a city that remembers",
+    "text": [
+      "On this day in 1945 soldiers reached Auschwitz and opened the gates, and the United Nations now keeps 27 January as a day of remembrance for the victims of the Holocaust. No city faces that history more openly than Berlin, where the crime was planned. Near the Brandenburg Gate, on a sloping field, stand 2,711 plain grey blocks, some low as a bench and some far taller than you are. You walk in among them, the ground dips, the city goes quiet, and nobody tells you what to think.",
+      "The smaller memorials can stop you just as suddenly. Look down as you walk and you may see a little brass plate set into the pavement, about ten centimetres across, with a name and dates. It marks the last home that person chose for themselves. The artist Gunter Demnig began the project in 1992, and there are now more than 100,000 of these stones across Europe.",
+      "Then there is the Wall. It went up overnight on 13 August 1961 and ran about 155 km around West Berlin, and at least 136 people died because of it. On 9 November 1989 an official, reading out new travel rules meant for the next morning, was asked when they would begin. Immediately, he said, as far as he knew. Thousands of people hurried to the crossings, and late that night a border officer gave up and opened the gate. Few slips of the tongue have done so much good.",
+      "May to September is the best season; winters are cold and often grey. Practical tip: Berlin is flat but very large, so ride. The ordinary city bus number 100 passes many of the famous sights for the price of a normal ticket. The glass dome on the parliament building is free to visit, but you must register ahead, and it closes for some weeks each year. The Pergamon Museum, shut for major repairs, plans to open a large part again on 4 June 2027."
+    ],
+    "note_title": "Don't miss",
+    "note": "On Museum Island, a UNESCO site since 1999, visit Queen Nefertiti in the Neues Museum. Her painted bust is about 3,300 years old, and she still looks better rested than any of the visitors.",
+    "watch": {"label": "Berlin by bus 100, the Wall and the memorials", "search": "Berlin bus 100 4K tour Brandenburg Gate Holocaust Memorial Berlin Wall Memorial"},
+    "words": [
+      {"term": "Stolperstein", "meaning": "'Stumbling stone': one of the small brass plates in the pavement."},
+      {"term": "Reichstag", "meaning": "The building where Germany's parliament meets, with a glass dome by the British architect Norman Foster."},
+      {"term": "Currywurst", "meaning": "Berlin's favourite snack: sliced sausage with ketchup and curry powder."}
+    ],
+    "sources": "Wikipedia (Memorial to the Murdered Jews of Europe, Stolperstein, Berlin Wall, Günter Schabowski, Museum Island); German Bundestag; Berlin State Museums; Visit Berlin"
+  },
+  {
+    "day": 94,
+    "title": "Mongolia: the land of blue skies",
+    "text": [
+      "If you feel crowded today, think of Mongolia. It covers about 1.6 million square kilometres, a little more than Quebec, with only about 3.4 million people. Nearly half of them live in the capital, Ulaanbaatar. The rest have the steppe: grass to the horizon, horses, and a sky that is clear on some 250 days a year.",
+      "About a third of Mongolians still live by herding animals. Their home is the ger, a round tent of felt over a wooden frame, warm in winter and cool in summer, which a family can take down and move. Even the capital used to wander. It was a monastery town of tents that changed its place more than two dozen times before it settled where it is in 1778.",
+      "In the 1200s Genghis Khan and his family built the largest land empire in history from here. East of the city he sits on horseback, 40 metres high and made of shining steel, and you can go up inside and look out from the horse's head. In the Gobi Desert to the south are the Flaming Cliffs, red sandstone that glows at sunset. An American expedition found dinosaur eggs there in the 1920s, the first that scientists had recognized as such.",
+      "June to September is the time to go. The great summer festival, Naadam, on 11 to 13 July, brings wrestling, archery and horse racing. January averages below minus 20°C in Ulaanbaatar, the coldest capital in the world, and the winter air is badly polluted. Practical tip: roads outside the city are rough and distances huge, so take a tour with a good driver, or fly to the Gobi. For a gentle taste, visit Terelj park, about 70 km from the city. Bring a hat, sunscreen and patience."
+    ],
+    "note_title": "Don't miss",
+    "note": "If a herding family invites you in, accept. You may be given airag, slightly fizzy fermented mare's milk. Take the bowl politely and have at least a sip. Most visitors remember it for a long time, one way or the other.",
+    "watch": {"label": "Steppe, gers and the Gobi Desert", "search": "Mongolia 4K steppe nomads ger Gobi Flaming Cliffs Naadam"},
+    "words": [
+      {"term": "Ger", "meaning": "The round felt tent of the Mongols, often called a yurt elsewhere."},
+      {"term": "Steppe", "meaning": "A wide, dry, treeless grassland."},
+      {"term": "Bayarlalaa", "meaning": "Said roughly 'bayar-la': thank you, in Mongolian."}
+    ],
+    "sources": "Wikipedia (Ulaanbaatar, Equestrian statue of Genghis Khan, Flaming Cliffs); Wikivoyage; Government of Canada (travel.gc.ca)"
+  },
+  {
+    "day": 95,
+    "title": "Avignon: when the popes left Rome",
+    "text": [
+      "For most of the 1300s the head of the Catholic Church did not live in Rome at all. In 1309 Pope Clement V, a Frenchman, settled in Avignon, on the River Rhône in the south of France. Seven popes in a row stayed, all of them French. They built a palace to suit, with walls like a fortress and a chapel 52 metres long. It is one of the largest Gothic buildings in Europe. Gregory XI took the papacy home and entered Rome on 17 January 1377, 650 years ago this month.",
+      "Below the palace is the bridge from the children's song, 'Sur le pont d'Avignon'. The tale says a shepherd boy named Bénézet was told in a vision to build it, and work started in 1177. It had 22 stone arches in the end and stretched about 900 metres, but the Rhône kept knocking them down. By the mid-1600s people had stopped repairing it. Four arches are left, ending in mid-river, with a small chapel on one of them. At under five metres wide, it must have been a poor place to dance in a ring.",
+      "Not far away is something older and finer. The Pont du Gard is a Roman aqueduct bridge of three rows of arches, almost 49 metres high, built in the first century to carry water 50 km to the town of Nîmes. From one end of the bridge to the other, the channel drops just 2.5 centimetres. The Romans did that without a single computer. UNESCO listed the bridge in 1985 and Avignon in 1995.",
+      "April to June, September and early October are best. In July a famous theatre festival fills every bed. Practical tip: fast trains from Paris take about two and a half hours, and many Rhône river cruises stop here. The old town is small and easy on foot, and a shuttle train links it with the fast-train station. Pack a windbreaker, since the mistral, a cold, dry wind, can blow for days, especially in winter and spring."
+    ],
+    "note_title": "Don't miss",
+    "note": "Go to Châteauneuf-du-Pape, 'the pope's new castle', for a glass of its famous red. In 1954, during a craze for flying saucers, the village passed a law forbidding them to land in its vineyards. It is still in force, and so far it has worked.",
+    "watch": {"label": "The Palace of the Popes, the bridge and the Pont du Gard", "search": "Avignon 4K walking tour Palais des Papes Pont d'Avignon Pont du Gard"},
+    "words": [
+      {"term": "Aqueduct", "meaning": "A channel, sometimes raised on arches, that brings water from far away."},
+      {"term": "Mistral", "meaning": "The strong, cold wind that blows down the Rhône valley toward the sea."},
+      {"term": "Conclave", "meaning": "The closed meeting of cardinals that chooses a pope. Several were held in Avignon."}
+    ],
+    "sources": "Wikipedia (Avignon Papacy, Palais des Papes, Pont Saint-Bénézet, Pont du Gard, Châteauneuf-du-Pape); Rick Steves; Wikivoyage"
+  },
+  {
+    "day": 96,
+    "title": "Almaty: the city of apples",
+    "text": [
+      "Bite into an apple today and spare a thought for Kazakhstan. Scientists trace our apples back to wild trees that still grow in the mountains around Almaty, the country's largest city. The very name comes from the Kazakh word for apple. The old form, Alma-Ata, is often translated as 'father of apples'.",
+      "Almaty has about 2.3 million people, broad leafy streets and a wall of snowy mountains standing at the end of nearly every one. It was the capital until 1997, when the government moved north to Astana. It sits in earthquake country, and on 3 January 1911 a huge one knocked down more than 770 brick buildings. The tall, candy-coloured Ascension Cathedral, finished only four years before, came through standing. It is built of spruce wood, and wood knows how to bend.",
+      "Half an hour up the valley is Medeu, an outdoor skating rink 1,691 metres above the sea, opened in 1951. Skaters have set well over a hundred world records there. From beside the rink a cable car swings up in about 20 minutes to Shymbulak, a ski resort with a sunny terrace at the bottom of the slopes. You can have tea among the skiers with no intention of joining them.",
+      "May, June and September are the best months. Winter is good in the mountains, but smog from coal stoves often lies over the city from October to March, so stay up high or stay away if you have weak lungs. Practical tip: the metro is clean, simple and cheap, and most sights in the centre are on level ground. For the mountains, go up in stages and take your time, as Shymbulak is more than 2,000 metres up. Canada's advice for Kazakhstan is normal precautions."
+    ],
+    "note_title": "Don't miss",
+    "note": "Visit the Green Bazaar, closed on Mondays, and take your time among the food stalls. In the city of apples, it would be rude to leave without buying one.",
+    "watch": {"label": "Almaty, the Medeu rink and the Shymbulak cable car", "search": "Almaty Kazakhstan 4K Medeu Shymbulak cable car Ascension Cathedral Green Bazaar"},
+    "words": [
+      {"term": "Alma", "meaning": "Kazakh for 'apple'."},
+      {"term": "Beshbarmak", "meaning": "'Five fingers': boiled meat over wide noodles, Kazakhstan's national dish, once eaten by hand."},
+      {"term": "Rakhmet", "meaning": "Thank you, in Kazakh."}
+    ],
+    "sources": "Wikipedia (Almaty, Medeu, Medeu to Shymbulak cable car, Ascension Cathedral); The Times of Central Asia; Wikivoyage; Government of Canada (travel.gc.ca)"
+  },
+  {
+    "day": 97,
+    "title": "Transylvania: more than Dracula",
+    "text": [
+      "The name means 'the land beyond the forest', and the real place has more churches than vampires. Transylvania is a high, green region in the middle of Romania, ringed by the Carpathian Mountains. In the 1100s and 1200s Hungarian kings invited German settlers, the Saxons, to come and build towns. They built them well, and with thick walls.",
+      "Brașov is the best base. Its wide main square is ringed by merchants' houses in soft colours, with a wooded mountain rising straight up behind and the city's name on top in big white letters. The Black Church, dating from 1477, got its name from the smoke of a great fire in 1689. A couple of hours to the northwest is Sighișoara, a small walled town on a hill with a clock tower 64 metres high. UNESCO listed it in 1999. The father of Vlad the Impaler lived there for a time.",
+      "Now, about the Count. Bran Castle, 25 km from Brașov, is sold everywhere as Dracula's. Bram Stoker never came here, his book doesn't mention it, and the real Prince Vlad probably never lived there either. Its true star is Queen Marie of Romania, a granddaughter of Queen Victoria, who made it her favourite home. One of her closest friends was a Canadian: Joe Boyle, 'King of the Klondike', raised in Woodstock, Ontario, who got rich on Yukon gold and then helped Romania in its darkest days in the First World War. He is buried in Woodstock.",
+      "May to October is best, and early autumn is glorious. Winter is cold and snowy, but pretty. Practical tip: trains from Bucharest take a little under three hours. Bran has many stairs and huge midday crowds, so go at opening time. For a view with no effort, ride Brașov's cable car up Mount Tâmpa. Stay out of the woods at dusk: there are real bears, and they matter more than any vampire."
+    ],
+    "note_title": "Don't miss",
+    "note": "Go and see the fortified church at Prejmer, about 12 km from Brașov. Around here even the churches were built to keep out an army.",
+    "watch": {"label": "Brașov, Bran Castle and Sighișoara", "search": "Transylvania Romania 4K Brasov Bran Castle Sighisoara Prejmer"},
+    "words": [
+      {"term": "Saxons", "meaning": "The German-speaking settlers who built many of Transylvania's towns."},
+      {"term": "Ciorbă", "meaning": "Said 'CHOR-buh': a sour, hearty Romanian soup, in dozens of versions."},
+      {"term": "Mulțumesc", "meaning": "Said 'mool-tsoo-MESK': thank you, in Romanian."}
+    ],
+    "sources": "The Canadian Encyclopedia; Wikipedia (Brașov, Bran Castle, Sighișoara, Marie of Romania, Joseph W. Boyle); Wikivoyage"
+  },
+  {
+    "day": 98,
+    "title": "Himeji: the castle of the white heron",
+    "text": [
+      "Of all the castles in Japan, this is the one to see. Himeji rises above its city on a low hill, brilliant white, with roof upon roof curving out like wings. People call it the White Heron, because it seems about to take off. Most of what you see was built by a lord named Ikeda Terumasa between 1601 and 1609. In 1993 it was among the first places in Japan on UNESCO's list.",
+      "It looks delicate, but it was a machine for war. The path up to the main tower twists, narrows, doubles back and sometimes seems to lead away from it, so that attackers would be lost, tired and easy to shoot at. From outside you count five floors, but there are really six, and a basement. As it turned out, nobody ever tested it in a siege.",
+      "Its narrowest escape came in 1945. American bombs burned most of the city, and one firebomb landed on the top floor of the castle and did not go off. In the morning the people of Himeji looked up and it was still there. After a long restoration it reopened in March 2015, with decades of grime gone and even the roofs shining white again. You may have seen it at the movies: it appears in the 1967 James Bond film 'You Only Live Twice'.",
+      "Early April, for the cherry blossoms, is the loveliest time and also the busiest; autumn is a fine second choice. Practical tip: bullet trains from Kyoto take about an hour or less, and from the station it is a straight, level walk of 15 minutes, with the castle in front of you the whole way. Inside there is no lift, the stairs are steep, and you carry your shoes in a bag. The view from the lawns below is the best part, so there's no need to climb."
+    ],
+    "note_title": "Don't miss",
+    "note": "Next door is Koko-en, a Japanese garden laid out in 1992 for the city's hundredth birthday. After the crowds at the castle it is a restful place to sit, and there is a combined ticket for the two.",
+    "watch": {"label": "Himeji Castle and the Koko-en gardens", "search": "Himeji Castle 4K cherry blossom inside tour Kokoen garden"},
+    "words": [
+      {"term": "Keep", "meaning": "The main tower of a castle, the last place to defend."},
+      {"term": "Samurai", "meaning": "The warrior class of old Japan, who served a lord."},
+      {"term": "Matcha", "meaning": "Powdered green tea, whisked with hot water until it foams."}
+    ],
+    "sources": "Himeji Castle (official site); Wikipedia (Himeji Castle); Wikivoyage"
+  },
+  {
+    "day": 99,
+    "title": "Dublin: books, bridges and a famine ship",
+    "text": [
+      "Dublin may be the only city whose great novel tells you exactly where to walk. James Joyce's 'Ulysses' follows a few people around the streets for a single day, 16 June 1904. It was published 105 years ago today, on 2 February 1922, his fortieth birthday, though in Paris, by an American bookseller named Sylvia Beach. A court in New York had already ruled parts of it obscene. Every 16 June, Dublin celebrates the day. You don't have to have finished the book, which is a relief to nearly everyone.",
+      "A much older one is at Trinity College. Monks made the Book of Kells around the year 800, on calfskin, with letters that turn into beasts, angels and knots. Two pages are shown at a time. The college's Old Library is to close in 2027 for years of repairs, and the book will move to another building on the campus, so check where it is before you go.",
+      "On the quay beside the River Liffey, a group of thin bronze figures walks toward the water. They are the people who fled the Great Famine of the 1840s. The sculptor, Rowan Gillespie, made a matching group for the Toronto waterfront, so that one shows them leaving and the other arriving. Moored nearby is a copy of the Jeanie Johnston, built in Quebec City in 1847. She carried emigrants on 16 voyages, in years when a great many died on such ships, and never lost a single life.",
+      "May to September is the pleasantest time. It rarely freezes, and it rarely goes long without a shower. Practical tip: the centre is small and mostly level, so walk, and take the tram when you are tired. The National Gallery and the archaeology museum, with its Celtic gold, are free. For sea air, ride the coastal train north to the harbour at Howth."
+    ],
+    "note_title": "Don't miss",
+    "note": "Stand on the quay by the famine statues, then step aboard the Jeanie Johnston for the guided tour, about 50 minutes above and below deck. As many as 254 passengers crossed the Atlantic in there at one time.",
+    "watch": {"label": "Dublin on foot and the Jeanie Johnston", "search": "Dublin 4K walking tour Trinity College Famine Memorial Jeanie Johnston ship"},
+    "words": [
+      {"term": "Bloomsday", "meaning": "16 June, named for Leopold Bloom, the hero of 'Ulysses'."},
+      {"term": "Vellum", "meaning": "Fine calfskin prepared for writing."},
+      {"term": "Craic", "meaning": "Said 'crack': good talk, good company and fun."}
+    ],
+    "sources": "Trinity College Dublin; Wikipedia (Ulysses, Book of Kells, Jeanie Johnston, Famine Memorial, Ireland Park); Wikivoyage"
+  },
+  {
+    "day": 100,
+    "title": "Sapporo: giants made of snow",
+    "text": [
+      "It is our hundredth stop, so let's go somewhere cheerful. Tomorrow, 4 February, the Sapporo Snow Festival opens on Hokkaido, Japan's big northern island, and runs until the 11th. In 1950 six high school students built six snow statues in Odori Park, a long green strip through the middle of the city. People came to look. Five years later soldiers from a nearby base joined in, with a lot more snow and a lot more muscle, and the statues have been getting bigger ever since. There are about 200 of them in the park now.",
+      "Sapporo gets around six metres of snow a winter, so it might as well enjoy it. In 1972 it held the Winter Olympics, the first ever in Asia. To get them it had beaten three other cities, and one of those was Banff. Canada came home with a single medal, a silver, won by the figure skater Karen Magnussen, who was born in Vancouver and learned to skate there.",
+      "This is a young city by Japanese standards, with wide straight streets and a taste for hearty food. Order miso ramen, noodles in a rich soup made for cold nights, or grilled mutton at the Sapporo Beer Garden, which has a beer museum you can wander through free. An hour away by train is Otaru, a small port with a pretty canal, which holds its own Snow Light Path festival from 6 to 13 February.",
+      "February averages about minus 3°C. If you don't care for ice, come in July, when the days are mild and the lavender blooms at Furano. Practical tip: trains from the airport take about 45 minutes. The pavements are hard-packed ice in winter, so bring boots with good grip and slip-on cleats, and book your hotel many months ahead for festival week. See the statues once by day and again after dark, with something hot in between."
+    ],
+    "note_title": "Don't miss",
+    "note": "Soak in an outdoor hot spring while the snow falls on your hair. Jozankei, on the southern edge of the city, is known for its baths and is easily reached by bus.",
+    "watch": {"label": "The Sapporo Snow Festival by day and by night", "search": "Sapporo Snow Festival 4K Odori Park night snow sculptures Otaru canal"},
+    "words": [
+      {"term": "Yuki Matsuri", "meaning": "Japanese for 'snow festival'."},
+      {"term": "Onsen", "meaning": "A Japanese hot spring bath. You wash before you get in, and leave the swimsuit behind."},
+      {"term": "Jingisukan", "meaning": "Hokkaido's grilled lamb, cooked on a dome-shaped pan and named after Genghis Khan."}
+    ],
+    "sources": "Sapporo Tourist Association; Canadian Olympic Committee; The Canadian Encyclopedia; Wikipedia (Sapporo Snow Festival); Wikivoyage"
+  },
+  {
+    "day": 101,
+    "title": "Jokkmokk: four centuries of winter market",
+    "text": [
+      "This morning at ten, the 422nd winter market opens in Jokkmokk, a small Swedish town just north of the Arctic Circle. It has been held every winter since the first years of the 1600s, always in the coldest part of the year. That seems mad until you think it through. The Sámi, the Indigenous people of the North, were camped nearby with their reindeer at that season, and the frozen rivers and lakes made splendid roads.",
+      "The idea came from King Charles IX, and it was not about shopping. With everyone gathered in one place, his men could collect taxes, hold court and see that everyone went to church. It has outlived the king, his taxmen and the wars they paid for. For the anniversary in 2005, about 80,000 people came to a town of fewer than 3,000.",
+      "For three days there are stalls of Sámi handicrafts and jewellery, much of it made from reindeer hide and antler, as well as talks, evening gatherings in big tents and reindeer races on the frozen lake. One herder has led his reindeer through the crowd for more than 50 years. The market ends this Saturday, 6 February, which is Sámi National Day. It honours the first great Sámi meeting, held in Trondheim in 1917, and Sweden's first celebration of the day took place right here in Jokkmokk in 1993.",
+      "Practical tip: minus 30°C is perfectly possible, so layer wool under a proper parka, and warm up often in the cafés. The nearest airports are Gällivare and Luleå, with a bus or a car from there. There are few hotels, so book very early for market week. If that is too much winter, come in June, when this close to the Arctic Circle the sun hardly bothers to set."
+    ],
+    "note_title": "Don't miss",
+    "note": "Visit Ájtte, the Sámi museum in the middle of town. It is Sweden's main museum of Sámi culture, and it is heated. Afterwards, try gahkku, a soft flat cake, eaten warm.",
+    "watch": {"label": "The Jokkmokk winter market and its reindeer", "search": "Jokkmokk winter market Sami reindeer Jokkmokks marknad Ajtte museum"},
+    "words": [
+      {"term": "Sápmi", "meaning": "The Sámi homeland, across the north of Norway, Sweden, Finland and part of Russia."},
+      {"term": "Duodji", "meaning": "Traditional Sámi handicraft, useful things made beautiful."},
+      {"term": "Lávvu", "meaning": "A Sámi tent, shaped much like a tipi."}
+    ],
+    "sources": "Jokkmokk Market (official site); Swedish Lapland; Wikipedia (Jokkmokk, Sámi National Day); Rough Guides; Wikivoyage"
+  },
+  {
+    "day": 102,
+    "title": "Pingyao: New Year's Eve behind old walls",
+    "text": [
+      "Tonight is New Year's Eve for the Chinese and for many others across Asia, and tomorrow, 6 February, begins the Year of the Goat. Millions upon millions of people have travelled home, in the biggest yearly movement of human beings on the planet. The house has been swept to clear out last year's bad luck, and now the brooms are put away so the good luck isn't swept out too. The whole family sits down to one enormous dinner. In the north they make dumplings, shaped like old gold ingots, for wealth. UNESCO added the festival to its living heritage list in 2024.",
+      "If you could choose a town for it, you might pick Pingyao. Its brick walls, 12 metres high and six kilometres around, were built in 1370, and they are all still there. Inside are close to 4,000 shops and houses from the 1600s to the 1800s, with curling grey roofs and quiet courtyards. The plan is said to look like a turtle, with gates for its head, tail and four feet. UNESCO listed the town in 1997. For the New Year it hangs out thousands of red lanterns, with parades, drums and people dancing on stilts.",
+      "This sleepy place was once the Wall Street of China. Around 1823 a dye company here turned itself into a business that let you pay in money at one branch and draw it out at another with a slip of paper. Rishengchang was the first bank of its kind in the country, and Pingyao grew rich. The old bank is now a museum.",
+      "Spring and autumn are the most comfortable, and winter is dry and cold. Practical tip: fast trains take about three hours from Xi'an and four to five from Beijing. Avoid the New Year week itself unless you love a crowd. The old town is level and mostly free of cars, and little golf carts will carry you when your feet give out. Check Canada's travel advice for China."
+    ],
+    "note_title": "Don't miss",
+    "note": "Sleep in an old courtyard house. Many have been turned into small inns, and a night in one is half the fun of coming. In the evening, step out and walk the lanes under the lanterns.",
+    "watch": {"label": "Pingyao's walls and lanterns at Chinese New Year", "search": "Pingyao ancient city Chinese New Year lanterns 4K night walk"},
+    "words": [
+      {"term": "Jiaozi", "meaning": "Said 'jyow-dzuh': dumplings, the New Year's Eve food of northern China."},
+      {"term": "Hongbao", "meaning": "A red envelope with money inside, given to children at New Year."},
+      {"term": "Nian", "meaning": "The word for 'year', and also a legendary beast that is scared away by red paper and firecrackers."}
+    ],
+    "sources": "Hong Kong Observatory; Wikipedia (Pingyao, Rishengchang, Chinese New Year); China Daily; Wikivoyage"
+  },
+  {
+    "day": 103,
+    "title": "Cádiz: the funniest carnival in Spain",
+    "text": [
+      "Tonight is the first Saturday of Carnival in Cádiz, and the whole city is out in costume. Rio has feathers and Venice has masks. Cádiz has jokes. Little groups in matching outfits, called chirigotas, stand on street corners and sing rude, clever songs about politicians, celebrities and the neighbours. The best have just been through weeks of contest at the Falla theatre, with the final last night. Choirs ride through town on open carts with guitars. The party runs until 14 February this year.",
+      "The song sheets are new each year, but the city may be the oldest in western Europe. Phoenician traders from what is now Lebanon founded it as Gadir, around 1100 BC by tradition, though the earliest remains found so far are from the 800s BC. It sits almost surrounded by sea, at the end of a long spit of sand. Columbus sailed from here on his second and fourth voyages. In 1587 Francis Drake raided the harbour.",
+      "Later the treasure ships from the Americas unloaded in Cádiz, and merchants built towers on their roofs to watch for them. There were once more than 160. On 19 March 1812 a famous liberal constitution for Spain was proclaimed here. The people of Cádiz have been making fun of governments ever since.",
+      "The climate is gentle all year, with January averaging about 13°C, and spring and early autumn are ideal. Practical tip: trains from Seville take about an hour and three quarters and stop right beside the old town, which is easy to walk. For Carnival, beds are gone months ahead, so stay in Jerez or Seville and come for the day. If you don't have Spanish, you will miss the jokes, but laughter is catching. Jerez, 22 km away on the mainland, is the home of sherry."
+    ],
+    "note_title": "Don't miss",
+    "note": "See the city from the Torre Tavira, one of the old watchtowers. In a dark room at the top, a lens and a mirror throw a live moving picture of the streets outside onto a round screen. Ask for a tour in English.",
+    "watch": {"label": "Chirigotas and carnival nights in Cádiz", "search": "Carnaval de Cadiz chirigotas calle 4K Cadiz old town walking tour"},
+    "words": [
+      {"term": "Chirigota", "meaning": "A comic singing group at the Cádiz Carnival."},
+      {"term": "Camera obscura", "meaning": "'Dark room': a lens that throws a live picture of the world outside onto a surface."},
+      {"term": "Pescaíto frito", "meaning": "Lightly floured fried fish, the everyday treat of Cádiz."}
+    ],
+    "sources": "Wikipedia (Cádiz, Carnival of Cádiz); City of Cádiz, as reported by elDiario.es; Wikivoyage"
+  },
+  {
+    "day": 104,
+    "title": "Hue: Tet in the emperors' city",
+    "text": [
+      "The Lunar New Year belongs to Vietnam too, where it is called Tet, and today is its second day. The first day is for close family, the second for friends and the third, by tradition, for your teachers. The first person through the door in the new year sets the family's luck for the next twelve months, so people choose their visitor with care. There are blossoms for the house, yellow ones here and peach ones up north, and cakes of sticky rice wrapped in leaves, square in the north and round logs in the south.",
+      "In Hue, in the middle of the country, Tet was once an affair of state. The Nguyen emperors ruled Vietnam from here from 1802 until 1945. The first of them, Gia Long, began a great walled city beside the Perfume River, with a moat about 10 km long and, at its heart, a palace that ordinary people could never enter. The last, Bao Dai, gave up his throne at the palace gate on 30 August 1945.",
+      "Then came the wars. At Tet in 1968 Hue saw some of the fiercest fighting of the Vietnam War, and of about 160 buildings in the imperial city only ten important ones were left. The Vietnamese have been putting it back together piece by piece. The throne hall, all red lacquer and gold dragons, reopened late in 2024 after three years of work. UNESCO listed the monuments in 1993. Up the river are the grand tombs of the emperors. The one built for Khai Dinh is covered inside with glittering mosaics.",
+      "March and April are the best months, warm and fairly dry. The heaviest rain comes in October and November, and summers are very hot. Practical tip: at Tet itself many shops and restaurants close for days, so come a few weeks later. Go to the palace at opening time and ride a cyclo, with the price agreed first. The train south to Da Nang takes up to four hours and crosses the Hai Van Pass above the sea. And with that, Happy New Year to all our travellers, and may the first visitor through your door be a cheerful one."
+    ],
+    "note_title": "Don't miss",
+    "note": "Take a boat up the Perfume River to the Thien Mu Pagoda, on a rise above the water, and then on to one of the tombs. Follow it with a bowl of bun bo Hue, the city's spicy beef noodle soup. They mean it about the spicy.",
+    "watch": {"label": "Hue's imperial city, tombs and the Perfume River", "search": "Hue Vietnam 4K Imperial City Thai Hoa Palace Perfume River Thien Mu Pagoda"},
+    "words": [
+      {"term": "Chuc mung nam moi", "meaning": "Said roughly 'chook moong num moy': Happy New Year, in Vietnamese."},
+      {"term": "Li xi", "meaning": "Said 'lee see': lucky money for children, in a red envelope."},
+      {"term": "Banh chung", "meaning": "The square New Year cake of sticky rice, beans and pork, wrapped in green leaves."}
+    ],
+    "sources": "Wikipedia (Imperial City of Huế, Tết); Viet Nam News; Local Vietnam; Wikivoyage; Hong Kong Observatory"
   }
 ];
